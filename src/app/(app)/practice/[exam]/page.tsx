@@ -1,5 +1,5 @@
-// Exam page — lists the skills for one exam (each → a runner) plus a full timed
-// mock link. Reading/Listening are free. RR-399 A5: Writing/Speaking carry an honest badge
+// Exam page — lists the skills for one exam (each → a runner) plus its timed mock(s)
+// (RR-444: from MOCK_FORMS, at /mock/<form>). Reading/Listening are free. RR-399 A5: Writing/Speaking carry an honest badge
 // (the free AI check in the 48 hours, then "Unlock"), never "Pro"; paid users see none.
 
 import Link from "next/link";
@@ -11,6 +11,7 @@ import { isTasteActive } from "@/lib/billing/taste";
 import { aiBadge } from "@/lib/billing/ai-badge";
 import { countAiScored } from "@/lib/sv/free-ai-used";
 import { examBySlug, SKILL_LABELS, TRACKS } from "@/lib/sv/registry";
+import { MOCK_FORMS } from "@/lib/sv/mocks";
 import { isFreeSkill } from "@/lib/sv/types";
 import type { SwedishSkill, SwedishTrack } from "@/lib/sv/types";
 
@@ -101,27 +102,30 @@ export default async function ExamPage({
         </div>
       </section>
 
-      <Link
-        href={`/practice/${exam.slug}/mock`}
-        className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"
-      >
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2">
-              <span aria-hidden className="text-xl">🏁</span>
-              <h2 className="text-lg font-semibold text-almi-ink">Full timed mock</h2>
-              <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
-                Pro
-              </span>
+      {MOCK_FORMS.filter((f) => f.examSlug === exam.slug).map((f) => (
+        <Link
+          key={f.slug}
+          href={`/mock/${f.slug}`}
+          className="block rounded-2xl border border-almi-coral/40 bg-almi-coral/10 p-6 shadow-sm transition hover:border-almi-coral"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div className="flex items-center gap-2">
+                <span aria-hidden className="text-xl">🏁</span>
+                <h2 className="text-lg font-semibold text-almi-ink">{f.name}</h2>
+                <span className="rounded-full bg-almi-coral px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-almi-ink">
+                  Pro
+                </span>
+              </div>
+              <p className="mt-2 max-w-xl text-sm text-almi-text">
+                {f.sections.map((s) => `${s.label} ${s.minutes} min`).join(" · ")}, with a visible countdown; at zero your
+                answers are submitted. Raw results at the end, never an official UHR result.
+              </p>
             </div>
-            <p className="mt-2 max-w-xl text-sm text-almi-text">
-              All parts in exam order (~{exam.mockMinutes} min), then an honest overall estimate —
-              never an official UHR result.
-            </p>
+            <span className="text-sm font-semibold text-almi-coral">Start the mock →</span>
           </div>
-          <span className="text-sm font-semibold text-almi-coral">Start full mock →</span>
-        </div>
-      </Link>
+        </Link>
+      ))}
 
       <p className="text-xs text-almi-text-muted">
         Original to AlmiSwedish — never copied from official test material. Every readout is a

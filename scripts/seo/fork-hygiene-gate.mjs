@@ -85,6 +85,17 @@ const NOUN_ALLOW = new Map([
     nouns: new Set(["Norge", "Danmark"]),
     why: "Sweden's land borders and neighbours are part of the Landet Sverige syllabus",
   }],
+  // RR-444: the owner's Medborgarskapsprovet mock pack (and its verbatim build) asks the same syllabus questions: the
+  // land borders, the Öresund bridge, the Kalmar union of 1397, the union with Norway ended in 1814. Its explanations are
+  // in English, so the English nouns are allowed too. Same narrow rule: bare country nouns only, exam names stay banned.
+  ["scripts/seed/raw/mocks/almiswedish_mocks_content.json", {
+    nouns: new Set(["Norge", "Danmark", "Norway", "Denmark"]),
+    why: "RR-444 Medborgarskapsprovet pack: Sweden's neighbours and union history are part of the syllabus",
+  }],
+  ["src/data/mocks.json", {
+    nouns: new Set(["Norge", "Danmark", "Norway", "Denmark"]),
+    why: "RR-444 Medborgarskapsprovet pack (verbatim build of the file above)",
+  }],
 ]);
 
 // Ancestor proper nouns. A Swedish product naming any of these is a fork leak.

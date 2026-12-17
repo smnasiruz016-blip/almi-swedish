@@ -23,6 +23,7 @@ import type { TasteUser } from "@/lib/billing/taste";
 import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/sv/grading";
 import { getItemById } from "@/lib/sv/items";
+import { isMockItemId } from "@/lib/sv/mocks";
 import { isObjectiveTask, isFreeSkill } from "@/lib/sv/types";
 import type { ObjectiveAnswer } from "@/lib/sv/types";
 
@@ -57,6 +58,10 @@ export async function gradeAttempt(
 ): Promise<GradeOutcome> {
   const itemId = typeof body.itemId === "string" ? body.itemId : "";
   if (!itemId) return { ok: false, status: 400, error: "Missing itemId" };
+
+  // RR-444: a mock question is marked only by /api/sv/mock/submit, as part of its whole form (which reveals nothing
+  // before Finish). A mock id posted here would be a per-question answer oracle, so it is refused.
+  if (isMockItemId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." };
 
   // An id that resolves to nothing FAILS LOUDLY. Returning a 0/0 "ok" here would be the
   // same defect in a quieter coat: the caller could not tell a wrong answer from an

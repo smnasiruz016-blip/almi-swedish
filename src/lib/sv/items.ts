@@ -6,7 +6,7 @@
 // throwing. Files are read from disk at module load (Node runtime) so we don't
 // need every bundle to exist at build/tsc time.
 
-import crypto from "crypto";
+import { stableItemId } from "./item-id";
 import fs from "fs";
 import path from "path";
 import type {
@@ -141,25 +141,9 @@ export function getItems(filter: {
 // the item's OLD id: the attempt is still in the learner's history, it just no longer
 // matches the edited item.
 
-/** Stable, content-derived id for a bundle item — the handle the client posts back. */
-export function stableItemId(
-  it: Pick<SwedishItemSeed, "exam" | "skill" | "taskType" | "title" | "prompt" | "payload">,
-): string {
-  return crypto
-    .createHash("sha256")
-    .update(
-      JSON.stringify({
-        exam: it.exam,
-        skill: it.skill,
-        taskType: it.taskType,
-        title: it.title,
-        prompt: it.prompt,
-        payload: it.payload,
-      }),
-    )
-    .digest("hex")
-    .slice(0, 16);
-}
+/** Stable, content-derived id for a bundle item — the handle the client posts back. RR-444: the function now lives in
+ *  item-id.ts (unchanged, same value) so the mocks module can use it; it is re-exported here. */
+export { stableItemId };
 
 /** Re-load the full item (INCLUDING its answer key) by its stable id, server-side. */
 export function getItemById(id: string): SwedishItemSeed | undefined {
@@ -250,3 +234,27 @@ export function pickPractice(
       : stableShuffle(pool, seed ^ hashSeed(`${exam}:${skill}`));
   return ordered.slice(0, Math.max(0, n));
 }
+
+/**
+ * RR-444 · the whole bank, reachable. pickPractice() was called with no seed, so every learner saw the same first items
+ * of each exam + skill (104 of 295). This gives each learner their own order of the WHOLE pool (seeded by learner,
+ * exam and skill) and walks it in windows: the round (the day number, plus "Next set") moves the window, so over
+ * successive rounds every item of the pool appears. Deterministic: no Math.random.
+ */
+export function pickPracticeFor(
+  exam: SwedishExam,
+  skill: SwedishSkill,
+  n: number,
+  learnerId: string,
+  round: number,
+): SwedishItemSeed[] {
+  const pool = stableShuffle(getItems({ exam, skill }), hashSeed(`${learnerId}|${exam}:${skill}`));
+  const size = Math.min(Math.max(0, n), pool.length);
+  if (!size) return [];
+  const r = Math.max(0, Math.floor(round));
+  const start = ((r % pool.length) * size) % pool.length;
+  return Array.from({ length: size }, (_, i) => pool[(start + i) % pool.length]);
+}
+
+/** The day number used as the base practice round: it changes once a day (UTC). */
+export const practiceDay = (now: Date = new Date()) => Math.floor(now.getTime() / 86_400_000);

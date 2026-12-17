@@ -98,7 +98,7 @@ export const AUTHORITY = {
 // Citizenship framing — hedged on purpose, because the test is genuinely new and
 // still moving. Everything asserted below is published by UHR or Migrationsverket.
 export const CITIZENSHIP_HEDGE =
-  "Under rules in force since 6 June 2026, Swedish citizenship requires habitual residence of eight years (the main rule), self-sufficiency, and — for applicants aged 16–66 — Medborgarskapsprovet. Only the society component exists so far: UHR's first sitting, on 15 August 2026, is a pilot. A Swedish language test is planned, but UHR indicates it will not be ready before autumn 2028 and no level has been set. The rules are new and still changing — confirm the current requirements with UHR and Migrationsverket before you plan.";
+  "Under rules in force since 6 June 2026, Swedish citizenship requires habitual residence of eight years (the main rule), self-sufficiency, and — for applicants aged 16–66 — Medborgarskapsprovet. Only the society component exists so far: UHR's first sitting, on 15 August 2026, is a pilot. A Swedish language test is planned by October 2027 (by law, reading and listening by 1 October 2027 at the latest) and no level has been set. The rules are new and still changing — confirm the current requirements with UHR and Migrationsverket before you plan.";
 
 // The single sentence that governs every claim about the society test's shape.
 export const SOCIETY_FORMAT_HEDGE =
@@ -194,7 +194,7 @@ export const TRACKS: TrackMeta[] = [
     requires: "Medborgarskapsprovet — the society component",
     examSlugs: ["medborgarskapsprov"], lead: true,
     caveat:
-      "The society component is the only part that exists; a language test is expected no earlier than autumn 2028. Citizenship also requires eight years' habitual residence (the main rule) and self-sufficiency — confirm with Migrationsverket.",
+      "The society component is the only part that exists; a Swedish language test is planned by October 2027. Citizenship also requires eight years' habitual residence (the main rule) and self-sufficiency — confirm with Migrationsverket.",
   },
   {
     track: "UNIVERSITY", label: "University admission", goal: "Applying to a Swedish-taught degree",

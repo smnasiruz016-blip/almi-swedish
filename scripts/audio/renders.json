@@ -1,0 +1,667 @@
+{
+  "/audio/sv/practice/0c5ef222cf9843e0.mp3": {
+    "kind": "practice",
+    "title": "The bus card",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 6.9,
+    "bytes": 42140
+  },
+  "/audio/sv/practice/125bc0e96243427c.mp3": {
+    "kind": "practice",
+    "title": "Where do you live now?",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 6.8,
+    "bytes": 41420
+  },
+  "/audio/sv/practice/14232df78ec3b7df.mp3": {
+    "kind": "practice",
+    "title": "At the till",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 7.0,
+    "bytes": 42716
+  },
+  "/audio/sv/practice/1758d21fcc94f7a6.mp3": {
+    "kind": "practice",
+    "title": "Job interview",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 32.5,
+    "bytes": 195788
+  },
+  "/audio/sv/practice/17a71092c943dfee.mp3": {
+    "kind": "practice",
+    "title": "Local radio news",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 26.3,
+    "bytes": 158348
+  },
+  "/audio/sv/practice/18add70631622485.mp3": {
+    "kind": "practice",
+    "title": "Lecture: cycling infrastructure",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 62.1,
+    "bytes": 373340
+  },
+  "/audio/sv/practice/22753ed3bbdccd25.mp3": {
+    "kind": "practice",
+    "title": "Two colleagues on a new hire",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 37.3,
+    "bytes": 224588
+  },
+  "/audio/sv/practice/253235b910a7a0b3.mp3": {
+    "kind": "practice",
+    "title": "Colleagues discussing a schedule",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 34.2,
+    "bytes": 205724
+  },
+  "/audio/sv/practice/28e0852b0e38b97b.mp3": {
+    "kind": "practice",
+    "title": "Library workshop announcement",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 33.7,
+    "bytes": 202700
+  },
+  "/audio/sv/practice/2ce36f66a9da2325.mp3": {
+    "kind": "practice",
+    "title": "Interview with a researcher",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 36.0,
+    "bytes": 216812
+  },
+  "/audio/sv/practice/34ce3722cae20960.mp3": {
+    "kind": "practice",
+    "title": "Podcast on winter darkness",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 34.1,
+    "bytes": 205436
+  },
+  "/audio/sv/practice/34fccbe61d24adce.mp3": {
+    "kind": "practice",
+    "title": "In the café",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 7.6,
+    "bytes": 46460
+  },
+  "/audio/sv/practice/366dfcfd901ff257.mp3": {
+    "kind": "practice",
+    "title": "Lecture: the rebound effect",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 66.9,
+    "bytes": 401708
+  },
+  "/audio/sv/practice/393b95cdd48cb40b.mp3": {
+    "kind": "practice",
+    "title": "Seminar: choosing a research question",
+    "voices": [
+      "sv-SE-MattiasNeural",
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 57.8,
+    "bytes": 347564
+  },
+  "/audio/sv/practice/3ae4c9ac3d8caabc.mp3": {
+    "kind": "practice",
+    "title": "Information at the pharmacy",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 24.8,
+    "bytes": 149564
+  },
+  "/audio/sv/practice/3b8297aafea5b15e.mp3": {
+    "kind": "practice",
+    "title": "A message from the landlord",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 11.2,
+    "bytes": 67484
+  },
+  "/audio/sv/practice/3cbdb7afb25f8e8f.mp3": {
+    "kind": "practice",
+    "title": "Call to the landlord",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 39.7,
+    "bytes": 238988
+  },
+  "/audio/sv/practice/3d3742b2d3cd0c91.mp3": {
+    "kind": "practice",
+    "title": "Union representative at a workplace",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 33.4,
+    "bytes": 201116
+  },
+  "/audio/sv/practice/47945bea0b9b5ad4.mp3": {
+    "kind": "practice",
+    "title": "Call to customer service",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 35.6,
+    "bytes": 214076
+  },
+  "/audio/sv/practice/48904325b946748d.mp3": {
+    "kind": "practice",
+    "title": "Manager on workplace culture",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 38.7,
+    "bytes": 233084
+  },
+  "/audio/sv/practice/48e8c7ca0fcc2d30.mp3": {
+    "kind": "practice",
+    "title": "Announcement at a train station",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 32.6,
+    "bytes": 196508
+  },
+  "/audio/sv/practice/4d38bc1bb9a29781.mp3": {
+    "kind": "practice",
+    "title": "Panel discussion on housing",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 33.8,
+    "bytes": 203276
+  },
+  "/audio/sv/practice/4fa8ea565b5e5da6.mp3": {
+    "kind": "practice",
+    "title": "Phone call to the health centre",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 37.2,
+    "bytes": 223868
+  },
+  "/audio/sv/practice/507dde02821dbacd.mp3": {
+    "kind": "practice",
+    "title": "Lecture: migration and labour markets",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 60.5,
+    "bytes": 363260
+  },
+  "/audio/sv/practice/50deee5a730d9d0f.mp3": {
+    "kind": "practice",
+    "title": "Seminar: interview methodology",
+    "voices": [
+      "sv-SE-MattiasNeural",
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 61.2,
+    "bytes": 367580
+  },
+  "/audio/sv/practice/5b11d3f58d79f697.mp3": {
+    "kind": "practice",
+    "title": "Conversation about housing",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 34.6,
+    "bytes": 208460
+  },
+  "/audio/sv/practice/5b32723a255734b1.mp3": {
+    "kind": "practice",
+    "title": "The train announcement",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 4.3,
+    "bytes": 26444
+  },
+  "/audio/sv/practice/5c7edf3a3a673336.mp3": {
+    "kind": "practice",
+    "title": "Message in the supermarket",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 25.8,
+    "bytes": 155468
+  },
+  "/audio/sv/practice/5d42792c5a157256.mp3": {
+    "kind": "practice",
+    "title": "Lecture: peer review",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 53.0,
+    "bytes": 318620
+  },
+  "/audio/sv/practice/5dbde518d094e692.mp3": {
+    "kind": "practice",
+    "title": "Working hours",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 7.0,
+    "bytes": 42716
+  },
+  "/audio/sv/practice/6873571f2ef1e522.mp3": {
+    "kind": "practice",
+    "title": "Message to a friend",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 25.7,
+    "bytes": 154892
+  },
+  "/audio/sv/practice/6c5c38509c6ee143.mp3": {
+    "kind": "practice",
+    "title": "Seminar: replication",
+    "voices": [
+      "sv-SE-MattiasNeural",
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 63.2,
+    "bytes": 379820
+  },
+  "/audio/sv/practice/73bac4b7ff807375.mp3": {
+    "kind": "practice",
+    "title": "Voicemail from the preschool",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 26.7,
+    "bytes": 160796
+  },
+  "/audio/sv/practice/7c02c304a4012a25.mp3": {
+    "kind": "practice",
+    "title": "A doctor's appointment",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 8.3,
+    "bytes": 50780
+  },
+  "/audio/sv/practice/7c63e55c125db1b0.mp3": {
+    "kind": "practice",
+    "title": "Voicemail from a health centre",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 30.9,
+    "bytes": 186284
+  },
+  "/audio/sv/practice/827c71126e4925d7.mp3": {
+    "kind": "practice",
+    "title": "Plans with a friend",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 11.9,
+    "bytes": 72236
+  },
+  "/audio/sv/practice/842e485660d7c696.mp3": {
+    "kind": "practice",
+    "title": "Lecture: educational segregation",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 60.2,
+    "bytes": 361964
+  },
+  "/audio/sv/practice/87a2928839607ac9.mp3": {
+    "kind": "practice",
+    "title": "Information at a parents' evening",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 33.8,
+    "bytes": 203564
+  },
+  "/audio/sv/practice/8af8c42557cb2c24.mp3": {
+    "kind": "practice",
+    "title": "At Arbetsförmedlingen",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 10.8,
+    "bytes": 65324
+  },
+  "/audio/sv/practice/8c651e632638275e.mp3": {
+    "kind": "practice",
+    "title": "Colleagues discussing a new tool",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 34.6,
+    "bytes": 208028
+  },
+  "/audio/sv/practice/9aa3036e72dd30e1.mp3": {
+    "kind": "practice",
+    "title": "A sick child",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 8.2,
+    "bytes": 49916
+  },
+  "/audio/sv/practice/a2e6cbf8edaadb70.mp3": {
+    "kind": "practice",
+    "title": "Meeting at the employment service",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 34.3,
+    "bytes": 206588
+  },
+  "/audio/sv/practice/a3d6bd917b82ab4a.mp3": {
+    "kind": "practice",
+    "title": "Lecture: the commons",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 66.5,
+    "bytes": 399548
+  },
+  "/audio/sv/practice/a47f3f8b6a46e9f8.mp3": {
+    "kind": "practice",
+    "title": "Team meeting on deadlines",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 30.9,
+    "bytes": 185852
+  },
+  "/audio/sv/practice/a4ca591185a5d3a1.mp3": {
+    "kind": "practice",
+    "title": "A phone greeting",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 6.6,
+    "bytes": 39980
+  },
+  "/audio/sv/practice/a847959f9cbd0bee.mp3": {
+    "kind": "practice",
+    "title": "The weather forecast",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.8,
+    "bytes": 35516
+  },
+  "/audio/sv/practice/a9e7ec63beebf201.mp3": {
+    "kind": "practice",
+    "title": "Radio segment on cycling in Malmö",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 35.6,
+    "bytes": 213932
+  },
+  "/audio/sv/practice/aefb509601fb1f56.mp3": {
+    "kind": "practice",
+    "title": "Asking the way",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 8.8,
+    "bytes": 53372
+  },
+  "/audio/sv/practice/af7860ac09b944e1.mp3": {
+    "kind": "practice",
+    "title": "Seminar: sample selection",
+    "voices": [
+      "sv-SE-MattiasNeural",
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 63.2,
+    "bytes": 379676
+  },
+  "/audio/sv/practice/b5beb950c61ea085.mp3": {
+    "kind": "practice",
+    "title": "Instructions at work",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 27.2,
+    "bytes": 164108
+  },
+  "/audio/sv/practice/c075efe61cc457c9.mp3": {
+    "kind": "practice",
+    "title": "Information at the library",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 28.5,
+    "bytes": 171452
+  },
+  "/audio/sv/practice/cc4345d243c972f4.mp3": {
+    "kind": "practice",
+    "title": "Lecture: language change",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 57.0,
+    "bytes": 342812
+  },
+  "/audio/sv/practice/d7b09c8bf06693f2.mp3": {
+    "kind": "practice",
+    "title": "Lecture: memory and reconstruction",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 65.0,
+    "bytes": 390620
+  },
+  "/audio/sv/practice/de69af04ba453d85.mp3": {
+    "kind": "practice",
+    "title": "Lecture: screening and false positives",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 59.1,
+    "bytes": 355340
+  },
+  "/audio/sv/practice/e2fbc8fac149e098.mp3": {
+    "kind": "practice",
+    "title": "Announcement at the station",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": -8,
+    "durationSec": 24.5,
+    "bytes": 147836
+  },
+  "/audio/sv/practice/e3e818a1838bca7c.mp3": {
+    "kind": "practice",
+    "title": "Seminar: correlation and causation",
+    "voices": [
+      "sv-SE-MattiasNeural",
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 6,
+    "rate": 0,
+    "durationSec": 67.0,
+    "bytes": 402428
+  },
+  "/audio/sv/practice/e9351e2e23f89941.mp3": {
+    "kind": "practice",
+    "title": "What time is it?",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -10,
+    "durationSec": 5.4,
+    "bytes": 33212
+  },
+  "/audio/sv/practice/f35666e5ecd60d4a.mp3": {
+    "kind": "practice",
+    "title": "Lecture: citation practice",
+    "voices": [
+      "sv-SE-SofieNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 53.9,
+    "bytes": 323948
+  },
+  "/audio/sv/practice/f98defbb693cc365.mp3": {
+    "kind": "practice",
+    "title": "Radio commentary on food waste",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": 0,
+    "durationSec": 36.5,
+    "bytes": 219404
+  },
+  "/audio/sv/practice/fa6a191328c1bf03.mp3": {
+    "kind": "practice",
+    "title": "Conversation with a teacher",
+    "voices": [
+      "sv-SE-MattiasNeural"
+    ],
+    "turns": 1,
+    "rate": -5,
+    "durationSec": 38.8,
+    "bytes": 233660
+  }
+}
