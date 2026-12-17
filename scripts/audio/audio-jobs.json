@@ -1,0 +1,1027 @@
+[
+  {
+    "kind": "practice",
+    "title": "A phone greeting",
+    "name": "a4ca591185a5d3a1",
+    "out": "public/audio/sv/practice/a4ca591185a5d3a1.mp3",
+    "url": "/audio/sv/practice/a4ca591185a5d3a1.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej, jag heter Anna Lindberg. Jag ringer från vårdcentralen i Uppsala."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "What time is it?",
+    "name": "e9351e2e23f89941",
+    "out": "public/audio/sv/practice/e9351e2e23f89941.mp3",
+    "url": "/audio/sv/practice/e9351e2e23f89941.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Ursäkta, vad är klockan? Den är kvart över tio."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At the till",
+    "name": "14232df78ec3b7df",
+    "out": "public/audio/sv/practice/14232df78ec3b7df.mp3",
+    "url": "/audio/sv/practice/14232df78ec3b7df.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Det blir hundrafemtio kronor, tack. Vill du betala med kort eller kontant?"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Where do you live now?",
+    "name": "125bc0e96243427c",
+    "out": "public/audio/sv/practice/125bc0e96243427c.mp3",
+    "url": "/audio/sv/practice/125bc0e96243427c.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Jag heter Ahmed. Jag kommer från Somalia, men nu bor jag i Göteborg med min familj."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The train announcement",
+    "name": "5b32723a255734b1",
+    "out": "public/audio/sv/practice/5b32723a255734b1.mp3",
+    "url": "/audio/sv/practice/5b32723a255734b1.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Tåget till Stockholm avgår från spår fyra klockan tolv."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "A sick child",
+    "name": "9aa3036e72dd30e1",
+    "out": "public/audio/sv/practice/9aa3036e72dd30e1.mp3",
+    "url": "/audio/sv/practice/9aa3036e72dd30e1.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej, det är Karin. Min dotter har feber i dag. Hon kan inte komma till förskolan."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "In the café",
+    "name": "34fccbe61d24adce",
+    "out": "public/audio/sv/practice/34fccbe61d24adce.mp3",
+    "url": "/audio/sv/practice/34fccbe61d24adce.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Hej! Jag vill ha en kopp kaffe och en kanelbulle, tack. Ingen mjölk i kaffet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Asking the way",
+    "name": "aefb509601fb1f56",
+    "out": "public/audio/sv/practice/aefb509601fb1f56.mp3",
+    "url": "/audio/sv/practice/aefb509601fb1f56.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Ursäkta, var ligger biblioteket? Gå rakt fram och sedan till höger. Det tar fem minuter."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Working hours",
+    "name": "5dbde518d094e692",
+    "out": "public/audio/sv/practice/5dbde518d094e692.mp3",
+    "url": "/audio/sv/practice/5dbde518d094e692.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Jag jobbar på ett lager i Linköping. Jag börjar klockan sex på morgonen och slutar klockan tre."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The bus card",
+    "name": "0c5ef222cf9843e0",
+    "out": "public/audio/sv/practice/0c5ef222cf9843e0.mp3",
+    "url": "/audio/sv/practice/0c5ef222cf9843e0.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Du kan köpa ett kort för bussen i appen. Ett kort för en månad kostar niohundra kronor."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "The weather forecast",
+    "name": "a847959f9cbd0bee",
+    "out": "public/audio/sv/practice/a847959f9cbd0bee.mp3",
+    "url": "/audio/sv/practice/a847959f9cbd0bee.mp3",
+    "rate": -10,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "I morgon blir det regn i Malmö. Det blir tolv grader och det blåser mycket."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "A doctor's appointment",
+    "name": "7c02c304a4012a25",
+    "out": "public/audio/sv/practice/7c02c304a4012a25.mp3",
+    "url": "/audio/sv/practice/7c02c304a4012a25.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej, du har en tid hos doktorn på fredag klockan halv elva. Kom tio minuter före och ta med ditt personnummer."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "A message from the landlord",
+    "name": "3b8297aafea5b15e",
+    "out": "public/audio/sv/practice/3b8297aafea5b15e.mp3",
+    "url": "/audio/sv/practice/3b8297aafea5b15e.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Hej! Det är hyresvärden. Vi ska laga vattnet i ditt hus på måndag. Du har inget varmt vatten mellan klockan nio och ett."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "At Arbetsförmedlingen",
+    "name": "8af8c42557cb2c24",
+    "out": "public/audio/sv/practice/8af8c42557cb2c24.mp3",
+    "url": "/audio/sv/practice/8af8c42557cb2c24.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Välkommen! Du har en tid hos din handläggare klockan ett. Ta en nummerlapp och sätt dig ner. Vi ropar upp ditt nummer."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Plans with a friend",
+    "name": "827c71126e4925d7",
+    "out": "public/audio/sv/practice/827c71126e4925d7.mp3",
+    "url": "/audio/sv/practice/827c71126e4925d7.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej Sara! Ska vi ses på lördag? Jag kan inte på förmiddagen, men jag är ledig efter klockan två. Vi kan fika i stan."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Announcement at the station",
+    "name": "e2fbc8fac149e098",
+    "out": "public/audio/sv/practice/e2fbc8fac149e098.mp3",
+    "url": "/audio/sv/practice/e2fbc8fac149e098.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Ett meddelande till resenärer på spår tre. Tåget till Göteborg klockan 14.20 är cirka tjugo minuter försenat på grund av ett fel på ett annat tåg längre fram på banan. Tåget avgår i stället omkring 14.40 från samma spår. Ni som ska byta i Hallsberg hinner med er anslutning ändå. Vi beklagar förseningen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Phone call to the health centre",
+    "name": "4fa8ea565b5e5da6",
+    "out": "public/audio/sv/practice/4fa8ea565b5e5da6.mp3",
+    "url": "/audio/sv/practice/4fa8ea565b5e5da6.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "– Vårdcentralen Solrosen, det är Katarina.\n– Hej, jag heter Amir Hosseini. Jag har haft ont i axeln i tre veckor och det blir inte bättre.\n– Har du provat värktabletter?\n– Ja, men de hjälper bara några timmar.\n– Då tycker jag att du ska träffa en fysioterapeut i stället för en läkare. Vi har en ledig tid på torsdag klockan 13.\n– Det passar bra. Ska jag ta med något?\n– Bara ditt id-kort. Ta gärna med kläder som du kan röra dig i."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Instructions at work",
+    "name": "b5beb950c61ea085",
+    "out": "public/audio/sv/practice/b5beb950c61ea085.mp3",
+    "url": "/audio/sv/practice/b5beb950c61ea085.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Innan ni går hem i dag vill jag att alla gör tre saker. Först ska ni torka av era arbetsbord ordentligt. Sedan ska ni lämna in nycklarna i skåpet vid dörren, inte i lådan som förut. Och till sist, om ni ser att något är trasigt, skriv upp det på listan i korridoren så att kvällsskiftet vet om det. Vi hinner inte laga något i dag, men det viktiga är att felet blir dokumenterat."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Voicemail from the preschool",
+    "name": "73bac4b7ff807375",
+    "out": "public/audio/sv/practice/73bac4b7ff807375.mp3",
+    "url": "/audio/sv/practice/73bac4b7ff807375.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej, det här är Petra från förskolan. Jag ringer om Noah. Han har haft feber sedan lunch och är ganska trött nu, så han behöver hämtas i dag. Det verkar inte allvarligt, men han ska stanna hemma tills han har varit feberfri ett helt dygn. Ring gärna upp mig och säg vem som kommer och när. Om du inte kan ringa så skicka ett meddelande i appen i stället."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Conversation about housing",
+    "name": "5b11d3f58d79f697",
+    "out": "public/audio/sv/practice/5b11d3f58d79f697.mp3",
+    "url": "/audio/sv/practice/5b11d3f58d79f697.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "– Har ni hittat något boende än?\n– Ja, vi skrev på ett kontrakt i förra veckan. Det är en hyresrätt i Bagarmossen, tre rum.\n– Vad bra! Jag trodde att ni ville köpa en bostadsrätt.\n– Det ville vi först, men vi räknade på det och insåg att vi behöver spara ett par år till innan vi klarar en insats. Att hyra känns tryggare just nu.\n– Klokt tänkt. När flyttar ni in?\n– Den första februari."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Message in the supermarket",
+    "name": "5c7edf3a3a673336",
+    "out": "public/audio/sv/practice/5c7edf3a3a673336.mp3",
+    "url": "/audio/sv/practice/5c7edf3a3a673336.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Hej alla kunder! Vi vill påminna om att butiken stänger klockan 20 i kväll, alltså en timme tidigare än vanligt, eftersom vi har personalmöte. Kassorna öppnar inte efter det. Ni som handlar nu hinner bra om ni går mot kassan senast kvart i åtta. I morgon har vi vanliga öppettider igen, från klockan 8 till 21. Tack för i dag!"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Meeting at the employment service",
+    "name": "a2e6cbf8edaadb70",
+    "out": "public/audio/sv/practice/a2e6cbf8edaadb70.mp3",
+    "url": "/audio/sv/practice/a2e6cbf8edaadb70.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "– Så du har arbetat som svetsare i sex år i ditt hemland?\n– Ja, men jag har inga papper med mig. De försvann när vi flyttade.\n– Det behöver inte vara ett hinder. Det finns en möjlighet att göra ett praktiskt prov där du visar vad du kan, och då får du ett intyg på svenska.\n– Det låter bra. Kostar det något?\n– Nej, inte för dig. Men du måste vara inskriven hos oss, och det är du ju. Jag skickar informationen till dig i dag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Local radio news",
+    "name": "17a71092c943dfee",
+    "out": "public/audio/sv/practice/17a71092c943dfee.mp3",
+    "url": "/audio/sv/practice/17a71092c943dfee.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Och så till lokala nyheter. Den gamla simhallen i centrum stänger den sista augusti för en omfattande renovering. Kommunen räknar med att arbetet tar drygt ett år. Under tiden kan skolklasser och allmänhet använda bassängen i Ekhagen, dit extra bussar sätts in på eftermiddagarna. Föreningarna som tränar på kvällarna har däremot ännu inte fått besked om var de ska hålla till."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Conversation with a teacher",
+    "name": "fa6a191328c1bf03",
+    "out": "public/audio/sv/practice/fa6a191328c1bf03.mp3",
+    "url": "/audio/sv/practice/fa6a191328c1bf03.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "– Hej Leila, har du en minut? Jag ville prata om Adam.\n– Är det något som har hänt?\n– Nej då, ingenting allvarligt. Han läser jättebra, men han säger nästan aldrig något på lektionerna. Jag tror att han är rädd för att svara fel.\n– Hemma pratar han hela tiden.\n– Det tror jag säkert. Jag tänkte att vi kunde låta honom förbereda ett svar i förväg några gånger, så att han vänjer sig. Vad säger du om det?\n– Det låter som en bra idé."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Call to the landlord",
+    "name": "3cbdb7afb25f8e8f",
+    "out": "public/audio/sv/practice/3cbdb7afb25f8e8f.mp3",
+    "url": "/audio/sv/practice/3cbdb7afb25f8e8f.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "– Hej, jag bor på Nygatan 8 och ringer om en vattenläcka under diskbänken.\n– Hur länge har det läckt?\n– Sedan i går kväll. Jag har ställt en hink under, men den blir full på några timmar.\n– Okej, det är inte akut men det ska inte vänta heller. Vår rörmokare kan komma på fredag förmiddag. Är du hemma då?\n– Nej, jag jobbar. Men min syster har en nyckel och kan öppna.\n– Perfekt, då skriver jag så. Be henne vara på plats vid nio."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Information at the pharmacy",
+    "name": "3ae4c9ac3d8caabc",
+    "out": "public/audio/sv/practice/3ae4c9ac3d8caabc.mp3",
+    "url": "/audio/sv/practice/3ae4c9ac3d8caabc.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Här är din medicin. Du ska ta en tablett på morgonen och en på kvällen, alltid tillsammans med mat, annars kan du få ont i magen. Kuren är tio dagar lång och det är viktigt att du tar alla tabletterna även om du känner dig bättre efter tre eller fyra dagar. Om du får utslag på huden ska du sluta ta medicinen och kontakta vården. Har du några frågor?"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Message to a friend",
+    "name": "6873571f2ef1e522",
+    "out": "public/audio/sv/practice/6873571f2ef1e522.mp3",
+    "url": "/audio/sv/practice/6873571f2ef1e522.mp3",
+    "rate": -8,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Hej Nadia, det är Karin. Jag ville bara säga att jag inte hinner till middagen på lördag ändå. Min svärmor har blivit sjuk och vi måste åka till Malmö och hjälpa henne över helgen. Jag är verkligen ledsen, jag hade sett fram emot det. Kan vi ta det nästa lördag i stället? Jag bjuder hem er då. Ring mig när du har tid!"
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Job interview",
+    "name": "1758d21fcc94f7a6",
+    "out": "public/audio/sv/practice/1758d21fcc94f7a6.mp3",
+    "url": "/audio/sv/practice/1758d21fcc94f7a6.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "– Du har jobbat inom hemtjänsten i två år. Vad var det svåraste?\n– I början var det tiden. Man har många besök på ett pass och jag ville sitta kvar och prata med varje person.\n– Hur löste du det?\n– Jag lärde mig att planera rutten bättre, så att jag inte körde fram och tillbaka i onödan. Då fick jag några extra minuter hos var och en. Men jag tycker fortfarande att den delen är svår.\n– Det är ett ärligt svar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Information at the library",
+    "name": "c075efe61cc457c9",
+    "out": "public/audio/sv/practice/c075efe61cc457c9.mp3",
+    "url": "/audio/sv/practice/c075efe61cc457c9.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Välkommen till biblioteket! Här är några saker som är bra att veta. Lånekortet är gratis och du får det direkt om du visar legitimation. Böcker lånar du i fyra veckor och du kan förlänga lånet själv på nätet, om ingen annan står i kö för boken. Vi tar inte ut någon avgift för barnböcker som lämnas in för sent, men för vuxenböcker kostar det tio kronor per vecka."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Colleagues discussing a schedule",
+    "name": "253235b910a7a0b3",
+    "out": "public/audio/sv/practice/253235b910a7a0b3.mp3",
+    "url": "/audio/sv/practice/253235b910a7a0b3.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "– Har du sett att vi ska börja klockan sex på måndagar från och med januari?\n– Ja, jag läste mejlet. Ärligt talat blir det svårt för mig. Förskolan öppnar inte förrän halv sju.\n– Har du sagt det till Marianne?\n– Inte än. Jag tänkte ta upp det på arbetsplatsträffen på torsdag, så att alla hör. Jag tror att jag inte är ensam om problemet.\n– Nej, det tror jag inte heller. Jag stöttar dig."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Team meeting on deadlines",
+    "name": "a47f3f8b6a46e9f8",
+    "out": "public/audio/sv/practice/a47f3f8b6a46e9f8.mp3",
+    "url": "/audio/sv/practice/a47f3f8b6a46e9f8.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Då kör vi. Innan vi går in på siffrorna vill jag bara säga en sak om tidsplanen. Ni har hört mig säga att vi ska bli klara till den femtonde. Det står jag fast vid. Men jag vill inte att någon jobbar över för att hinna. Om det inte går ihop är det inte ni som har misslyckats, det är jag som har planerat fel, och då gör vi om planen. Hör av er tidigt i så fall. Det värsta som kan hända är att jag får veta det den fjortonde."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Radio segment on cycling in Malmö",
+    "name": "a9e7ec63beebf201",
+    "out": "public/audio/sv/practice/a9e7ec63beebf201.mp3",
+    "url": "/audio/sv/practice/a9e7ec63beebf201.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Och så till trafiken. I Malmö byggs det nu ytterligare cykelbanor i de södra delarna av staden. Kommunen räknar med att arbetet pågår hela hösten. Under tiden leds cykeltrafiken om, och det kan bli trångt vid Södervärn på morgnarna. Vår reporter har pratat med boende i området, och bilden är blandad. Många är positiva till satsningen på lång sikt, men flera påpekar att omledningen är dåligt skyltad och att man lätt hamnar ute bland bilarna utan att förstå hur det gick till."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Colleagues discussing a new tool",
+    "name": "8c651e632638275e",
+    "out": "public/audio/sv/practice/8c651e632638275e.mp3",
+    "url": "/audio/sv/practice/8c651e632638275e.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "— Har du testat det nya systemet? — Ja. Ärligt talat är det ju snabbare, det ska det ha. — Men? — Nej, inget men. Fast jag märker att jag inte längre vet varför vi gör som vi gör. Förut satt jag och räknade själv och då förstod jag om något var konstigt. Nu kommer ett svar och jag har ingen känsla för om det är rimligt. — Så du vill tillbaka till det gamla? — Nej, absolut inte. Jag vill bara att vi pratar om vem som ska upptäcka felen nu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Voicemail from a health centre",
+    "name": "7c63e55c125db1b0",
+    "out": "public/audio/sv/practice/7c63e55c125db1b0.mp3",
+    "url": "/audio/sv/practice/7c63e55c125db1b0.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Hej, det här är Karin från vårdcentralen, jag söker Jonas Lindqvist. Det gäller provsvaren du lämnade i förra veckan. Det är ingenting akut, så du behöver inte bli orolig när du hör det här meddelandet. Men vi vill gärna gå igenom dem tillsammans i stället för att skicka dem i ett brev, för det är ett par värden som behöver förklaras. Ring gärna tillbaka på samma nummer före klockan tre, så bokar vi en tid. Hör jag inget av dig så ringer jag igen på fredag."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Panel discussion on housing",
+    "name": "4d38bc1bb9a29781",
+    "out": "public/audio/sv/practice/4d38bc1bb9a29781.mp3",
+    "url": "/audio/sv/practice/4d38bc1bb9a29781.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "— Vi är alltså överens om att det byggs för lite. — Nej, det är vi faktiskt inte. Det byggs ganska mycket, men det byggs fel. Ser man på siffrorna för de senaste åren så har det tillkommit gott om lägenheter i de dyrare segmenten, medan det som en person med en vanlig ingångslön har råd med knappt tillkommit alls. Så när vi säger bostadsbrist döljer vi vad vi menar. Det råder ingen brist på bostäder i allmänhet. Det råder brist på bostäder till ett pris som fungerar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Union representative at a workplace",
+    "name": "3d3742b2d3cd0c91",
+    "out": "public/audio/sv/practice/3d3742b2d3cd0c91.mp3",
+    "url": "/audio/sv/practice/3d3742b2d3cd0c91.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej allihop, jag tar två minuter innan ni går på lunch. Som ni vet är förhandlingen om det nya schemat i gång. Jag vill bara vara tydlig med en sak: ingenting är beslutat än, oavsett vad ni har hört i fikarummet. Nästa möte med arbetsgivaren är på tisdag, och efter det skickar jag ut ett kort referat till alla, även till er som inte är medlemmar. Har ni synpunkter vill jag ha dem före tisdag, inte efter. Efteråt är det för sent att ta med dem in i rummet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Interview with a researcher",
+    "name": "2ce36f66a9da2325",
+    "out": "public/audio/sv/practice/2ce36f66a9da2325.mp3",
+    "url": "/audio/sv/practice/2ce36f66a9da2325.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "— Er studie visar alltså att fyradagarsvecka fungerar? — Nej, det är precis vad den inte visar, och det är därför jag är här. Vår studie följde fjorton arbetsplatser under ett år, och resultaten går åt olika håll. Där arbetet gick att avgränsa tydligt gick det bra. Där arbetet bestod av att finnas tillgänglig för andra flyttades bara belastningen till kollegorna. Att sammanfatta det som att det fungerar är att göra våra deltagare en otjänst. Frågan är inte om, utan var."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Announcement at a train station",
+    "name": "48e8c7ca0fcc2d30",
+    "out": "public/audio/sv/practice/48e8c7ca0fcc2d30.mp3",
+    "url": "/audio/sv/practice/48e8c7ca0fcc2d30.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Vi ber om uppmärksamhet för ett meddelande. Tåget mot Stockholm Central, avgång 16.42, är cirka tjugo minuter försenat. Tåget avgår från spår fyra, alltså inte spår två som står på tavlan. Ni som ska byta i Södertälje hinner med anslutningen ändå, den väntar in oss. Ni som ska vidare mot Västerås behöver däremot vända er till personalen i informationen, eftersom den anslutningen inte kan invänta oss. Vi beklagar förseningen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Two colleagues on a new hire",
+    "name": "22753ed3bbdccd25",
+    "out": "public/audio/sv/practice/22753ed3bbdccd25.mp3",
+    "url": "/audio/sv/practice/22753ed3bbdccd25.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "— Vad tyckte du om den sista kandidaten? — Han var trevlig. — Det där sa du på ett sätt som betyder något annat. — Jo. Han svarade jättebra på allt jag frågade. Men han ställde inte en enda fråga tillbaka. Inte en. Och tjänsten går ut på att ta reda på vad kunden egentligen behöver. — Så du menar att han inte klarar jobbet? — Jag menar att jag inte fick se det som jag behövde se. Det är inte samma sak. Jag skulle vilja ha ett samtal till."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Information at a parents' evening",
+    "name": "87a2928839607ac9",
+    "out": "public/audio/sv/practice/87a2928839607ac9.mp3",
+    "url": "/audio/sv/practice/87a2928839607ac9.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Välkomna till föräldramötet. En sak jag vill ta upp direkt är mobiltelefonerna. Från och med i höst samlar vi in dem på morgonen och lämnar tillbaka dem när dagen är slut. Jag vet att en del av er tycker att det är onödigt hårt, och jag förstår att ni vill kunna nå era barn. Ni når dem via expeditionen, precis som förr i tiden. Det handlar inte om att vi tror illa om eleverna. Det handlar om att de själva har bett oss om hjälp att låta bli."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Radio commentary on food waste",
+    "name": "f98defbb693cc365",
+    "out": "public/audio/sv/practice/f98defbb693cc365.mp3",
+    "url": "/audio/sv/practice/f98defbb693cc365.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Varje gång matsvinn diskuteras hamnar ansvaret hos konsumenten. Planera bättre, lukta på mjölken, handla inte hungrig. Allt det där stämmer, och allt det där är småpotatis. Det mesta försvinner långt innan maten når din kyl, i led som ingen av oss ser. Att lägga hela ansvaret på hushållet är bekvämt, för hushållet klagar inte tillbaka. Jag säger inte att du ska sluta planera dina inköp. Jag säger att om du gör allting rätt har du fortfarande bara rört vid den lilla delen."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Call to customer service",
+    "name": "47945bea0b9b5ad4",
+    "out": "public/audio/sv/practice/47945bea0b9b5ad4.mp3",
+    "url": "/audio/sv/practice/47945bea0b9b5ad4.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "— Hej, jag ringer om fakturan jag fick i går. Den är på ett belopp jag inte känner igen. — Jag ska titta. Jaha, jag ser den. Där ligger ett startavgift med som egentligen skulle ha tagits bort när ni bytte abonnemang i mars. — Så jag ska inte betala den? — Du ska betala fakturan, men vi skickar en kreditering på mellanskillnaden inom några dagar. Betala hela beloppet så det inte går till påminnelse, så får du tillbaka det. Jag lägger en anteckning på ärendet nu."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Manager on workplace culture",
+    "name": "48904325b946748d",
+    "out": "public/audio/sv/practice/48904325b946748d.mp3",
+    "url": "/audio/sv/practice/48904325b946748d.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "När jag kom hit från ett företag i Tyskland tog det mig ett halvår att förstå mötena. Jag trodde att mötet var där man bestämde. Jag argumenterade hårt, vann diskussionen och gick därifrån nöjd. Sedan hände ingenting. Det tog tid innan någon var vänlig nog att förklara att jag hade vunnit fel rum. Förankringen sker innan, i småprat, i korridoren. Mötet är där man bekräftar det som redan är förankrat. Jag tycker fortfarande att det är långsamt. Men jag har slutat kalla det otydligt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Library workshop announcement",
+    "name": "28e0852b0e38b97b",
+    "out": "public/audio/sv/practice/28e0852b0e38b97b.mp3",
+    "url": "/audio/sv/practice/28e0852b0e38b97b.mp3",
+    "rate": -5,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hej och välkomna hit till stadsbiblioteket. Innan vi börjar vill jag säga något om upplägget. Det här är inte en föreläsning där jag pratar i två timmar. Ni kommer att få sitta vid datorerna och göra själva nästan hela tiden, och jag går runt. Har ni inte tagit med er en egen dator gör det ingenting, vi har tio att låna ut här inne. Däremot behöver ni ett lånekort för att logga in, så saknar ni det får ni ordna det i disken där ute först. Det tar två minuter."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Podcast on winter darkness",
+    "name": "34ce3722cae20960",
+    "out": "public/audio/sv/practice/34ce3722cae20960.mp3",
+    "url": "/audio/sv/practice/34ce3722cae20960.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Alla som flyttar hit får samma råd i november: gå ut i dagsljuset, köp en lampa, ta D-vitamin. Bra råd, allihop. Men det ingen säger är att det inte bara är ljuset som försvinner. Det är också att alla andra gör samma sak samtidigt, alltså går hem. Och sitter man ensam blir mörkret dubbelt. Min poäng är att en lampa löser hälften av problemet. Den andra halvan löser man genom att fråga någon om de vill ta en promenad, även om det känns fånigt i mörkret klockan tre."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: memory and reconstruction",
+    "name": "d7b09c8bf06693f2",
+    "out": "public/audio/sv/practice/d7b09c8bf06693f2.mp3",
+    "url": "/audio/sv/practice/d7b09c8bf06693f2.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Välkomna. Vi ska i dag tala om minnet, och jag vill börja med att avliva en bild som sitter förvånansvärt djupt. Vi talar gärna om minnet som ett arkiv: någonstans ligger händelsen bevarad, och att minnas vore då att hämta fram den. Den bilden stämmer illa med vad kognitionsforskningen numera beskriver. Varje gång vi återkallar en händelse konstruerar hjärnan den i praktiken på nytt, och under den konstruktionen kan det vi vet i dag färga det vi tror oss minnas från i går. Notera vad detta innebär. Ett minne som känns särskilt levande behöver inte vara mer korrekt; känslan av säkerhet och graden av tillförlitlighet är två skilda ting, och de samvarierar sämre än man skulle önska. Jag säger inte att minnet är opålitligt i någon allmän mening — för det mesta fungerar det utmärkt. Poängen är snarare att dess uppgift inte är att bevara, utan att vara användbart. Och det är därför den arkivmetafor vi lånar från datatekniken leder oss fel just där det spelar roll, till exempel när ett vittnesmål ska värderas i en rättssal."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar: correlation and causation",
+    "name": "e3e818a1838bca7c",
+    "out": "public/audio/sv/practice/e3e818a1838bca7c.mp3",
+    "url": "/audio/sv/practice/e3e818a1838bca7c.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Jag tycker att materialet talar sitt tydliga språk. De kommuner som satsade mest per invånare har också bäst utfall. Sambandet är starkt."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Det är det. Men vad har du för skäl att läsa sambandet i den riktning du gör?"
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Att satsningen kom först i tid?"
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Det utesluter en del, men inte det viktigaste. Fundera på vilka kommuner som över huvud taget har råd att satsa."
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": -14,
+        "text": "Ja, just det — de som redan har en stark skattebas. Och den styr ju rimligen utfallet på egen hand."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Precis dit ville jag. Vi har då en tredje storhet som påverkar båda de storheter vi mäter, och sambandet mellan dem kan vara fullkomligt äkta utan att vara orsakande. Notera att detta inte är en invändning mot era siffror. Siffrorna är vad de är. Invändningen gäller vad ni tillåter er att sluta er till från dem, och den skillnaden är hela poängen med det här momentet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: the rebound effect",
+    "name": "366dfcfd901ff257",
+    "out": "public/audio/sv/practice/366dfcfd901ff257.mp3",
+    "url": "/audio/sv/practice/366dfcfd901ff257.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Vi kommer nu till något som brukar överraska, nämligen varför effektivisering inte alltid ger den besparing man räknat med. Anta att en teknik gör det hälften så dyrt att värma en bostad. Den självklara slutsatsen vore att energianvändningen halveras. Men priset styr också hur mycket vi efterfrågar. När uppvärmningen blir billig höjer många temperaturen någon grad, tar det där extrarummet i bruk, och pengarna som frigörs går kanske till en resa. Nettoeffekten blir alltså mindre än den beräknade — ibland betydligt mindre. Fenomenet brukar kallas rekyleffekt. Jag vill vara noga på en punkt, för det här missförstås ofta: detta är inte ett argument mot effektivisering. Effektiviseringen är fortfarande en vinst. Vad det är ett argument mot är att räkna hem den vinsten i förväg med antagandet att beteendet står stilla medan tekniken förändras. Det antagandet är, milt uttryckt, inte särskilt väl underbyggt."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: peer review",
+    "name": "5d42792c5a157256",
+    "out": "public/audio/sv/practice/5d42792c5a157256.mp3",
+    "url": "/audio/sv/practice/5d42792c5a157256.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Många av er kommer att möta kollegial granskning för första gången i vår, så låt mig säga något om vad den faktiskt gör. Ett vanligt missförstånd är att granskningen skulle garantera att en artikel är sann. Det gör den inte, och den utger sig inte heller för det. Vad granskaren rimligen kan bedöma är om frågan är klart ställd, om metoden är beskriven så att någon annan skulle kunna upprepa den, och om slutsatserna håller sig inom vad materialet bär. Om resultatet sedan står sig avgörs inte i granskningen utan efteråt, när andra försöker göra om studien och lyckas eller misslyckas. Granskningen är alltså ett filter, inte ett sigill. Jag betonar detta därför att den som förväntar sig ett sigill blir djupt besviken första gången en granskad artikel visar sig felaktig — och drar då gärna den förhastade slutsatsen att hela systemet vore värdelöst. Det följer inte alls."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar: sample selection",
+    "name": "af7860ac09b944e1",
+    "out": "public/audio/sv/practice/af7860ac09b944e1.mp3",
+    "url": "/audio/sv/practice/af7860ac09b944e1.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Vi fick in nästan tolvhundra svar via enkäten. Med den svarsmängden borde slumpfelet vara försumbart."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Det är riktigt räknat. Hur distribuerades enkäten?"
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Den låg öppen på webbplatsen, så vem som helst kunde svara."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Då är det värt att stanna upp. Vilka besöker den där webbplatsen, och vilka av dem tar sig tid att fylla i en enkät?"
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "De som redan är engagerade i frågan, antar jag."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Sannolikt. Och notera vad det gör med ert resonemang. Ett stort urval minskar slumpfelet, men det gör ingenting åt en skevhet i vem som hamnar i urvalet från början. Tvärtom: fler svar av samma slag ger er en snävare felmarginal kring ett värde som ändå är förskjutet. Ni blir alltså mer säkra på ett svar som är fel. Det är därför storleken aldrig ensam räddar en undersökning."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: language change",
+    "name": "cc4345d243c972f4",
+    "out": "public/audio/sv/practice/cc4345d243c972f4.mp3",
+    "url": "/audio/sv/practice/cc4345d243c972f4.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Ni har säkert stött på uppfattningen att språket håller på att förfalla — att ungdomen inte längre kan skriva, att lånorden tränger undan svenskan, och så vidare. Klagomålet har en lång historia, och det är just historien som gör det intressant. Om varje generation sedan flera hundra år tillbaka haft rätt i att språket förfaller, skulle svenskan vid det här laget vara obrukbar. Den är den uppenbarligen inte. Vad vi ser är i stället en systematisk förväxling. Det som uppfattas som förfall är i regel förändring, och förändringen värderas negativt därför att den avviker från det tillstånd som talaren råkade lära sig i sin ungdom. Med det sagt vill jag inte att ni drar slutsatsen att alla språkliga val vore likvärdiga i alla lägen. Det finns registerskillnader, och den som skriver en vetenskaplig uppsats gör klokt i att följa dess konventioner. Men det är en fråga om anpassning till sammanhang — inte om språkets hälsa."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: screening and false positives",
+    "name": "de69af04ba453d85",
+    "out": "public/audio/sv/practice/de69af04ba453d85.mp3",
+    "url": "/audio/sv/practice/de69af04ba453d85.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Låt oss ta ett räkneexempel som brukar sätta myror i huvudet. Anta ett test som är nittionio procent träffsäkert, och ett tillstånd som förekommer hos en på tiotusen. Testa hela befolkningen. Bland tiotusen personer finns då i genomsnitt en sjuk, som testet med stor sannolikhet hittar. Men bland de nästan tiotusen friska ger testet utslag på ungefär en procent — alltså omkring hundra personer. Av alla som får ett positivt besked är därmed den övervägande majoriteten friska. Testet är inte dåligt; det är basfrekvensen som gör arbetet. Vad detta lär oss är att ett tests värde inte kan bedömas utan att man känner till hur vanligt tillståndet är i den grupp man testar. Och det är därför massundersökningar av sällsynta tillstånd, hur välmenande de än är, kan orsaka mer oro och mer överbehandling än de förhindrar."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar: choosing a research question",
+    "name": "393b95cdd48cb40b",
+    "out": "public/audio/sv/practice/393b95cdd48cb40b.mp3",
+    "url": "/audio/sv/practice/393b95cdd48cb40b.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Jag vill skriva om digitaliseringens effekter på arbetslivet."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Ett angeläget område. Men som frågeställning betraktad — vad skulle kunna motbevisa den?"
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Hur menar du?"
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Om ditt material visade sig peka åt ett annat håll än du väntat, vilket påstående vore det då som föll? Så som frågan är formulerad nu kan varje tänkbart utfall rymmas i den. Då har du en rubrik, inte en fråga."
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Så jag ska smalna av den?"
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Avsmalning i sig är inte poängen — man kan vara smal och ändå vag. Poängen är att formulera något som skulle kunna visa sig vara fel. Välj en yrkesgrupp, en avgränsad tidsperiod, och ett påstående om vad som skedde med den. Då har du något att pröva. Och först då kan vi diskutera vilket material du behöver."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: the commons",
+    "name": "a3d6bd917b82ab4a",
+    "out": "public/audio/sv/practice/a3d6bd917b82ab4a.mp3",
+    "url": "/audio/sv/practice/a3d6bd917b82ab4a.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Den gängse framställningen av allmänningens tragedi lyder ungefär så här: en resurs som alla får bruka kommer att överutnyttjas, eftersom var och en bär hela vinsten av sitt uttag men bara en bråkdel av kostnaden. Logiken är oantastlig — givet premisserna. Och det är premisserna jag vill att ni granskar. Modellen förutsätter nämligen brukare som inte kommunicerar, inte kan sanktionera varandra och inte har någon gemensam framtid. Under de villkoren stämmer slutsatsen. Men verkliga allmänningar ser sällan ut så. Fiskelag, betesmarker, bevattningssystem — där finns i regel kännedom om varandra, informella regler och möjlighet att utesluta den som missbrukar. Där har man historiskt ofta förvaltat resursen uthålligt under mycket lång tid, utan vare sig privatisering eller statlig reglering. Vad modellen alltså beskriver är inte allmänningar i allmänhet, utan allmänningar berövade sina sociala institutioner. Det är en avgörande skillnad, och den försvinner varje gång slutsatsen citeras utan sina premisser."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: educational segregation",
+    "name": "842e485660d7c696",
+    "out": "public/audio/sv/practice/842e485660d7c696.mp3",
+    "url": "/audio/sv/practice/842e485660d7c696.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "I dag ska vi tala om skolsegregation, och jag vill inleda med en distinktion som ofta går förlorad i debatten. Att elever med olika bakgrund går i olika skolor är ett förhållande. Att detta förhållande leder till olika resultat är ett annat. Det första behöver inte medföra det andra — men det gör det i regel, och skälen till varför är det vi ska ägna oss åt. En återkommande invändning lyder att segregationen bara speglar boendemönster, och att skolan därmed inte gärna kan hållas ansvarig. Invändningen har en kärna av sanning, men den bevisar mindre än den utger sig för. Även om uppdelningen skulle vara helt given av var familjerna bor, återstår frågan hur resurser och erfarna lärare fördelas mellan de skolor som uppstår. Den fördelningen är inte given av boendemönstret. Den beslutas. Att skjuta över hela förklaringen på bostadsmarknaden är därför ett sätt att göra en aktiv fördelningsfråga till en passiv omständighet."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar: interview methodology",
+    "name": "50deee5a730d9d0f",
+    "out": "public/audio/sv/practice/50deee5a730d9d0f.mp3",
+    "url": "/audio/sv/practice/50deee5a730d9d0f.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Jag frågade rakt ut om de upplevde att arbetsbelastningen var ohållbar, och nästan alla höll med. Det stärker ju min hypotes."
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": -14,
+        "text": "Men formulerade du frågan så? Ordagrant?"
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Ja, ungefär så."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Då har vi något att tala om. Lägg märke till att din fråga innehåller sitt eget svar. Du erbjuder en färdig beskrivning och ber personen bekräfta eller avvisa den — och att avvisa en beskrivning som intervjuaren själv lagt fram kräver ett visst mått av obekvämlighet. De flesta väljer den vänligare vägen."
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Så svaren är värdelösa?"
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Nej, men de mäter delvis något annat än du tror. De säger något om vad som är lätt att instämma i. Hade du i stället bett dem beskriva en vanlig arbetsdag hade beskrivningen fått komma från dem — och då hade instämmandet inte varit tillgängligt som genväg."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: migration and labour markets",
+    "name": "507dde02821dbacd",
+    "out": "public/audio/sv/practice/507dde02821dbacd.mp3",
+    "url": "/audio/sv/practice/507dde02821dbacd.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Frågan om invandringens effekter på löner och sysselsättning hör till dem där forskningsläget brukar beskrivas som splittrat. Jag vill nyansera den beskrivningen. Splittringen är nämligen mindre än den ser ut, och den beror till stor del på att olika studier ställer olika frågor utan att säga det. En studie som mäter effekten på hela arbetsmarknaden och en studie som mäter effekten inom ett enskilt yrke med hög konkurrens kommer att nå olika resultat — och båda kan ha rätt. Ytterligare en källa till skenbar oenighet är tidsperspektivet: en effekt som är påtaglig efter ett år kan vara utjämnad efter tio, eftersom både kapital och människor rör på sig. Att hänvisa till forskningen i bestämd form, som om den talade med en enda röst, är därför nästan alltid ett tecken på att någon plockat den studie som passar. Det gäller åt båda hållen i den här debatten, och jag ber er notera det när ni läser inför nästa vecka."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: citation practice",
+    "name": "f35666e5ecd60d4a",
+    "out": "public/audio/sv/practice/f35666e5ecd60d4a.mp3",
+    "url": "/audio/sv/practice/f35666e5ecd60d4a.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Ett par ord om referenshantering innan ni börjar skriva. Många uppfattar referenser som en formalitet — en uppsättning regler om punkter och parenteser som någon hittat på för att göra livet svårare. Jag förstår känslan, men den missar vad referensen är till för. En referens är ett erbjudande till läsaren: här kan du gå och kontrollera mig. Den gör ert påstående prövbart av någon annan än er själva, och det är hela skillnaden mellan ett vetenskapligt påstående och ett tyckande. Formatet i sig är visserligen godtyckligt; att vi skriver årtalet inom parentes har inget djupare skäl än att vi kommit överens om det. Men konsekvensen i formatet är inte godtycklig, för det är den som gör källan möjlig att hitta. Så var noggranna — inte därför att jag kräver det, utan därför att en referens som ingen kan följa är en referens som inte gör sitt jobb."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Lecture: cycling infrastructure",
+    "name": "18add70631622485",
+    "out": "public/audio/sv/practice/18add70631622485.mp3",
+    "url": "/audio/sv/practice/18add70631622485.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "När en kommun överväger att bygga ut cykelvägnätet efterfrågas i regel ett underlag: hur många cyklar i dag på den aktuella sträckan? Frågan verkar rimlig, och det är just därför den är farlig. Låt oss tänka igenom vad den mäter. Antalet cyklister på en sträcka utan cykelbana speglar hur många som är beredda att cykla under de nuvarande villkoren — alltså i blandtrafik, ofta bredvid tunga fordon. Det är en liten och ganska särskild grupp. De som avstår just på grund av villkoren syns inte i mätningen, av det enkla skälet att de inte är där. Underlaget säger alltså ingenting om efterfrågan på den anläggning som övervägs; det säger något om efterfrågan på dess frånvaro. Att ändå använda det som beslutsgrund ger en cirkel: vi bygger inte där ingen cyklar, och ingen cyklar där vi inte byggt. Ni kommer att stöta på den här figuren i många planeringssammanhang, och den är sällan lika synlig som här."
+      }
+    ]
+  },
+  {
+    "kind": "practice",
+    "title": "Seminar: replication",
+    "name": "6c5c38509c6ee143",
+    "out": "public/audio/sv/practice/6c5c38509c6ee143.mp3",
+    "url": "/audio/sv/practice/6c5c38509c6ee143.mp3",
+    "rate": 0,
+    "turns": [
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Om ett resultat inte går att upprepa måste väl den ursprungliga studien ha varit felaktig?"
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Det är den vanligaste tolkningen, och den är för snabb. Vad kan mer skilja de två studierna åt än om påståendet är sant eller falskt?"
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Urvalet, kanske. Eller att de gjort något annorlunda i genomförandet."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Just det. Och en tredje möjlighet: att effekten är verklig men mindre än man trodde, så att den ursprungliga studien helt enkelt hade tur med sitt utfall. Ingen av dessa förklaringar innebär att någon gjort något oredligt."
+      },
+      {
+        "voice": "sv-SE-MattiasNeural",
+        "pitch": 0,
+        "text": "Men då vet vi ju inte mer efter replikationen än före."
+      },
+      {
+        "voice": "sv-SE-SofieNeural",
+        "pitch": 0,
+        "text": "Jo, det gör vi. Vi vet att påståendet inte är så robust som det framstod. Det är verklig kunskap. Vad vi inte får är ett avgörande i skuldfrågan, och det är också bra — för i det ögonblick en misslyckad replikation läses som en anklagelse blir den svårare att publicera."
+      }
+    ]
+  }
+]

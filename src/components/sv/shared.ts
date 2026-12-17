@@ -56,11 +56,6 @@ export interface AttemptBody {
   selfScore?: number | string | null;
 }
 
-/** The BCP-47 voice tag for listening audio — Swedish (all tracks). */
-export function ttsLang(): string {
-  return "sv-SE";
-}
-
 /** POST a graded/echoed attempt to the submit API. DB-optional, never throws. */
 export async function submitAttempt(body: AttemptBody): Promise<SubmitResult | null> {
   try {
@@ -70,23 +65,8 @@ export async function submitAttempt(body: AttemptBody): Promise<SubmitResult | n
   }
 }
 
-/** POST a graded/echoed attempt to the MOCK submit API. Same grading, but the route
- *  withholds the key: a mock reports one aggregate estimate at the end and never shows
- *  per-item answers, so nothing it returns can be harvested mid-attempt. Which of the
- *  two behaviours you get is decided by WHICH ROUTE runs — never by a client flag.
- *
- *  Both endpoints are written out as LITERALS in their own request, rather than passed
- *  as an argument to one shared helper. A helper that takes the endpoint as a parameter
- *  is indistinguishable, to a reader and to a scanner, from one whose host comes from
- *  user input — and this pair is the whole point: which endpoint runs decides whether a
- *  key comes back. That belongs at the call site, not in a variable. */
-export async function submitMockAttempt(body: AttemptBody): Promise<SubmitResult | null> {
-  try {
-    return read(await fetch("/api/sv/mock/submit", init(body)));
-  } catch {
-    return null;
-  }
-}
+// RR-444: submitMockAttempt() is gone. The timed mock posts its whole form once, at Finish, to /api/sv/mock/submit
+// (MockFormRunner), and listening uses the pre-rendered clips (PracticeAudio), not the browser's speech voice.
 
 function init(body: AttemptBody): RequestInit {
   return {

@@ -9,12 +9,12 @@ import { ALL_EXAMS } from "@/lib/sv/registry";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiSwedish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking, full-length practice, and honest readiness estimates across the Swedish ladder — SFI Courses A–B and C–D, Swedish B1–B2, Tisus — and Medborgarskapsprovet.",
+    "AlmiSwedish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking (speaking answers are typed and graded as text), timed mocks, and honest readiness estimates across the Swedish ladder — SFI Courses A–B and C–D, Swedish B1–B2, Tisus — and Medborgarskapsprovet.",
 };
 
 const FEATURES = [
-  "Honest AI feedback on writing and speaking",
-  "Full-length timed mock across all skills, in exam order",
+  "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
+  "Timed mocks with a countdown: two Medborgarskapsprovet-style practice tests (60 questions, 90 minutes) and a short timed mock for each language exam",
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   // Listed from the registry so the plan can never advertise an exam we do not ship.
   `Every track — ${ALL_EXAMS.map((e) => e.name).join(", ")}`,
@@ -37,7 +37,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
           <p className="mt-3 text-base text-almi-text-muted">
-            One subscription. Honest AI feedback and full-length practice. Cancel anytime.
+            One subscription. Honest AI feedback and timed mocks. Cancel anytime.
           </p>
         </div>
 

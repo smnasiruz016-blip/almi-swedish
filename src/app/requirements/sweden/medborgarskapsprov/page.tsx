@@ -15,7 +15,7 @@ const PATH = "/requirements/sweden/medborgarskapsprov";
 export const metadata: Metadata = {
   title: { absolute: "Sweden's Citizenship Test (Medborgarskapsprovet): What Is Actually Known" },
   description:
-    "Sweden's new citizenship test: the society component starts with a pilot on 15 August 2026, the language test is not expected before autumn 2028, and UHR has published no pass mark. An honest guide — plus original practice.",
+    "Sweden's new citizenship test: the society component starts with a pilot on 15 August 2026, a Swedish language test is planned by October 2027, and UHR has published no pass mark. An honest guide — plus original practice.",
   alternates: { canonical: PATH },
   openGraph: {
     title: "Medborgarskapsprovet — an honest guide to Sweden's new citizenship test",
@@ -35,7 +35,7 @@ const FAQ = [
   },
   {
     q: "Is there a Swedish language test for citizenship?",
-    a: "Not yet. A language component is planned, but UHR indicates it cannot be ready before autumn 2028 at the earliest, and no CEFR level has been set for it. We do not sell practice for it, because there is nothing published to practise against. Building your Swedish on the SFI/CEFR ladder helps you either way — but it is not the citizenship language test, and we will not pretend otherwise.",
+    a: "Not yet. A Swedish language test is planned by October 2027 (by law, reading and listening by 1 October 2027 at the latest), and no CEFR level has been set for it. We do not sell practice for it, because there is nothing published to practise against. Building your Swedish on the SFI/CEFR ladder helps you either way — but it is not the citizenship language test, and we will not pretend otherwise.",
   },
   {
     q: "What does the society test cover, and what format is it?",
@@ -69,7 +69,7 @@ const KNOWN = [
 
 const UNKNOWN = [
   { k: "The pass mark", v: "Not published by UHR. We do not show one, and we do not guess." },
-  { k: "The language test", v: "Planned, but UHR indicates autumn 2028 at the earliest. No CEFR level has been set." },
+  { k: "The language test", v: "Planned by October 2027 (reading and listening first). No CEFR level has been set." },
   { k: "The settled format", v: "The 60-question / 90-minute shape is provisional and may change before the test is established." },
 ];
 
@@ -135,11 +135,12 @@ export default function Page() {
           <h2 className="text-xl font-semibold text-almi-ink">There is no language test yet</h2>
           <p className="mt-3 text-base text-almi-text">
             The citizenship requirement covers knowledge of Swedish society <em>and</em> Swedish. Only the{" "}
-            <strong>society component</strong> exists. UHR indicates a Swedish language test{" "}
-            <strong>cannot be ready before autumn 2028</strong> at the earliest, and <strong>no level has been set</strong>{" "}
+            <strong>society component</strong> exists. A Swedish language test is{" "}
+            <strong>planned by October 2027</strong> (reading and listening first), and <strong>no level has been set</strong>{" "}
             for it. We do not sell practice for a test with no published specification. Building your Swedish on the{" "}
             <Link href="/exams" className="font-semibold text-almi-coral-deep hover:underline">SFI / CEFR ladder</Link>{" "}
             helps you in daily life, at work and in study whatever happens — but it is not the citizenship language test.
+            A Swedish language test is planned by October 2027; this practice covers the society test.
           </p>
         </section>
 

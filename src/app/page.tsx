@@ -38,7 +38,7 @@ const PROMISES = [
   {
     title: "Feedback you can act on",
     detail:
-      "AI feedback on productive tasks points to what to fix next — against each exam's real criteria, level-aware, constructive and never inflated.",
+      "AI feedback on productive tasks points to what to fix next — against each exam's real criteria, level-aware, constructive and never inflated. Speaking answers are typed and graded as text, not as speech.",
   },
 ] as const;
 
@@ -46,14 +46,14 @@ const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across every track",
   "Free, unlimited auto-marked Reading, Listening and Medborgarskapsprov civic-practice sets",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official UHR result",
-  "Full timed mock for your chosen exam, with per-skill readiness and progress tracking",
+  "Timed mocks with a countdown: two Medborgarskapsprovet-style practice tests (60 questions, 90 minutes) and a short timed mock for each language exam",
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
 const FAQ = [
   {
     q: "Which Swedish exams does AlmiSwedish cover?",
-    a: "The SFI ladder — SFI Courses A–B (≈A1–A2) and C–D (≈A2–B1+) — plus general Swedish B1–B2 and Tisus (≈C1, university admission, run by Stockholms universitet), all across Reading, Listening, Writing and Speaking. And Medborgarskapsprovet, Sweden's new citizenship test of knowledge about Swedish society. You pick your exam in your account, and your practice and full mock run for it.",
+    a: "The SFI ladder — SFI Courses A–B (≈A1–A2) and C–D (≈A2–B1+) — plus general Swedish B1–B2 and Tisus (≈C1, university admission, run by Stockholms universitet), all across Reading, Listening, Writing and Speaking. And Medborgarskapsprovet, Sweden's new citizenship test of knowledge about Swedish society. You pick your exam in your account, and your practice runs for it.",
   },
   {
     q: "What do I need for Swedish citizenship?",
@@ -61,7 +61,7 @@ const FAQ = [
   },
   {
     q: "Is there a Swedish language test for citizenship?",
-    a: "Not yet. A language component is planned, but UHR indicates it will not be ready before autumn 2028 at the earliest, and no CEFR level has been set. We don't sell practice for it, because there is nothing published to practise against. The SFI/CEFR ladder here builds the Swedish you'll need either way — but it is not the citizenship language test.",
+    a: "Not yet. A Swedish language test is planned by October 2027 (reading and listening first, by law by 1 October 2027 at the latest), and no CEFR level has been set. We don't sell practice for it, because there is nothing published to practise against. The SFI/CEFR ladder here builds the Swedish you'll need either way — but it is not the citizenship language test.",
   },
   {
     q: "What score do I need to pass Medborgarskapsprovet?",
@@ -77,7 +77,7 @@ const FAQ = [
   },
   {
     q: "How much does AlmiSwedish cost?",
-    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and civic practice are free. In your free 48 hours you can also practise Writing and Speaking, with 1 AI-scored Writing and 1 AI-scored Speaking; unlimited AI feedback and the full timed mock are part of the subscription.",
+    a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and civic practice are free. In your free 48 hours you can also practise Writing and Speaking, with 1 AI-scored Writing and 1 AI-scored Speaking (speaking answers are typed and graded as text); unlimited AI feedback and the timed mocks are part of the subscription.",
   },
 ] as const;
 
@@ -213,8 +213,8 @@ export default function Home() {
             residence as the main rule, a self-sufficiency requirement, and a new{" "}
             <strong>Medborgarskapsprov</strong> for applicants aged <strong>16–66</strong>. It arrives in stages:
             the knowledge-of-society test starts with a <strong>pilot sitting on 15 August 2026</strong>, and a
-            Swedish language test follows later — UHR indicates <strong>not before autumn 2028</strong>, with no
-            level set yet.
+            Swedish language test follows later — it is planned <strong>by October 2027</strong> (reading and
+            listening first), with no level set yet.
           </p>
           <p className="mt-4 text-base text-almi-text">
             Because the details are still rolling out, UHR has published <strong>no pass mark</strong> — so we

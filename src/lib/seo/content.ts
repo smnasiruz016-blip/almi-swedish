@@ -7,7 +7,8 @@
 //   • Readiness is a per-skill band/estimate, NEVER an official UHR result.
 //   • Never state a pass mark for Medborgarskapsprovet. UHR has not published one.
 //   • Never imply the citizenship LANGUAGE test exists or that we prepare for it.
-//     UHR indicates autumn 2028 at the earliest and has set no level.
+//     A language test is planned by October 2027 (the law: reading and listening by
+//     1 Oct 2027 at the latest) and no level is set (RR-444; was "autumn 2028").
 //   • Citizenship residency: the eight-year main rule is published and may be
 //     stated, but always paired with "confirm with Migrationsverket".
 //   • Facts about Swedish institutions must be TRUE and Swedish. This file's
@@ -80,16 +81,16 @@ const SE_UNIS =
 const READINESS_LINE =
   "AlmiSwedish gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official result. AlmiSwedish is not affiliated with UHR, and UHR does not endorse unofficial practice tests, including ours.";
 const CITIZENSHIP_HEDGE =
-  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — Medborgarskapsprovet. Only the society component of that test exists: UHR's first sitting, on 15 August 2026, is a pilot. A Swedish language test is planned but UHR indicates it will not be ready before autumn 2028, and no level has been set for it. The rules are new and still moving, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
+  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — Medborgarskapsprovet. Only the society component of that test exists: UHR's first sitting, on 15 August 2026, is a pilot. A Swedish language test is planned by October 2027 (reading and listening first), and no level has been set for it. The rules are new and still moving, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
 const MISSION_LINE =
   "25% of AlmiSwedish proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
-  "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking practice with 1 AI-scored Writing and 1 AI-scored Speaking. Then $12/month for unlimited AI feedback and the full timed mock. Cancel anytime.";
+  "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking practice with 1 AI-scored Writing and 1 AI-scored Speaking (speaking answers are typed and graded as text). Then $12/month for unlimited AI feedback and the timed mocks. Cancel anytime.";
 // Medborgarskapsprovet has no Writing/Speaking — it is a single KNOWLEDGE module.
 // Offering "AI feedback on Writing and Speaking" on that page would be selling
 // something the exam does not contain.
 const CTA_LINE_KNOWLEDGE =
-  "The civic practice questions are free and unlimited — no card needed. The Swedish language ladder is free to try for 48 hours, no card. Then $12/month covers AI feedback on Writing and Speaking, and the full timed mock.";
+  "The civic practice questions are free and unlimited — no card needed. The Swedish language ladder is free to try for 48 hours, no card. Then $12/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.";
 
 // Swedish-taught degree programmes require Svenska 3 / Svenska som andraspråk 3 as
 // a GENERAL entry requirement, and Tisus is accepted as equivalent to Svenska 3.
@@ -290,8 +291,10 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     : `${exam.name} maps to CEFR ${exam.cefr}. AlmiSwedish shows an honest per-skill readiness band, not an official result.`;
 
   const skillsAssessed = isKnowledge
-    ? " It is answered as multiple-choice questions; a strong result means you know the material well."
-    : " It assesses Reading, Listening, Writing and Speaking; a strong result means being ready across all four.";
+    ? " It is answered as multiple-choice questions; a strong result means you know the material well. A Swedish language test is planned by October 2027; this practice covers the society test."
+    : exam.exam === "TISUS"
+      ? " Tisus has three parts: reading comprehension, written proficiency and oral proficiency; it has no listening part. AlmiSwedish adds lecture and seminar listening as extra practice."
+      : " It assesses Reading, Listening, Writing and Speaking; a strong result means being ready across all four.";
 
   return {
     h1: isKnowledge
@@ -342,7 +345,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     faq: [
       { q: levelQ, a: levelA },
       isKnowledge
-        ? { q: `Is there a Swedish language test for citizenship too?`, a: `Not yet. A language component is planned, but UHR indicates it cannot be ready before autumn 2028 at the earliest and no CEFR level has been set. We do not sell practice for it, because there is nothing published to practise against. The Swedish ladder on this site builds the language you'll need either way — but it is not the citizenship language test.` }
+        ? { q: `Is there a Swedish language test for citizenship too?`, a: `Not yet. A Swedish language test is planned by October 2027 (reading and listening first) and no CEFR level has been set. We do not sell practice for it, because there is nothing published to practise against. The Swedish ladder on this site builds the language you'll need either way — but it is not the citizenship language test.` }
         : { q: `Is my AlmiSwedish result official?`, a: `No — it's an honest practice estimate to guide your prep. Only the official assessment issues a real result.` },
       ...(isKnowledge
         ? [{ q: `What score do I need to pass ${exam.name}?`, a: `UHR has not published a pass mark, so nobody can honestly tell you. Anyone quoting one is guessing. The first sitting, on 15 August 2026, is a pilot (utprövningsprov) and is free of charge. Check UHR for the current details.` }]

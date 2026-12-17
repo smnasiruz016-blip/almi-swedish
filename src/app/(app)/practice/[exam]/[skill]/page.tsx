@@ -10,14 +10,16 @@ import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { examBySlug, SKILL_LABELS } from "@/lib/sv/registry";
 import { isFreeSkill } from "@/lib/sv/types";
 import type { SwedishSkill } from "@/lib/sv/types";
-import { pickPractice, stableItemId } from "@/lib/sv/items";
+import { pickPracticeFor, practiceDay, stableItemId } from "@/lib/sv/items";
 import { PracticeRunner } from "@/components/sv/PracticeRunner";
 import { ProductiveComposer } from "@/components/sv/ProductiveComposer";
 
 export default async function SkillRunnerPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ exam: string; skill: string }>;
+  searchParams: Promise<{ set?: string }>;
 }) {
   const user = await requireUser();
   const { exam: examSlug, skill: skillParam } = await params;
@@ -44,7 +46,10 @@ export default async function SkillRunnerPage({
 
   const label = SKILL_LABELS[skill];
   const objective = isFreeSkill(skill);
-  const items = pickPractice(exam.exam, skill, objective ? 8 : 4);
+  // RR-444: a set of its own for each learner, changing daily and on "Next set" (pickPracticeFor), so every item of the
+  // bank can appear. Before, every learner saw the same first items (104 of 295 reachable).
+  const setNo = Math.min(999, Math.max(0, Number.parseInt((await searchParams).set ?? "0", 10) || 0));
+  const items = pickPracticeFor(exam.exam, skill, objective ? 8 : 4, user.id, practiceDay() + setNo);
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
@@ -71,6 +76,7 @@ export default async function SkillRunnerPage({
         </div>
       ) : objective ? (
         <PracticeRunner
+          key={`${practiceDay()}-${setNo}`}
           examName={exam.name}
           skill={skill}
           resultBasis={exam.resultBasis}
@@ -91,6 +97,7 @@ export default async function SkillRunnerPage({
         />
       ) : (
         <ProductiveComposer
+          key={`${practiceDay()}-${setNo}`}
           examName={exam.name}
           skill={skill}
           items={items.map((it) => ({
@@ -105,6 +112,15 @@ export default async function SkillRunnerPage({
           }))}
         />
       )}
+
+      {items.length > 0 ? (
+        <Link
+          href={`/practice/${exam.slug}/${skillParam}?set=${setNo + 1}`}
+          className="inline-block text-sm font-semibold text-almi-coral hover:underline"
+        >
+          Next set →
+        </Link>
+      ) : null}
 
       <p className="text-xs text-almi-text-muted">
         Original to AlmiSwedish. Every readout is a per-skill readiness band for practice, not an

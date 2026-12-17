@@ -1,0 +1,4342 @@
+{
+ "version": "AlmiSwedish mocks v1",
+ "summary": {
+  "MEDBORGARSKAPSPROV": {
+   "counts": {
+    "KNOWLEDGE": 120
+   },
+   "balance": {
+    "4": {
+     "a": 30,
+     "b": 30,
+     "c": 30,
+     "d": 30
+    }
+   }
+  }
+ },
+ "items": {
+  "MEDBORGARSKAPSPROV": [
+   {
+    "title": "SE-MB-MA-01",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många ledamöter har Sveriges riksdag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "349"
+        },
+        {
+         "id": "b",
+         "text": "299"
+        },
+        {
+         "id": "c",
+         "text": "400"
+        },
+        {
+         "id": "d",
+         "text": "250"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The Riksdag has 349 members."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-02",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur ofta är det val till riksdagen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vart tredje år"
+        },
+        {
+         "id": "b",
+         "text": "Vart fjärde år"
+        },
+        {
+         "id": "c",
+         "text": "Vart femte år"
+        },
+        {
+         "id": "d",
+         "text": "Varje år"
+        }
+       ],
+       "answer": "b",
+       "explanation": "General elections every four years."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-03",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem leder regeringen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Statsministern"
+        },
+        {
+         "id": "b",
+         "text": "Kungen"
+        },
+        {
+         "id": "c",
+         "text": "Riksdagens talman"
+        },
+        {
+         "id": "d",
+         "text": "Justitieministern"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The prime minister."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-04",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken roll har kungen i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Han leder regeringen"
+        },
+        {
+         "id": "b",
+         "text": "Han är statschef men har inga politiska beslut att fatta"
+        },
+        {
+         "id": "c",
+         "text": "Han stiftar lagar"
+        },
+        {
+         "id": "d",
+         "text": "Han utser domare i Högsta domstolen och leder försvaret"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Ceremonial head of state."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-05",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många procent av rösterna måste ett parti få för att komma in i riksdagen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Minst 4 procent"
+        },
+        {
+         "id": "b",
+         "text": "Minst 2 procent"
+        },
+        {
+         "id": "c",
+         "text": "Minst 10 procent"
+        },
+        {
+         "id": "d",
+         "text": "Minst 1 procent"
+        }
+       ],
+       "answer": "a",
+       "explanation": "The 4 % threshold."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-06",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad innebär offentlighetsprincipen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Att alla regeringens och riksdagens möten måste sändas direkt på tv"
+        },
+        {
+         "id": "b",
+         "text": "Att alla måste rösta i valen"
+        },
+        {
+         "id": "c",
+         "text": "Att alla får arbeta i offentlig sektor"
+        },
+        {
+         "id": "d",
+         "text": "Att allmänheten har rätt att ta del av allmänna handlingar"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Public access to official documents."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-07",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilka är Sveriges fyra grundlagar?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Regeringsformen, brottsbalken, skollagen och socialtjänstlagen"
+        },
+        {
+         "id": "b",
+         "text": "Tryckfrihetsförordningen, arbetsmiljölagen, föräldrabalken och skattelagen"
+        },
+        {
+         "id": "c",
+         "text": "Successionsordningen, rättegångsbalken, miljöbalken, socialtjänstlagen och diskrimineringslagen"
+        },
+        {
+         "id": "d",
+         "text": "Regeringsformen, successionsordningen, tryckfrihetsförordningen och yttrandefrihetsgrundlagen"
+        }
+       ],
+       "answer": "d",
+       "explanation": "The four fundamental laws."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-08",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem får rösta i riksdagsvalet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Alla som bor i Sverige"
+        },
+        {
+         "id": "b",
+         "text": "Alla som har fyllt 16 år"
+        },
+        {
+         "id": "c",
+         "text": "Svenska medborgare som har fyllt 18 år senast på valdagen"
+        },
+        {
+         "id": "d",
+         "text": "Alla som har varit folkbokförda i Sverige i minst tre år i följd"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Citizens aged 18 on election day."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-09",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Ungefär hur många kommuner finns det i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "21"
+        },
+        {
+         "id": "b",
+         "text": "100"
+        },
+        {
+         "id": "c",
+         "text": "290"
+        },
+        {
+         "id": "d",
+         "text": "1 000"
+        }
+       ],
+       "answer": "c",
+       "explanation": "290 municipalities."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-10",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad ansvarar regionerna främst för?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Försvaret"
+        },
+        {
+         "id": "b",
+         "text": "Polisen"
+        },
+        {
+         "id": "c",
+         "text": "Grundskolan och gymnasiet"
+        },
+        {
+         "id": "d",
+         "text": "Hälso- och sjukvården"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Regions run health care."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-11",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör Justitieombudsmannen (JO)?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Granskar att myndigheter och domstolar följer lagarna"
+        },
+        {
+         "id": "b",
+         "text": "Leder polisen"
+        },
+        {
+         "id": "c",
+         "text": "Dömer i brottmål"
+        },
+        {
+         "id": "d",
+         "text": "Sköter valen"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Parliamentary ombudsman supervises authorities."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-12",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket organ är samernas folkvalda organ?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Riksdagen"
+        },
+        {
+         "id": "b",
+         "text": "Lagrådet"
+        },
+        {
+         "id": "c",
+         "text": "Länsstyrelsen"
+        },
+        {
+         "id": "d",
+         "text": "Sametinget"
+        }
+       ],
+       "answer": "d",
+       "explanation": "The Sámi Parliament."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-13",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilka är Sveriges fem nationella minoriteter?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Samer, finländare, norrmän, danskar och judar"
+        },
+        {
+         "id": "b",
+         "text": "Judar, romer, samer, sverigefinnar och tornedalingar"
+        },
+        {
+         "id": "c",
+         "text": "Romer, samer, polacker, tyskar och finländare"
+        },
+        {
+         "id": "d",
+         "text": "Tornedalingar, samer, kurder, judar, romer och sverigefinnar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "The five national minorities."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-14",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Är det tillåtet att slå barn i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, det är förbjudet sedan 1979"
+        },
+        {
+         "id": "b",
+         "text": "Ja, om det sker hemma"
+        },
+        {
+         "id": "c",
+         "text": "Ja, om barnet är äldre än tolv år"
+        },
+        {
+         "id": "d",
+         "text": "Ja, om föräldrarna är överens"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Sweden banned corporal punishment in 1979."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-15",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Får två personer av samma kön gifta sig i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja"
+        },
+        {
+         "id": "b",
+         "text": "Nej"
+        },
+        {
+         "id": "c",
+         "text": "Bara i Stockholm"
+        },
+        {
+         "id": "d",
+         "text": "Bara i Svenska kyrkan"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Since 2009."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-16",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vid vilken ålder blir man straffmyndig i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "12 år"
+        },
+        {
+         "id": "b",
+         "text": "15 år"
+        },
+        {
+         "id": "c",
+         "text": "18 år"
+        },
+        {
+         "id": "d",
+         "text": "16 år"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Criminal responsibility from 15."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-17",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad innebär religionsfrihet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Att alla som är födda i Sverige måste tillhöra Svenska kyrkan"
+        },
+        {
+         "id": "b",
+         "text": "Att man själv väljer om och vilken religion man vill ha"
+        },
+        {
+         "id": "c",
+         "text": "Att religion är förbjuden i skolan"
+        },
+        {
+         "id": "d",
+         "text": "Att staten väljer religion åt barn"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Freedom of religion."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-18",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet arbetar mot diskriminering?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Diskrimineringsombudsmannen (DO)"
+        },
+        {
+         "id": "b",
+         "text": "Skatteverket"
+        },
+        {
+         "id": "c",
+         "text": "Försäkringskassan"
+        },
+        {
+         "id": "d",
+         "text": "Kronofogden"
+        }
+       ],
+       "answer": "a",
+       "explanation": "DO."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-19",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem bestämmer vem en person ska gifta sig med?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Föräldrarna"
+        },
+        {
+         "id": "b",
+         "text": "Släkten"
+        },
+        {
+         "id": "c",
+         "text": "Personen själv"
+        },
+        {
+         "id": "d",
+         "text": "Kommunen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Forced marriage is a crime."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-20",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Varför firas nationaldagen den 6 juni?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sverige blev medlem i EU"
+        },
+        {
+         "id": "b",
+         "text": "Gustav Vasa valdes till kung 1523, och en ny regeringsform antogs 1809"
+        },
+        {
+         "id": "c",
+         "text": "Kvinnor fick rösträtt"
+        },
+        {
+         "id": "d",
+         "text": "Andra världskriget tog slut och Sverige blev medlem i FN"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Gustav Vasa 1523 and the 1809 constitution."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-21",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "När röstade kvinnor för första gången i ett riksdagsval?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1809"
+        },
+        {
+         "id": "b",
+         "text": "1866"
+        },
+        {
+         "id": "c",
+         "text": "1921"
+        },
+        {
+         "id": "d",
+         "text": "1971"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Decided 1919, first used 1921."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-22",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad var Sveriges officiella hållning under andra världskriget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Allians med Tyskland"
+        },
+        {
+         "id": "b",
+         "text": "Allians med Sovjetunionen"
+        },
+        {
+         "id": "c",
+         "text": "Medlem i Nato"
+        },
+        {
+         "id": "d",
+         "text": "Neutralitet"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Officially neutral."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-23",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Ungefär hur många svenskar utvandrade till Amerika från mitten av 1800-talet till början av 1900-talet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Över en miljon"
+        },
+        {
+         "id": "b",
+         "text": "Ungefär tiotusen"
+        },
+        {
+         "id": "c",
+         "text": "Ungefär hundratusen"
+        },
+        {
+         "id": "d",
+         "text": "Fem miljoner"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Over one million emigrated."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-24",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket land var en del av Sverige fram till 1809?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Norge"
+        },
+        {
+         "id": "b",
+         "text": "Finland"
+        },
+        {
+         "id": "c",
+         "text": "Danmark"
+        },
+        {
+         "id": "d",
+         "text": "Estland"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Finland was lost to Russia in 1809."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-25",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad kallas den period i Sveriges historia då kungen hade nästan all makt, på 1600- och 1700-talen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Enväldet"
+        },
+        {
+         "id": "b",
+         "text": "Frihetstiden"
+        },
+        {
+         "id": "c",
+         "text": "Vikingatiden"
+        },
+        {
+         "id": "d",
+         "text": "Folkhemmet"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Absolutism (enväldet)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-26",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem instiftade Nobelpriset?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Alfred Nobel"
+        },
+        {
+         "id": "b",
+         "text": "Carl von Linné"
+        },
+        {
+         "id": "c",
+         "text": "Anders Celsius"
+        },
+        {
+         "id": "d",
+         "text": "Gustav Vasa"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Alfred Nobel."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-27",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken är Sveriges största sjö?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vättern"
+        },
+        {
+         "id": "b",
+         "text": "Mälaren"
+        },
+        {
+         "id": "c",
+         "text": "Vänern"
+        },
+        {
+         "id": "d",
+         "text": "Siljan"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Vänern."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-28",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket är Sveriges högsta berg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sarek"
+        },
+        {
+         "id": "b",
+         "text": "Åreskutan"
+        },
+        {
+         "id": "c",
+         "text": "Galdhøpiggen"
+        },
+        {
+         "id": "d",
+         "text": "Kebnekaise"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Kebnekaise."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-29",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken är Sveriges största ö?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Öland"
+        },
+        {
+         "id": "b",
+         "text": "Orust"
+        },
+        {
+         "id": "c",
+         "text": "Gotland"
+        },
+        {
+         "id": "d",
+         "text": "Tjörn"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Gotland."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-30",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilka länder har landgräns mot Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Norge och Danmark"
+        },
+        {
+         "id": "b",
+         "text": "Norge och Finland"
+        },
+        {
+         "id": "c",
+         "text": "Finland och Ryssland"
+        },
+        {
+         "id": "d",
+         "text": "Danmark och Tyskland"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Norway and Finland; Denmark is linked by the Öresund Bridge."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-31",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Ungefär hur många invånare har Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ungefär 5 miljoner"
+        },
+        {
+         "id": "b",
+         "text": "Ungefär 20 miljoner"
+        },
+        {
+         "id": "c",
+         "text": "Drygt 10 miljoner"
+        },
+        {
+         "id": "d",
+         "text": "Ungefär 50 miljoner"
+        }
+       ],
+       "answer": "c",
+       "explanation": "About 10.5 million."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-32",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Finns det en lagstadgad minimilön i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja, den bestäms av riksdagen varje år och gäller alla yrken"
+        },
+        {
+         "id": "b",
+         "text": "Ja, den bestäms av kommunen"
+        },
+        {
+         "id": "c",
+         "text": "Nej, lönerna bestäms ofta i kollektivavtal"
+        },
+        {
+         "id": "d",
+         "text": "Ja, den är samma för alla yrken"
+        }
+       ],
+       "answer": "c",
+       "explanation": "No statutory minimum wage; collective agreements."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-33",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är ett kollektivavtal?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett avtal mellan två länder"
+        },
+        {
+         "id": "b",
+         "text": "Ett hyresavtal för en lägenhet"
+        },
+        {
+         "id": "c",
+         "text": "Ett avtal mellan grannar om hur man delar på en gemensam tvättstuga"
+        },
+        {
+         "id": "d",
+         "text": "Ett avtal mellan fackförbund och arbetsgivare om villkor på arbetsplatsen"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Collective agreement."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-34",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många semesterdagar per år har en anställd rätt till enligt semesterlagen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "15"
+        },
+        {
+         "id": "b",
+         "text": "30"
+        },
+        {
+         "id": "c",
+         "text": "25"
+        },
+        {
+         "id": "d",
+         "text": "20"
+        }
+       ],
+       "answer": "c",
+       "explanation": "25 days."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-35",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet hjälper arbetssökande att hitta jobb?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skatteverket"
+        },
+        {
+         "id": "b",
+         "text": "Migrationsverket"
+        },
+        {
+         "id": "c",
+         "text": "Kronofogden"
+        },
+        {
+         "id": "d",
+         "text": "Arbetsförmedlingen"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Public Employment Service."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-36",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är a-kassa?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En försäkring som kan ge ersättning om man blir arbetslös"
+        },
+        {
+         "id": "b",
+         "text": "Ett bankkonto för sparande"
+        },
+        {
+         "id": "c",
+         "text": "En avgift till kommunen"
+        },
+        {
+         "id": "d",
+         "text": "Ett bidrag från kommunen för att köpa sin första bostad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Unemployment insurance fund."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-37",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem betalar ut sjukpenning?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Arbetsförmedlingen"
+        },
+        {
+         "id": "b",
+         "text": "Skatteverket"
+        },
+        {
+         "id": "c",
+         "text": "Kommunen"
+        },
+        {
+         "id": "d",
+         "text": "Försäkringskassan"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Försäkringskassan (after the employer's sick-pay period)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-38",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många dagar med föräldrapenning finns det per barn?",
+       "options": [
+        {
+         "id": "a",
+         "text": "480 dagar"
+        },
+        {
+         "id": "b",
+         "text": "180 dagar"
+        },
+        {
+         "id": "c",
+         "text": "365 dagar"
+        },
+        {
+         "id": "d",
+         "text": "90 dagar"
+        }
+       ],
+       "answer": "a",
+       "explanation": "480 days per child."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-39",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket telefonnummer ringer man för sjukvårdsrådgivning?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1177"
+        },
+        {
+         "id": "b",
+         "text": "112"
+        },
+        {
+         "id": "c",
+         "text": "114 14"
+        },
+        {
+         "id": "d",
+         "text": "90 000"
+        }
+       ],
+       "answer": "a",
+       "explanation": "1177 health advice."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-40",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket nummer ringer man vid en nödsituation?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1177"
+        },
+        {
+         "id": "b",
+         "text": "112"
+        },
+        {
+         "id": "c",
+         "text": "114 14"
+        },
+        {
+         "id": "d",
+         "text": "911"
+        }
+       ],
+       "answer": "b",
+       "explanation": "112."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-41",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vart vänder man sig oftast först när man blir sjuk, om det inte är akut?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Till akutmottagningen"
+        },
+        {
+         "id": "b",
+         "text": "Till apoteket"
+        },
+        {
+         "id": "c",
+         "text": "Till polisen"
+        },
+        {
+         "id": "d",
+         "text": "Till vårdcentralen"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Primary care centre."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-42",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem betalar ut barnbidrag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skolan"
+        },
+        {
+         "id": "b",
+         "text": "Skatteverket"
+        },
+        {
+         "id": "c",
+         "text": "CSN"
+        },
+        {
+         "id": "d",
+         "text": "Försäkringskassan"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Child allowance from Försäkringskassan."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-43",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Skola",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många år är skolplikten i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nio år"
+        },
+        {
+         "id": "b",
+         "text": "Tolv år, från förskolan till gymnasiet"
+        },
+        {
+         "id": "c",
+         "text": "Tio år, från förskoleklass till nian"
+        },
+        {
+         "id": "d",
+         "text": "Sex år"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Ten years incl. förskoleklass."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-44",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Skola",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Är gymnasieskolan obligatorisk?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja, för alla"
+        },
+        {
+         "id": "b",
+         "text": "Ja, för alla som är födda i Sverige"
+        },
+        {
+         "id": "c",
+         "text": "Nej, den är frivillig"
+        },
+        {
+         "id": "d",
+         "text": "Ja, fram till 20 års ålder"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Upper secondary is voluntary."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-45",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Skola",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet sköter studiemedel?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Skolverket"
+        },
+        {
+         "id": "b",
+         "text": "CSN"
+        },
+        {
+         "id": "c",
+         "text": "Försäkringskassan"
+        },
+        {
+         "id": "d",
+         "text": "Arbetsförmedlingen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "CSN."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-46",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet sköter folkbokföring och ger personnummer?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Polisen"
+        },
+        {
+         "id": "b",
+         "text": "Skatteverket"
+        },
+        {
+         "id": "c",
+         "text": "Migrationsverket"
+        },
+        {
+         "id": "d",
+         "text": "Kommunen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Skatteverket."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-47",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad betyder allemansrätten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Att alla får vistas i naturen om man visar hänsyn"
+        },
+        {
+         "id": "b",
+         "text": "Att alla får bygga där de vill"
+        },
+        {
+         "id": "c",
+         "text": "Att alla får jaga, fiska och plocka svamp var de vill utan regler"
+        },
+        {
+         "id": "d",
+         "text": "Att alla äger skogen tillsammans"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Right of public access."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-48",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur gammal måste man vara för att handla på Systembolaget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "18 år"
+        },
+        {
+         "id": "b",
+         "text": "21 år"
+        },
+        {
+         "id": "c",
+         "text": "16 år"
+        },
+        {
+         "id": "d",
+         "text": "20 år"
+        }
+       ],
+       "answer": "d",
+       "explanation": "20."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-49",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket nummer ringer man till polisen om det inte är akut?",
+       "options": [
+        {
+         "id": "a",
+         "text": "112"
+        },
+        {
+         "id": "b",
+         "text": "114 14"
+        },
+        {
+         "id": "c",
+         "text": "1177"
+        },
+        {
+         "id": "d",
+         "text": "113 13"
+        }
+       ],
+       "answer": "b",
+       "explanation": "114 14."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-50",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket datum firas Lucia?",
+       "options": [
+        {
+         "id": "a",
+         "text": "24 december"
+        },
+        {
+         "id": "b",
+         "text": "13 december"
+        },
+        {
+         "id": "c",
+         "text": "6 juni"
+        },
+        {
+         "id": "d",
+         "text": "30 april"
+        }
+       ],
+       "answer": "b",
+       "explanation": "13 December."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-51",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad firas på valborgsmässoafton?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vårens ankomst, ofta med brasor"
+        },
+        {
+         "id": "b",
+         "text": "Nationaldagen"
+        },
+        {
+         "id": "c",
+         "text": "Julafton"
+        },
+        {
+         "id": "d",
+         "text": "Sveriges inträde i EU och den nya valutan"
+        }
+       ],
+       "answer": "a",
+       "explanation": "30 April bonfires."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-52",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem är Sveriges kung (2026)?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Gustav V"
+        },
+        {
+         "id": "b",
+         "text": "Carl XVI Gustaf"
+        },
+        {
+         "id": "c",
+         "text": "Gustav VI Adolf"
+        },
+        {
+         "id": "d",
+         "text": "Oscar II"
+        }
+       ],
+       "answer": "b",
+       "explanation": "King since 1973."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-53",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad heter Sveriges nationalsång?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Du gamla, du kära"
+        },
+        {
+         "id": "b",
+         "text": "Du gamla, du fria"
+        },
+        {
+         "id": "c",
+         "text": "Ja, vi elsker"
+        },
+        {
+         "id": "d",
+         "text": "Sverige, Sverige fosterland"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Du gamla, du fria."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-54",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilka färger har den svenska flaggan?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Blått och gult"
+        },
+        {
+         "id": "b",
+         "text": "Rött och vitt"
+        },
+        {
+         "id": "c",
+         "text": "Blått och vitt"
+        },
+        {
+         "id": "d",
+         "text": "Gult och grönt"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Blue and yellow."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-55",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket år blev Sverige medlem i EU?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1973"
+        },
+        {
+         "id": "b",
+         "text": "2004"
+        },
+        {
+         "id": "c",
+         "text": "1995"
+        },
+        {
+         "id": "d",
+         "text": "1986"
+        }
+       ],
+       "answer": "c",
+       "explanation": "1995."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-56",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "När blev Sverige medlem i Nato?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1949"
+        },
+        {
+         "id": "b",
+         "text": "1995"
+        },
+        {
+         "id": "c",
+         "text": "2009"
+        },
+        {
+         "id": "d",
+         "text": "2024"
+        }
+       ],
+       "answer": "d",
+       "explanation": "March 2024."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-57",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken valuta har Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Euro"
+        },
+        {
+         "id": "b",
+         "text": "Dollar"
+        },
+        {
+         "id": "c",
+         "text": "Mark"
+        },
+        {
+         "id": "d",
+         "text": "Kronor"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Swedish krona."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-58",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad röstade svenskarna om i folkomröstningen 2003?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Om Sverige skulle gå med i Nato"
+        },
+        {
+         "id": "b",
+         "text": "Om kärnkraft"
+        },
+        {
+         "id": "c",
+         "text": "Om Sverige skulle införa euron"
+        },
+        {
+         "id": "d",
+         "text": "Om högertrafik"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Euro referendum: no."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-59",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättsväsende",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken är Sveriges högsta domstol i brottmål och tvistemål?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Högsta domstolen"
+        },
+        {
+         "id": "b",
+         "text": "Tingsrätten"
+        },
+        {
+         "id": "c",
+         "text": "Hovrätten"
+        },
+        {
+         "id": "d",
+         "text": "Förvaltningsrätten"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Supreme Court."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MA-60",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättsväsende",
+    "mockForm": "A",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör en nämndeman?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Är en polis"
+        },
+        {
+         "id": "b",
+         "text": "Är en advokat"
+        },
+        {
+         "id": "c",
+         "text": "Är en lekman som dömer tillsammans med en domare"
+        },
+        {
+         "id": "d",
+         "text": "Är en åklagare som väcker åtal i tingsrätten"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Lay judge."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-01",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem är riksdagens talman?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den som leder regeringen"
+        },
+        {
+         "id": "b",
+         "text": "Kungens rådgivare"
+        },
+        {
+         "id": "c",
+         "text": "Den som leder riksdagens arbete"
+        },
+        {
+         "id": "d",
+         "text": "Ordföranden i Sametinget och i Nordiska rådet"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The Speaker leads the Riksdag's work."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-02",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken dag i september är det val i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Den första måndagen i september"
+        },
+        {
+         "id": "b",
+         "text": "Den andra söndagen i september"
+        },
+        {
+         "id": "c",
+         "text": "Den sista lördagen i september"
+        },
+        {
+         "id": "d",
+         "text": "Den 1 september"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Second Sunday in September."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-03",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad heter de tre politiska nivåerna i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Riksdag, län och socken"
+        },
+        {
+         "id": "b",
+         "text": "Regering, kungahus och kommun"
+        },
+        {
+         "id": "c",
+         "text": "Riksdag, region och kommun"
+        },
+        {
+         "id": "d",
+         "text": "EU, riksdag och stad"
+        }
+       ],
+       "answer": "c",
+       "explanation": "National, regional, municipal."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-04",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Får utländska medborgare som bott i Sverige rösta i kommunvalet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nej, aldrig"
+        },
+        {
+         "id": "b",
+         "text": "Ja, från första dagen de är folkbokförda i Sverige, oavsett medborgarskap"
+        },
+        {
+         "id": "c",
+         "text": "Bara om de har jobb"
+        },
+        {
+         "id": "d",
+         "text": "Ja, om de varit folkbokförda i Sverige i tre år i följd (EU- och nordiska medborgare utan tidskrav)"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Three years' registration for non-EU/non-Nordic citizens."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-05",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör riksdagen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Dömer i brottmål"
+        },
+        {
+         "id": "b",
+         "text": "Leder polisen"
+        },
+        {
+         "id": "c",
+         "text": "Stiftar lagar och beslutar om statens budget"
+        },
+        {
+         "id": "d",
+         "text": "Utser kungen"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Legislature and budget."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-06",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad heter grundlagen som beskriver hur Sverige ska styras?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Successionsordningen"
+        },
+        {
+         "id": "b",
+         "text": "Brottsbalken"
+        },
+        {
+         "id": "c",
+         "text": "Föräldrabalken"
+        },
+        {
+         "id": "d",
+         "text": "Regeringsformen"
+        }
+       ],
+       "answer": "d",
+       "explanation": "The Instrument of Government."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-07",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är tryckfrihet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Rätten att trycka och sprida skrifter utan förhandsgranskning"
+        },
+        {
+         "id": "b",
+         "text": "Rätten att skriva ut dokument gratis på biblioteket"
+        },
+        {
+         "id": "c",
+         "text": "Rätten att läsa alla böcker gratis"
+        },
+        {
+         "id": "d",
+         "text": "Rätten att äga en tidning"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Freedom of the press."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-08",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör länsstyrelsen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Sköter sjukvården och kollektivtrafiken"
+        },
+        {
+         "id": "b",
+         "text": "Leder kommunen"
+        },
+        {
+         "id": "c",
+         "text": "Dömer i domstol"
+        },
+        {
+         "id": "d",
+         "text": "Är statens representant i länet"
+        }
+       ],
+       "answer": "d",
+       "explanation": "State authority in each county."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-09",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad innebär meddelarfrihet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Att man får skicka brev gratis"
+        },
+        {
+         "id": "b",
+         "text": "Att man har rätt att lämna uppgifter till medier för publicering"
+        },
+        {
+         "id": "c",
+         "text": "Att man måste anmäla brott"
+        },
+        {
+         "id": "d",
+         "text": "Att journalister får ta del av alla hemliga handlingar"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Right to give information to the media."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-10",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många regioner finns det i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "290"
+        },
+        {
+         "id": "b",
+         "text": "10"
+        },
+        {
+         "id": "c",
+         "text": "21"
+        },
+        {
+         "id": "d",
+         "text": "25"
+        }
+       ],
+       "answer": "c",
+       "explanation": "21 regions."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-11",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet granskar statens räkenskaper?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Riksrevisionen"
+        },
+        {
+         "id": "b",
+         "text": "Riksbanken"
+        },
+        {
+         "id": "c",
+         "text": "Skatteverket"
+        },
+        {
+         "id": "d",
+         "text": "Kronofogden"
+        }
+       ],
+       "answer": "a",
+       "explanation": "National Audit Office."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-12",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Demokrati",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör Riksbanken?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ansvarar för penningpolitiken och ska hålla inflationen låg"
+        },
+        {
+         "id": "b",
+         "text": "Samlar in skatter"
+        },
+        {
+         "id": "c",
+         "text": "Lånar ut pengar till privatpersoner som vill köpa bostad"
+        },
+        {
+         "id": "d",
+         "text": "Betalar ut pensioner"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Central bank."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-13",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilka språk är officiella minoritetsspråk i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Engelska, arabiska, finska, tyska och samiska"
+        },
+        {
+         "id": "b",
+         "text": "Samiska, finska, meänkieli, jiddisch och romani chib"
+        },
+        {
+         "id": "c",
+         "text": "Norska, danska, finska, isländska och samiska"
+        },
+        {
+         "id": "d",
+         "text": "Jiddisch, polska, kurdiska, finska, arabiska och samiska"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Five minority languages."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-14",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "När skildes Svenska kyrkan från staten?",
+       "options": [
+        {
+         "id": "a",
+         "text": "År 2000"
+        },
+        {
+         "id": "b",
+         "text": "År 1809"
+        },
+        {
+         "id": "c",
+         "text": "År 1950"
+        },
+        {
+         "id": "d",
+         "text": "År 2020"
+        }
+       ],
+       "answer": "a",
+       "explanation": "1 January 2000."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-15",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vid vilken ålder blir man myndig i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "18 år"
+        },
+        {
+         "id": "b",
+         "text": "16 år"
+        },
+        {
+         "id": "c",
+         "text": "20 år"
+        },
+        {
+         "id": "d",
+         "text": "21 år"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Majority at 18."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-16",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad innebär yttrandefrihet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Rätten att säga vad som helst om vem som helst utan följder"
+        },
+        {
+         "id": "b",
+         "text": "Rätten att uttrycka åsikter, inom lagens gränser"
+        },
+        {
+         "id": "c",
+         "text": "Rätten att bara journalister uttalar sig"
+        },
+        {
+         "id": "d",
+         "text": "Rätten att aldrig bli kritiserad"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Freedom of expression."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-17",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Har kvinnor och män samma rättigheter i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja, enligt lag"
+        },
+        {
+         "id": "b",
+         "text": "Nej, män har fler rättigheter"
+        },
+        {
+         "id": "c",
+         "text": "Bara i arbetslivet"
+        },
+        {
+         "id": "d",
+         "text": "Bara i politiken"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Equality by law."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-18",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättigheter",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Erkänns barnäktenskap i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ja, om båda familjerna är överens"
+        },
+        {
+         "id": "b",
+         "text": "Nej"
+        },
+        {
+         "id": "c",
+         "text": "Ja, om äktenskapet ingicks utomlands"
+        },
+        {
+         "id": "d",
+         "text": "Ja, från 16 års ålder"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Child marriages are not recognised."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-19",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilket år blev Gustav Vasa kung?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1397"
+        },
+        {
+         "id": "b",
+         "text": "1809"
+        },
+        {
+         "id": "c",
+         "text": "1905"
+        },
+        {
+         "id": "d",
+         "text": "1523"
+        }
+       ],
+       "answer": "d",
+       "explanation": "1523."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-20",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad var Kalmarunionen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett fredsavtal med Ryssland"
+        },
+        {
+         "id": "b",
+         "text": "En union mellan Sverige, Danmark och Norge från 1397"
+        },
+        {
+         "id": "c",
+         "text": "En handelsunion med Tyskland"
+        },
+        {
+         "id": "d",
+         "text": "Ett förbund mellan svenska och tyska handelsstäder på 1200-talet"
+        }
+       ],
+       "answer": "b",
+       "explanation": "1397 union."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-21",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "När var Sveriges senaste krig?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1945"
+        },
+        {
+         "id": "b",
+         "text": "1905"
+        },
+        {
+         "id": "c",
+         "text": "1814"
+        },
+        {
+         "id": "d",
+         "text": "1721"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Against Norway in 1814."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-22",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad betyder ordet folkhemmet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett museum i Stockholm"
+        },
+        {
+         "id": "b",
+         "text": "Ett namn på riksdagshuset"
+        },
+        {
+         "id": "c",
+         "text": "En typ av bostadsområde på landet med gemensamma hus"
+        },
+        {
+         "id": "d",
+         "text": "Tanken på samhället som ett gemensamt hem där alla tas om hand"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Social democratic vision (Per Albin Hansson)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-23",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "När infördes allmän folkskola i Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1921"
+        },
+        {
+         "id": "b",
+         "text": "1600"
+        },
+        {
+         "id": "c",
+         "text": "1842"
+        },
+        {
+         "id": "d",
+         "text": "1970"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Folkskolestadgan 1842."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-24",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Under vilken period gjorde nordbor långa resor för handel och plundring?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Stormaktstiden"
+        },
+        {
+         "id": "b",
+         "text": "Frihetstiden"
+        },
+        {
+         "id": "c",
+         "text": "Medeltiden efter 1500"
+        },
+        {
+         "id": "d",
+         "text": "Vikingatiden"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Viking Age, about 800–1050."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-25",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken period kallas stormaktstiden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "1600-talet och början av 1700-talet"
+        },
+        {
+         "id": "b",
+         "text": "1800-talet"
+        },
+        {
+         "id": "c",
+         "text": "1900-talet"
+        },
+        {
+         "id": "d",
+         "text": "Vikingatiden"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Roughly 1611–1721."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-26",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Historia",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem var Raoul Wallenberg?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En svensk kung"
+        },
+        {
+         "id": "b",
+         "text": "En svensk diplomat som räddade judar i Budapest under andra världskriget"
+        },
+        {
+         "id": "c",
+         "text": "En uppfinnare"
+        },
+        {
+         "id": "d",
+         "text": "En fotbollsspelare som spelade för Sverige i VM"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Saved Jews in Budapest in 1944."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-27",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken är Sveriges huvudstad?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Göteborg"
+        },
+        {
+         "id": "b",
+         "text": "Stockholm"
+        },
+        {
+         "id": "c",
+         "text": "Malmö"
+        },
+        {
+         "id": "d",
+         "text": "Uppsala"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Stockholm."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-28",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken bro förbinder Sverige med Danmark?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Öresundsbron"
+        },
+        {
+         "id": "b",
+         "text": "Högakustenbron"
+        },
+        {
+         "id": "c",
+         "text": "Svinesundsbron"
+        },
+        {
+         "id": "d",
+         "text": "Ölandsbron"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Öresund Bridge."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-29",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken är Sveriges näst största stad?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Malmö"
+        },
+        {
+         "id": "b",
+         "text": "Uppsala"
+        },
+        {
+         "id": "c",
+         "text": "Göteborg"
+        },
+        {
+         "id": "d",
+         "text": "Västerås"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Gothenburg."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-30",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Hur många landskap har Sverige?",
+       "options": [
+        {
+         "id": "a",
+         "text": "25"
+        },
+        {
+         "id": "b",
+         "text": "21"
+        },
+        {
+         "id": "c",
+         "text": "290"
+        },
+        {
+         "id": "d",
+         "text": "12"
+        }
+       ],
+       "answer": "a",
+       "explanation": "25 provinces."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-31",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Geografi",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "I vilken del av Sverige kan man se midnattssol?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I Skåne"
+        },
+        {
+         "id": "b",
+         "text": "På Gotland"
+        },
+        {
+         "id": "c",
+         "text": "I norra Sverige, norr om polcirkeln"
+        },
+        {
+         "id": "d",
+         "text": "I Stockholm"
+        }
+       ],
+       "answer": "c",
+       "explanation": "North of the Arctic Circle."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-32",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är en fackförening?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En myndighet som betalar ut lön"
+        },
+        {
+         "id": "b",
+         "text": "En del av Skatteverket"
+        },
+        {
+         "id": "c",
+         "text": "En organisation som företräder arbetstagare"
+        },
+        {
+         "id": "d",
+         "text": "Ett företag som hyr ut personal till andra arbetsgivare"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Trade union."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-33",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är karensavdrag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett avdrag från sjuklönen när man blir sjuk"
+        },
+        {
+         "id": "b",
+         "text": "En extra semesterdag"
+        },
+        {
+         "id": "c",
+         "text": "En skatt på bilar"
+        },
+        {
+         "id": "d",
+         "text": "En avgift som man betalar till a-kassan varje månad"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Deduction from sick pay."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-34",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken lag reglerar arbetsmiljön på arbetsplatser?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Semesterlagen"
+        },
+        {
+         "id": "b",
+         "text": "Arbetsmiljölagen"
+        },
+        {
+         "id": "c",
+         "text": "Föräldrabalken"
+        },
+        {
+         "id": "d",
+         "text": "Skollagen"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Work Environment Act."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-35",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet tar emot deklarationer och tar in skatt?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Försäkringskassan"
+        },
+        {
+         "id": "b",
+         "text": "Kronofogden"
+        },
+        {
+         "id": "c",
+         "text": "CSN"
+        },
+        {
+         "id": "d",
+         "text": "Skatteverket"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Skatteverket."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-36",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Arbete",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör Kronofogden?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Utfärdar pass"
+        },
+        {
+         "id": "b",
+         "text": "Betalar ut lön"
+        },
+        {
+         "id": "c",
+         "text": "Driver in skulder som inte har betalats"
+        },
+        {
+         "id": "d",
+         "text": "Delar ut bostäder till personer som saknar bostad"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Enforcement authority."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-37",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är BVC?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Barnavårdscentralen, där små barns hälsa följs"
+        },
+        {
+         "id": "b",
+         "text": "En bank för barn"
+        },
+        {
+         "id": "c",
+         "text": "En skola för små barn"
+        },
+        {
+         "id": "d",
+         "text": "En butik som säljer barnkläder och leksaker"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Child health centre."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-38",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem ansvarar för äldreomsorgen?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Staten"
+        },
+        {
+         "id": "b",
+         "text": "Kommunen"
+        },
+        {
+         "id": "c",
+         "text": "Regionen"
+        },
+        {
+         "id": "d",
+         "text": "Svenska kyrkan"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Municipalities."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-39",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är förskola?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En obligatorisk skola för alla barn från tre års ålder"
+        },
+        {
+         "id": "b",
+         "text": "En skola för vuxna"
+        },
+        {
+         "id": "c",
+         "text": "Ett fritidshem för tonåringar"
+        },
+        {
+         "id": "d",
+         "text": "Pedagogisk verksamhet för barn innan de börjar skolan"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Pre-school, voluntary."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-40",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem betalar ut föräldrapenning?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Försäkringskassan"
+        },
+        {
+         "id": "b",
+         "text": "Arbetsgivaren"
+        },
+        {
+         "id": "c",
+         "text": "Kommunen"
+        },
+        {
+         "id": "d",
+         "text": "Skatteverket"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Försäkringskassan."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-41",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Välfärd",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är riktåldern för pension kopplad till?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hur många barn man har"
+        },
+        {
+         "id": "b",
+         "text": "Var i landet man bor"
+        },
+        {
+         "id": "c",
+         "text": "Medellivslängden"
+        },
+        {
+         "id": "d",
+         "text": "Hur mycket man tjänar"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The pension target age follows life expectancy."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-42",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Skola",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är SFI?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En svensk fotbollsliga"
+        },
+        {
+         "id": "b",
+         "text": "En myndighet som sköter skatter för invandrare"
+        },
+        {
+         "id": "c",
+         "text": "Ett universitet"
+        },
+        {
+         "id": "d",
+         "text": "Utbildning i svenska för invandrare"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Swedish for immigrants."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-43",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Skola",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken myndighet ansvarar för skolans läroplaner?",
+       "options": [
+        {
+         "id": "a",
+         "text": "CSN"
+        },
+        {
+         "id": "b",
+         "text": "Skolverket"
+        },
+        {
+         "id": "c",
+         "text": "Arbetsförmedlingen"
+        },
+        {
+         "id": "d",
+         "text": "Skatteverket"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Skolverket."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-44",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Skola",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är komvux?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Kommunal vuxenutbildning"
+        },
+        {
+         "id": "b",
+         "text": "Ett universitet i Stockholm"
+        },
+        {
+         "id": "c",
+         "text": "En förskola"
+        },
+        {
+         "id": "d",
+         "text": "En gymnasieskola för barn"
+        }
+       ],
+       "answer": "a",
+       "explanation": "Adult education."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-45",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är Systembolaget?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En bank"
+        },
+        {
+         "id": "b",
+         "text": "En myndighet som ansvarar för transporter och vägar i Sverige"
+        },
+        {
+         "id": "c",
+         "text": "En matbutik"
+        },
+        {
+         "id": "d",
+         "text": "Statens butikskedja med ensamrätt att sälja starköl, vin och sprit"
+        }
+       ],
+       "answer": "d",
+       "explanation": "State alcohol retail monopoly."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-46",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är BankID?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Ett bankkonto"
+        },
+        {
+         "id": "b",
+         "text": "En elektronisk legitimation"
+        },
+        {
+         "id": "c",
+         "text": "Ett lånekort"
+        },
+        {
+         "id": "d",
+         "text": "En pensionsförsäkring från banken"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Electronic ID."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-47",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gör man om man hittar något värdefullt på gatan?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Behåller det om ingen frågar efter det"
+        },
+        {
+         "id": "b",
+         "text": "Säljer det"
+        },
+        {
+         "id": "c",
+         "text": "Slänger det"
+        },
+        {
+         "id": "d",
+         "text": "Lämnar det till polisen"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Hand found property to the police."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-48",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Vardag",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad gäller för cykling i mörker?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Man får inte cykla"
+        },
+        {
+         "id": "b",
+         "text": "Man måste ha hjälm efter 20 år"
+        },
+        {
+         "id": "c",
+         "text": "Cykeln ska ha lyse fram och bak"
+        },
+        {
+         "id": "d",
+         "text": "Man måste ha reflexväst"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Lights required."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-49",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad firas på midsommar?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nationaldagen"
+        },
+        {
+         "id": "b",
+         "text": "Lucia"
+        },
+        {
+         "id": "c",
+         "text": "Nyår"
+        },
+        {
+         "id": "d",
+         "text": "Sommarens ljusaste tid, ofta med midsommarstång och dans"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Midsummer."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-50",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken dag är Sveriges nationaldag?",
+       "options": [
+        {
+         "id": "a",
+         "text": "13 december"
+        },
+        {
+         "id": "b",
+         "text": "6 juni"
+        },
+        {
+         "id": "c",
+         "text": "1 maj"
+        },
+        {
+         "id": "d",
+         "text": "30 april"
+        }
+       ],
+       "answer": "b",
+       "explanation": "6 June."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-51",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken svensk författare skrev om Pippi Långstrump?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Selma Lagerlöf"
+        },
+        {
+         "id": "b",
+         "text": "August Strindberg"
+        },
+        {
+         "id": "c",
+         "text": "Astrid Lindgren"
+        },
+        {
+         "id": "d",
+         "text": "Vilhelm Moberg"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Astrid Lindgren."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-52",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Var delas Nobelprisen ut, utom fredspriset?",
+       "options": [
+        {
+         "id": "a",
+         "text": "I Oslo"
+        },
+        {
+         "id": "b",
+         "text": "I Göteborg"
+        },
+        {
+         "id": "c",
+         "text": "I Stockholm"
+        },
+        {
+         "id": "d",
+         "text": "I Uppsala"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Stockholm (Peace Prize in Oslo)."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-53",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Kultur",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad heter det svenska kungahusets dynasti?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Vasa"
+        },
+        {
+         "id": "b",
+         "text": "Habsburg"
+        },
+        {
+         "id": "c",
+         "text": "Oldenburg"
+        },
+        {
+         "id": "d",
+         "text": "Bernadotte"
+        }
+       ],
+       "answer": "d",
+       "explanation": "House of Bernadotte."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-54",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken organisation gick Sverige med i 1946?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Nato"
+        },
+        {
+         "id": "b",
+         "text": "EU"
+        },
+        {
+         "id": "c",
+         "text": "Nordiska rådet"
+        },
+        {
+         "id": "d",
+         "text": "FN"
+        }
+       ],
+       "answer": "d",
+       "explanation": "United Nations, 1946."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-55",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är Nordiska rådet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En gemensam domstol för de nordiska länderna"
+        },
+        {
+         "id": "b",
+         "text": "Ett samarbetsorgan för de nordiska ländernas parlament"
+        },
+        {
+         "id": "c",
+         "text": "En militär allians"
+        },
+        {
+         "id": "d",
+         "text": "En nordisk bank"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Nordic inter-parliamentary body."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-56",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Internationellt",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad innebär EU:s fria rörlighet?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Att alla får resa gratis"
+        },
+        {
+         "id": "b",
+         "text": "Att alla EU-länder har samma skatter och samma lagar"
+        },
+        {
+         "id": "c",
+         "text": "Att EU-medborgare får bo och arbeta i andra EU-länder"
+        },
+        {
+         "id": "d",
+         "text": "Att alla har samma pass"
+        }
+       ],
+       "answer": "c",
+       "explanation": "Free movement."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-57",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättsväsende",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vem väcker åtal i en brottmålsrättegång?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Domaren"
+        },
+        {
+         "id": "b",
+         "text": "Polisen"
+        },
+        {
+         "id": "c",
+         "text": "Åklagaren"
+        },
+        {
+         "id": "d",
+         "text": "Försvarsadvokaten"
+        }
+       ],
+       "answer": "c",
+       "explanation": "The prosecutor."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-58",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättsväsende",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vilken domstol är första instans i brottmål?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Hovrätten"
+        },
+        {
+         "id": "b",
+         "text": "Högsta domstolen"
+        },
+        {
+         "id": "c",
+         "text": "Förvaltningsrätten"
+        },
+        {
+         "id": "d",
+         "text": "Tingsrätten"
+        }
+       ],
+       "answer": "d",
+       "explanation": "District court."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-59",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Rättsväsende",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad är en offentlig försvarare?",
+       "options": [
+        {
+         "id": "a",
+         "text": "En polis som skyddar vittnen under en rättegång"
+        },
+        {
+         "id": "b",
+         "text": "En advokat som staten utser åt den som är misstänkt för ett allvarligt brott"
+        },
+        {
+         "id": "c",
+         "text": "En domare"
+        },
+        {
+         "id": "d",
+         "text": "En åklagare"
+        }
+       ],
+       "answer": "b",
+       "explanation": "Public defence counsel."
+      }
+     ]
+    }
+   },
+   {
+    "title": "SE-MB-MB-60",
+    "exam": "MEDBORGARSKAPSPROV",
+    "skill": "KNOWLEDGE",
+    "taskType": "MCQ_SINGLE",
+    "part": "Miljö",
+    "mockForm": "B",
+    "payload": {
+     "questions": [
+      {
+       "id": "q1",
+       "stem": "Vad betyder pant på burkar och flaskor?",
+       "options": [
+        {
+         "id": "a",
+         "text": "Man betalar en extra avgift när man slänger dem i soporna"
+        },
+        {
+         "id": "b",
+         "text": "Burkarna är gratis"
+        },
+        {
+         "id": "c",
+         "text": "Flaskorna får inte återvinnas"
+        },
+        {
+         "id": "d",
+         "text": "Man får tillbaka pengar när man lämnar tillbaka dem"
+        }
+       ],
+       "answer": "d",
+       "explanation": "Deposit refund system."
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
