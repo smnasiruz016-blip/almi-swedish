@@ -1846,7 +1846,7 @@
       "questions": [
         {
           "id": "q1",
-          "stem": "Vem är Sveriges kung (2026)?",
+          "stem": "Vem blev kung av Sverige år 1973?",
           "options": [
             {
               "id": "a",
@@ -2278,27 +2278,27 @@
       "questions": [
         {
           "id": "q1",
-          "stem": "Får utländska medborgare som bott i Sverige rösta i kommunvalet?",
+          "stem": "Vilka val hålls samtidigt i Sverige vart fjärde år?",
           "options": [
             {
               "id": "a",
-              "text": "Nej, aldrig"
+              "text": "Bara riksdagsval, de andra valen hålls vid andra tider"
             },
             {
               "id": "b",
-              "text": "Ja, från första dagen de är folkbokförda i Sverige, oavsett medborgarskap"
+              "text": "Riksdagsval och val till Europaparlamentet"
             },
             {
               "id": "c",
-              "text": "Bara om de har jobb"
+              "text": "Kommunval och val i Svenska kyrkan"
             },
             {
               "id": "d",
-              "text": "Ja, om de varit folkbokförda i Sverige i tre år i följd (EU- och nordiska medborgare utan tidskrav)"
+              "text": "Riksdagsval, regionval och kommunval"
             }
           ],
           "answer": "d",
-          "explanation": "Three years' registration for non-EU/non-Nordic citizens."
+          "explanation": "The three general elections are held on the same day every four years."
         }
       ]
     }
