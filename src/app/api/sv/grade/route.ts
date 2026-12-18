@@ -16,6 +16,7 @@ import { prisma } from "@/lib/prisma";
 import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { examBySlug } from "@/lib/sv/registry";
+import { MIN_GRADE_CHARS, gradableLength } from "@/lib/sv/length";
 import { isCefrLevel, levelInstruction } from "@smnasiruz016-blip/almi-data";
 import type { CefrLevel } from "@smnasiruz016-blip/almi-data";
 import type { SwedishSkill, SwedishTaskType } from "@/lib/sv/types";
@@ -93,7 +94,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
 
   const response = (body.response ?? "").trim();
-  if (response.length < 20) {
+  // RR-458b: the floor counts real words only, so "— — — — — — — — — — —" never reaches the AI
+  if (gradableLength(response) < MIN_GRADE_CHARS) {
     return NextResponse.json(
       { ok: false, error: "Write a fuller answer before requesting feedback." },
       { status: 400 },
