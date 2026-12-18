@@ -17,6 +17,7 @@ import type {
   ProductivePayload,
 } from "@/lib/sv/types";
 import { SKILL_LABELS } from "@/lib/sv/registry";
+import { MIN_GRADE_CHARS, countIn, gradableLength, targetLabel, writingTarget } from "@/lib/sv/length";
 import {
   submitAttempt,
   gradeProductive,
@@ -38,14 +39,12 @@ function isWritingType(t: string): boolean {
 function readDisplay(item: ProductiveItem): {
   stimulus: string | null;
   criteria: string[];
-  charBand: { min: number; max: number } | null;
   minSeconds: number | null;
   prompts: string[];
 } {
   const base = {
     stimulus: null as string | null,
     criteria: [] as string[],
-    charBand: null as { min: number; max: number } | null,
     minSeconds: null as number | null,
     prompts: [] as string[],
   };
@@ -53,7 +52,7 @@ function readDisplay(item: ProductiveItem): {
     case "WRITING_PROMPT":
     case "SPEAKING_PROMPT": {
       const p = item.payload as ProductivePayload;
-      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], charBand: p.charBand ?? null, minSeconds: p.minSeconds ?? null };
+      return { ...base, stimulus: p.stimulus ?? null, criteria: p.criteria ?? [], minSeconds: p.minSeconds ?? null };
     }
     default:
       return base;
@@ -86,7 +85,8 @@ export function ProductiveComposer({
   const d = useMemo(() => readDisplay(item), [item]);
   const writing = isWritingType(item.taskType);
   const isLast = step === items.length - 1;
-  const canGrade = text.trim().length >= 20;
+  // RR-458b: the AI floor counts real words only (a row of dashes never reaches the AI), as on the server
+  const canGrade = gradableLength(text) >= MIN_GRADE_CHARS;
 
   async function getFeedback() {
     if (aiBusy || saved || !canGrade) return;
@@ -152,8 +152,11 @@ export function ProductiveComposer({
     );
   }
 
-  const charCount = text.trim().length;
-  const inBand = d.charBand ? charCount >= d.charBand.min && charCount <= d.charBand.max : true;
+  // RR-458b: the counter and the target share the exam's official unit (src/lib/sv/length.ts)
+  const target = writing ? writingTarget(item.exam) : null;
+  const unit = target?.unit ?? "words";
+  const lengthCount = countIn(unit, text);
+  const inBand = target ? lengthCount >= target.min && lengthCount <= target.max : true;
 
   return (
     <div className="space-y-5">
@@ -203,12 +206,12 @@ export function ProductiveComposer({
             className="mt-2 w-full rounded-xl border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-text"
           />
           <div className="mt-1 flex flex-wrap justify-between gap-2 text-xs">
-            {writing && d.charBand ? (
+            {writing && target ? (
               <span className={inBand ? "text-almi-teal" : "text-almi-text-muted"}>
-                {charCount} characters · target {d.charBand.min}–{d.charBand.max}
+                {lengthCount} {unit} · target {targetLabel(target)}
               </span>
             ) : writing ? (
-              <span className="text-almi-text-muted">{charCount} characters</span>
+              <span className="text-almi-text-muted">{lengthCount} {unit}</span>
             ) : (
               <span className="text-almi-text-muted">
                 {d.minSeconds ? `Aim to speak for at least ${d.minSeconds} seconds.` : "Practise aloud from your notes."}{" "}

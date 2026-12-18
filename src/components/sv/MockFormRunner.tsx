@@ -18,6 +18,7 @@ import type { MockClientItem, MockFormMeta, MockMark, MockReveal } from "@/lib/s
 import type { PlayState } from "@/lib/sv/play-once";
 import { PlayOnceFragment } from "./PlayOnceFragment";
 import { gradeProductive, type AiFeedback } from "./shared";
+import { MIN_GRADE_CHARS, countIn, gradableLength, targetLabel, writingTarget } from "@/lib/sv/length";
 
 type Phase = "intro" | "running" | "marking" | "done";
 type AiResult = { status: "graded"; feedback: AiFeedback } | { status: "unavailable" } | { status: "error"; message: string } | { status: "short" } | { status: "empty" };
@@ -88,7 +89,7 @@ export function MockFormRunner({ form, items, readSeconds }: { form: MockFormMet
           const id = it.id;
           const text = (textsRef.current[id] ?? "").trim();
           if (!text) { setAi((a) => ({ ...a, [id]: { status: "empty" } })); continue; }
-          if (text.length < 20) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
+          if (gradableLength(text) < MIN_GRADE_CHARS) { setAi((a) => ({ ...a, [id]: { status: "short" } })); continue; }
           const r = await gradeProductive({
             exam: it.exam,
             skill: it.skill === "SPEAKING" ? "SPEAKING" : "WRITING",
@@ -246,6 +247,9 @@ function countOf(list: MockClientItem[]): string {
 
 function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; text: string; disabled: boolean; onText: (t: string) => void }) {
   const speaking = it.skill === "SPEAKING";
+  // RR-458b: the counter and the target share the exam's official unit (src/lib/sv/length.ts)
+  const target = speaking ? null : writingTarget(it.exam);
+  const unit = target?.unit ?? "words";
   return (
     <div className="space-y-2">
       <p className="text-sm font-semibold text-almi-ink">{it.title}</p>
@@ -265,7 +269,7 @@ function ProductiveTask({ it, text, disabled, onText }: { it: MockClientItem; te
         className="w-full rounded-lg border border-almi-bg-peach bg-almi-paper p-3 text-sm text-almi-ink"
       />
       <p className="text-xs text-almi-text-muted">
-        {text.length} characters{it.charBand ? ` · aim for ${it.charBand.min}–${it.charBand.max}` : ""}
+        {countIn(unit, text)} {unit}{target ? ` · aim for ${targetLabel(target)}` : ""}
       </p>
     </div>
   );
@@ -396,7 +400,7 @@ function Review({
 function AiLine({ r }: { r?: AiResult }) {
   if (!r) return <p className="text-almi-text-muted">AI feedback: on its way…</p>;
   if (r.status === "empty") return <p className="text-almi-text-muted">AI feedback: no answer was written.</p>;
-  if (r.status === "short") return <p className="text-almi-text-muted">AI feedback: the answer is too short to grade (under 20 characters).</p>;
+  if (r.status === "short") return <p className="text-almi-text-muted">AI feedback: the answer is too short to grade (under {MIN_GRADE_CHARS} characters of real words).</p>;
   if (r.status === "unavailable") return <p className="text-almi-text-muted">AI feedback is not available right now. Compare your answer with the points below.</p>;
   if (r.status === "error") return <p className="text-almi-coral-deep">AI feedback: {r.message}</p>;
   const f = r.feedback;
