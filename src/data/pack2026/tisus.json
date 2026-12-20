@@ -1,0 +1,1470 @@
+{
+ "product": "AlmiSwedish",
+ "pack": "Tisus practice",
+ "version": "2026-12-18",
+ "generated": "2026-12-18",
+ "official_facts": {
+  "source_pages": [
+   "https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies/about-tisus",
+   "https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies/about-tisus/reading-comprehension",
+   "https://www.su.se/enheter/tisus---test-i-svenska-for-universitets--och-hogskolestudier/om-tisus/skriftlig-fardighet",
+   "https://www.su.se/enheter/tisus---test-i-svenska-for-universitets--och-hogskolestudier/om-tisus/muntlig-fardighet-sverige"
+  ],
+  "reading": "75 min: general comprehension 50 min (5 texts; 3-option MCQ or true/false) + scanning 25 min (one 3–5 page text, 15 short answers); 1 mark each; pass mark varies",
+  "writing": "2 h 30 min, one text of about 400 words (title, introduction, reasoning, conclusion); Swedish–Swedish dictionary only",
+  "speaking": "about 30 min: group discussion (~20 min) + individual task (2 min preparation, 2 min argument)",
+  "result": "Pass/fail on each part; all three parts must be passed"
+ },
+ "format_label": "AlmiSwedish practice format",
+ "format_note": "Structure follows Stockholm University's published Tisus description. Number of questions per text (4 here) is an AlmiSwedish choice. Scanning texts are fictional and shorter than a real 3–5 page text (about 1,100 words). SU states no CEFR level: 'C1' is an AlmiSwedish target label only. No SU sample items were used.",
+ "audio": {
+  "voices": [
+   "sv-SE-SofieNeural",
+   "sv-SE-MattiasNeural",
+   "sv-SE-HilleviNeural"
+  ],
+  "fallback": {
+   "sv-SE-HilleviNeural": "sv-SE-SofieNeural"
+  },
+  "note": "Audio is pre-rendered by CC with free Edge sv-SE voices. sv-SE-HilleviNeural is listed as an Azure neural voice (third-party listing); if it is not in the Edge voice list at render time, render those lines with sv-SE-SofieNeural at pitch -10Hz and rate -5%, so that a Hillevi speaker stays audibly different from a Sofie speaker in the same recording. Never rewrite a transcript during audio generation."
+ },
+ "word_count_rule": "A word = a whitespace-separated token containing at least one letter or digit.",
+ "sets": [
+  {
+   "id": "TISUS-P1",
+   "title": "Tisus övningsset 1",
+   "reading": {
+    "general": {
+     "time_min": 50,
+     "texts": [
+      {
+       "id": "P1-R1",
+       "title": "Staden som värmer sig själv",
+       "text": "Staden som värmer sig själv\n\nDen som en varm sommarkväll cyklar från stadens centrum ut till ett grönområde märker ofta en tydlig skillnad i temperatur. Fenomenet kallas urban värmeö och uppstår när asfalt, betong och tegel lagrar solens värme under dagen och sedan avger den långsamt under natten. I tätt bebyggda kvarter har värmen dessutom svårt att ventileras bort, eftersom husen bromsar vinden.\n\nLänge betraktades värmeöar som ett problem främst för städer i varmare klimat. I takt med att värmeböljorna blivit vanligare även i norra Europa har frågan emellertid fått förnyad aktualitet. Det är framför allt äldre personer och människor med kroniska sjukdomar som drabbas när nätterna aldrig hinner svalna.\n\nStadsplanerare har flera verktyg till sitt förfogande. Träd ger skugga och kyler luften genom att avdunsta vatten, gröna tak kan minska uppvärmningen av byggnader, och ljusa ytor reflekterar mer solljus än mörka. Samtidigt är åtgärderna inte konfliktfria. En stad som vill bygga tätt för att minska bilberoendet riskerar att offra just de gröna ytor som behövs för att hålla temperaturen nere.\n\nUtmaningen ligger därför inte i att välja mellan täthet och grönska, utan i att kombinera dem. Det kräver att klimatanpassning finns med redan när ett nytt område ritas, snarare än att den läggs till i efterhand.",
+       "items": [
+        {
+         "id": "P1-R1-Q1",
+         "type": "mcq3",
+         "stem": "Vad är huvudorsaken till att en urban värmeö uppstår, enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Byggnadsmaterial lagrar värme som avges under natten"
+          },
+          {
+           "key": "B",
+           "text": "Bilarnas avgaser värmer luften i centrum"
+          },
+          {
+           "key": "C",
+           "text": "Grönområden släpper ut den värme de lagrat under kvällen"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Hard materials store heat by day and release it slowly at night.",
+         "evidence": "asfalt, betong och tegel lagrar solens värme under dagen och sedan avger den långsamt under natten",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R1-Q2",
+         "type": "mcq3",
+         "stem": "Varför har frågan om värmeöar blivit mer aktuell i norra Europa?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Värmeböljor har blivit vanligare där"
+          },
+          {
+           "key": "B",
+           "text": "Asfalt har ersatt gatsten i de flesta städer"
+          },
+          {
+           "key": "C",
+           "text": "Städerna har blivit större än i södern"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Heatwaves have become more common in northern Europe.",
+         "evidence": "I takt med att värmeböljorna blivit vanligare även i norra Europa",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R1-Q3",
+         "type": "mcq3",
+         "stem": "Vilken konflikt beskriver texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Tät bebyggelse kan ta bort gröna ytor som kyler"
+          },
+          {
+           "key": "B",
+           "text": "Träd tar bort ljus från bostäderna"
+          },
+          {
+           "key": "C",
+           "text": "Ljusa ytor är dyrare att underhålla än mörka ytor i staden"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Building densely may sacrifice the green spaces that keep temperatures down.",
+         "evidence": "riskerar att offra just de gröna ytor som behövs för att hålla temperaturen nere",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R1-Q4",
+         "type": "true_false",
+         "stem": "Enligt texten bör klimatanpassning planeras in redan när ett nytt område utformas.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "The text says adaptation must be included when the area is designed, not added later.",
+         "evidence": "Det kräver att klimatanpassning finns med redan när ett nytt område ritas",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P1-R2",
+       "title": "Två språk – en tillgång",
+       "text": "Två språk – en tillgång\n\nUnder stora delar av 1900-talet var det en utbredd uppfattning att barn som växte upp med två språk riskerade att bli förvirrade och lära sig inget av språken ordentligt. Föräldrar uppmanades ibland att tala enbart majoritetsspråket med sina barn, även om de själva behärskade det dåligt.\n\nSenare forskning har i stor utsträckning nyanserat den bilden. Flerspråkiga barn kan visserligen ha ett mindre ordförråd i vart och ett av språken under de första åren, men det sammanlagda ordförrådet är ofta lika stort som hos enspråkiga jämnåriga. Att barn blandar språk i samma mening betraktas inte längre som ett tecken på förvirring, utan som ett uttryck för att de använder alla sina språkliga resurser.\n\nDäremot är det inte givet att ett minoritetsspråk överlever av sig självt. Om språket bara används i hemmet och aldrig i skolan eller bland vänner kan barnet gradvis förlora det. Därför betonar många forskare betydelsen av modersmålsundervisning och av att språket får en plats även utanför familjen.\n\nFrågan är alltså inte om flerspråkighet är en tillgång, utan hur samhället kan skapa förutsättningar för att den tillgången ska tas till vara.",
+       "items": [
+        {
+         "id": "P1-R2-Q1",
+         "type": "mcq3",
+         "stem": "Vilket råd fick föräldrar ibland under 1900-talet?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Att lära barnen två språk så tidigt som möjligt"
+          },
+          {
+           "key": "B",
+           "text": "Att låta skolan ansvara för modersmålet"
+          },
+          {
+           "key": "C",
+           "text": "Att bara tala majoritetsspråket med barnen"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "Parents were sometimes urged to speak only the majority language.",
+         "evidence": "Föräldrar uppmanades ibland att tala enbart majoritetsspråket med sina barn",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R2-Q2",
+         "type": "mcq3",
+         "stem": "Hur tolkas det i dag när flerspråkiga barn blandar språk?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Som ett tidigt tecken på att barnet är språkligt förvirrat"
+          },
+          {
+           "key": "B",
+           "text": "Som att de använder alla sina språkliga resurser"
+          },
+          {
+           "key": "C",
+           "text": "Som att de saknar ord i båda språken"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "Mixing languages is seen as using all linguistic resources.",
+         "evidence": "som ett uttryck för att de använder alla sina språkliga resurser",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R2-Q3",
+         "type": "true_false",
+         "stem": "Enligt texten har flerspråkiga barn alltid ett större ordförråd i varje språk än enspråkiga barn.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "False: each language may be smaller early on; the combined vocabulary is often similar.",
+         "evidence": "Flerspråkiga barn kan visserligen ha ett mindre ordförråd i vart och ett av språken under de första åren",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R2-Q4",
+         "type": "mcq3",
+         "stem": "Vad krävs enligt texten för att ett minoritetsspråk ska leva vidare?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Att barnet börjar skolan senare"
+          },
+          {
+           "key": "B",
+           "text": "Att språket används även utanför hemmet"
+          },
+          {
+           "key": "C",
+           "text": "Att föräldrarna slutar tala majoritetsspråket"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "The language needs a place outside the family, e.g. mother-tongue tuition.",
+         "evidence": "betydelsen av modersmålsundervisning och av att språket får en plats även utanför familjen",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P1-R3",
+       "title": "Bibliotekets nya roll",
+       "text": "Bibliotekets nya roll\n\nNär de första folkbiblioteken växte fram var deras uppdrag tydligt: att ge breda grupper tillgång till böcker och därmed till bildning. I dag, när en stor del av världens kunskap finns ett klick bort, kunde man tro att biblioteken spelat ut sin roll. Utvecklingen tycks snarare ha gått i motsatt riktning.\n\nMånga bibliotek har förvandlats till ett slags offentliga vardagsrum. Här gör skolelever läxor, pensionärer får hjälp med e-legitimation, nyanlända övar svenska på språkcaféer och arbetssökande skriver ansökningar vid bibliotekets datorer. För den som saknar en lugn plats hemma kan biblioteket vara en av få miljöer där man kan vistas utan att förväntas betala något.\n\nFörändringen har dock väckt debatt. Kritiker menar att biblioteken riskerar att tappa sin kärna när de försöker vara allt för alla. Om utlåningen minskar och verksamheten domineras av andra aktiviteter, vad skiljer då biblioteket från en fritidsgård eller ett medborgarkontor?\n\nFörsvararna invänder att bibliotekets kärna aldrig har varit boken i sig, utan den fria och jämlika tillgången till kunskap och kultur. Att kunna navigera i ett digitalt informationsflöde är i dag en lika grundläggande förmåga som att kunna läsa.",
+       "items": [
+        {
+         "id": "P1-R3-Q1",
+         "type": "mcq3",
+         "stem": "Vad var folkbibliotekens ursprungliga uppdrag enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Att lära ut digitala färdigheter"
+          },
+          {
+           "key": "B",
+           "text": "Att erbjuda en neutral plats för politiska möten och debatter"
+          },
+          {
+           "key": "C",
+           "text": "Att ge breda grupper tillgång till böcker och bildning"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "Originally to give broad groups access to books and education.",
+         "evidence": "att ge breda grupper tillgång till böcker och därmed till bildning",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R3-Q2",
+         "type": "mcq3",
+         "stem": "Vad menas med att biblioteket blivit ett \"offentligt vardagsrum\"?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Det har fått soffor i stället för hyllor"
+          },
+          {
+           "key": "B",
+           "text": "Det har blivit en plats för fester"
+          },
+          {
+           "key": "C",
+           "text": "Det används för många olika vardagsbehov"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "The examples show the library serving many everyday needs.",
+         "evidence": "Många bibliotek har förvandlats till ett slags offentliga vardagsrum.",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R3-Q3",
+         "type": "mcq3",
+         "stem": "Vad oroar kritikerna?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Att biblioteket blir för dyrt för besökarna"
+          },
+          {
+           "key": "B",
+           "text": "Att färre äldre besöker biblioteket"
+          },
+          {
+           "key": "C",
+           "text": "Att biblioteket förlorar sin kärna"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "They fear the library loses its core by trying to be everything.",
+         "evidence": "biblioteken riskerar att tappa sin kärna när de försöker vara allt för alla",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R3-Q4",
+         "type": "true_false",
+         "stem": "Försvararna menar att bibliotekets kärna är fri och jämlik tillgång till kunskap snarare än boken i sig.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "True: defenders say the core is free and equal access to knowledge and culture.",
+         "evidence": "bibliotekets kärna aldrig har varit boken i sig, utan den fria och jämlika tillgången till kunskap och kultur",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P1-R4",
+       "title": "Delningens löften och gränser",
+       "text": "Delningens löften och gränser\n\nFör drygt ett decennium sedan beskrevs delningsekonomin som ett svar på flera av samtidens problem på en gång. Genom att låna ut bilen, hyra ut gästrummet eller dela verktyg med grannarna skulle vi minska vår konsumtion, spara pengar och dessutom stärka gemenskapen i lokalsamhället.\n\nBilden i dag är mer splittrad. Vissa initiativ, som bilpooler och verktygsbibliotek, har bidragit till att människor äger färre saker som de sällan använder. Men flera av de största plattformarna har utvecklats till kommersiella jättar, där delandet snarare liknar vanlig uthyrning. I en del storstäder har korttidsuthyrning av lägenheter till turister kritiserats för att minska utbudet av bostäder för de människor som bor och arbetar där.\n\nÄven arbetsvillkoren har ifrågasatts. Den som kör bud eller taxi via en app beskrivs ofta som egenföretagare, men har i praktiken liten kontroll över priser och arbetstider.\n\nDet betyder inte att idén om delning har misslyckats. Snarare visar erfarenheterna att teknik i sig inte avgör om en verksamhet gynnar samhället. Avgörande är vem som äger plattformen, vilka regler som gäller och vem som tar del av vinsten.",
+       "items": [
+        {
+         "id": "P1-R4-Q1",
+         "type": "mcq3",
+         "stem": "Vad förväntade man sig ursprungligen av delningsekonomin?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Fler turister i storstäderna"
+          },
+          {
+           "key": "B",
+           "text": "Minskad konsumtion och starkare gemenskap"
+          },
+          {
+           "key": "C",
+           "text": "Högre löner och tryggare villkor för egenföretagare"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "It was expected to reduce consumption, save money and strengthen community.",
+         "evidence": "skulle vi minska vår konsumtion, spara pengar och dessutom stärka gemenskapen",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R4-Q2",
+         "type": "mcq3",
+         "stem": "Vilken kritik riktas mot korttidsuthyrning av lägenheter?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Den leder till fler bilar i centrum"
+          },
+          {
+           "key": "B",
+           "text": "Den minskar bostadsutbudet för invånarna"
+          },
+          {
+           "key": "C",
+           "text": "Den gör turisterna mindre nöjda"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "It reduces housing for people who live and work there.",
+         "evidence": "minska utbudet av bostäder för de människor som bor och arbetar där",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R4-Q3",
+         "type": "true_false",
+         "stem": "Enligt texten har appförare i praktiken stort inflytande över sina priser.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "False: they have little control over prices and hours.",
+         "evidence": "har i praktiken liten kontroll över priser och arbetstider",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R4-Q4",
+         "type": "mcq3",
+         "stem": "Vilken slutsats drar skribenten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Ny teknik löser samhällets problem av sig själv, utan regler"
+          },
+          {
+           "key": "B",
+           "text": "Ägande och regler avgör om delning gynnar samhället"
+          },
+          {
+           "key": "C",
+           "text": "Delningsekonomin har helt misslyckats"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "Ownership, rules and who profits are decisive, not technology itself.",
+         "evidence": "Avgörande är vem som äger plattformen, vilka regler som gäller och vem som tar del av vinsten.",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P1-R5",
+       "title": "Granskningens pris",
+       "text": "Granskningens pris\n\nInnan en vetenskaplig artikel publiceras i en seriös tidskrift granskas den i regel av andra forskare inom samma område. Systemet, som kallas kollegial granskning, ska säkerställa att metoderna är rimliga, att slutsatserna följer av resultaten och att tidigare forskning har beaktats.\n\nSystemet åtnjuter stort förtroende, men det är långt ifrån felfritt. Granskarna arbetar oftast oavlönat och vid sidan av sin ordinarie tjänst, vilket gör att processen kan dra ut på tiden i månader. Granskarna har dessutom sällan tillgång till forskarnas rådata, och därför kan fel i analysen passera obemärkt. Det har också visat sig att nyskapande studier ibland får svårare att bli publicerade än sådana som bekräftar etablerade teorier.\n\nUnder senare år har flera reformer prövats. Vissa tidskrifter publicerar granskarnas kommentarer öppet, andra kräver att data görs tillgängliga för alla. Allt fler forskare lägger också ut sina manus på öppna servrar innan de har granskats, för att snabbt sprida sina resultat.\n\nDen sistnämnda utvecklingen är dubbelsidig. Den påskyndar kunskapsutbytet, men gör det samtidigt svårare för journalister och allmänhet att skilja mellan granskade och ogranskade resultat.",
+       "items": [
+        {
+         "id": "P1-R5-Q1",
+         "type": "mcq3",
+         "stem": "Vad är syftet med kollegial granskning enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Att göra artiklarna lättare att läsa"
+          },
+          {
+           "key": "B",
+           "text": "Att se till att forskarna får betalt för sina artiklar"
+          },
+          {
+           "key": "C",
+           "text": "Att kontrollera att metoder och slutsatser håller"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "It checks methods, conclusions and use of earlier research.",
+         "evidence": "ska säkerställa att metoderna är rimliga, att slutsatserna följer av resultaten",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R5-Q2",
+         "type": "mcq3",
+         "stem": "Varför kan fel i analysen passera obemärkt?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Granskarna ser sällan forskarnas rådata"
+          },
+          {
+           "key": "B",
+           "text": "Granskarna saknar utbildning i ämnet"
+          },
+          {
+           "key": "C",
+           "text": "Tidskrifterna läser aldrig artiklarna"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Reviewers rarely have access to raw data.",
+         "evidence": "Granskarna har dessutom sällan tillgång till forskarnas rådata",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R5-Q3",
+         "type": "true_false",
+         "stem": "Enligt texten får nyskapande studier alltid lättare att bli publicerade.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "False: innovative studies sometimes find it harder to be published.",
+         "evidence": "nyskapande studier ibland får svårare att bli publicerade",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P1-R5-Q4",
+         "type": "mcq3",
+         "stem": "Vilken nackdel ser skribenten med att publicera ogranskade manus?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Det blir dyrare för tidskrifterna"
+          },
+          {
+           "key": "B",
+           "text": "Det gör att forskarna slutar granska varandras artiklar"
+          },
+          {
+           "key": "C",
+           "text": "Det blir svårare att skilja granskat från ogranskat"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "It becomes harder for the public to tell reviewed from unreviewed results.",
+         "evidence": "gör det samtidigt svårare för journalister och allmänhet att skilja mellan granskade och ogranskade resultat",
+         "evidence_in": "text"
+        }
+       ]
+      }
+     ]
+    },
+    "scanning": {
+     "id": "P1-SC",
+     "title": "Studentguide – Norrviks högskola (fiktiv)",
+     "note": "Fictional institution created for practice. Scan the text to find each answer.",
+     "text": "STUDENTGUIDE 2027/28 – NORRVIKS HÖGSKOLA\n\n1. Välkommen\nVälkommen till Norrviks högskola! Den här guiden samlar praktisk information som du behöver under din första termin. Läs den gärna i lugn och ro och spara den, eftersom du kommer att behöva den även senare. Om du har frågor som guiden inte besvarar är du välkommen till Studentcentrum i hus C, plan 1. Studentcentrum har öppet måndag till torsdag klockan 9–16 och fredag klockan 9–13.\n\n2. Introduktionsveckan\nIntroduktionsveckan börjar måndagen den 23 augusti. Under veckan får du träffa dina lärare och kurskamrater, gå en guidad tur på campus och lära dig använda högskolans lärplattform. Närvaro är obligatorisk vid upprop, som hålls måndag förmiddag. Den som inte närvarar vid uppropet riskerar att förlora sin plats på programmet, om man inte har anmält förhinder till sin programansvarige senast fredagen innan. Kvällsaktiviteterna under introduktionsveckan organiseras av studentkåren och är frivilliga. Alla aktiviteter har ett alkoholfritt alternativ.\n\n3. Studentkåren\nStudentkåren företräder studenterna gentemot högskolan och ser till att studenternas röst hörs i beslut om utbildningen. Medlemskap är frivilligt och kostar 120 kronor per termin. Som medlem får du rabatt på kårhusets kafé och kan delta i kårens val. Kåren har också studentombud som kan hjälpa dig om du till exempel anser att en tentamen har bedömts felaktigt. Ombuden nås via kårens expedition i hus A.\n\n4. Biblioteket\nBiblioteket ligger i hus B och har öppet alla dagar under terminerna. På vardagar är det öppet klockan 8–21 och på helger klockan 11–17. Med ditt studentkort kan du låna upp till 30 böcker samtidigt. Lånetiden är normalt fyra veckor, men kursböcker som många efterfrågar har en lånetid på en vecka. Grupprum bokas via bibliotekets webbplats och kan bokas högst tre timmar per dag och grupp. I bibliotekets tysta läsesal på plan 3 är det inte tillåtet att prata i telefon. Bibliotekets personal erbjuder varje torsdag klockan 14 en kortare workshop i informationssökning. Anmälan behövs inte.\n\n5. Studentkortet\nStudentkortet fungerar som passerkort till byggnaderna, lånekort på biblioteket och betalkort för utskrifter. Du hämtar ditt kort i Studentcentrum under introduktionsveckan och måste visa giltig legitimation. Om du förlorar kortet ska du spärra det omedelbart via högskolans webbplats. Ett nytt kort kostar 150 kronor. Efter klockan 18 på vardagar och hela helgerna behövs studentkortet för att komma in i byggnaderna.\n\n6. Tentamina och examination\nSalstentamina skrivs i tentamenssalarna i hus D. Du måste anmäla dig till varje tentamen senast tio dagar före tentamensdagen. Den som inte har anmält sig i tid får inte skriva. Ta med giltig legitimation, eftersom identiteten kontrolleras vid varje tentamen. Mobiltelefoner ska vara avstängda och läggas i väskan, som placeras längst fram i salen. Resultatet ska enligt högskolans regler meddelas senast femton arbetsdagar efter tentamen. Om du vill begära omprövning av ett betyg ska du göra det skriftligt inom tre veckor från det att resultatet publicerades. Varje kurs erbjuder minst två omtentamina per läsår.\n\n7. Särskilt pedagogiskt stöd\nStudenter med en varaktig funktionsnedsättning, till exempel dyslexi, kan ansöka om särskilt pedagogiskt stöd. Stödet kan innebära förlängd skrivtid, möjlighet att skriva i ett mindre rum eller tillgång till talsyntes. Ansökan görs hos högskolans samordnare och ska innehålla ett intyg, till exempel från en läkare eller logoped. Eftersom handläggningen tar tid rekommenderar vi att du ansöker så tidigt som möjligt, helst redan under introduktionsveckan.\n\n8. Hälsa och välbefinnande\nStudenthälsan erbjuder kostnadsfria samtal med kurator och sjuksköterska. Tid bokas via telefon vardagar klockan 8.30–9.30. Studenthälsan är inte en akutmottagning; vid akut sjukdom hänvisas du till vårdcentral eller akutmottagning. Högskolans idrottshall i hus E har öppet till klockan 22 på vardagar, och träningskort för studenter kostar 300 kronor per termin. Varje onsdag klockan 12.15 erbjuds en kostnadsfri lunchyoga i hall 2.\n\n9. Boende\nHögskolan förmedlar inte själv bostäder, men samarbetar med bostadsstiftelsen Norrhem. Studentlägenheterna fördelas efter kötid, och du kan ställa dig i kön från och med den dag du fått ditt antagningsbesked. Kostnaden för att stå i kö är 200 kronor per år. Internationella studenter som deltar i utbytesprogram har förtur till ett begränsat antal möblerade rum.\n\n10. Studiero och regler\nPå högskolan förväntas alla bidra till en trygg studiemiljö. Fusk, till exempel att lämna in någon annans text som sin egen, anmäls alltid till disciplinnämnden. Om en student blir avstängd kan avstängningen gälla i högst sex månader. Rökning är förbjuden på hela campusområdet, även utomhus. Cyklar får endast parkeras i cykelställen, och cyklar som lämnats kvar i mer än sex veckor efter terminsslut tas bort.\n\n11. Kursregistrering och lärplattform\nVarje termin måste du registrera dig på de kurser du ska läsa. Registreringen görs i lärplattformen och öppnar två veckor före kursstart. Om du inte har registrerat dig senast en vecka efter kursstart kan din plats gå till en reservstudent. I lärplattformen hittar du också scheman, kurslitteratur och inlämningsuppgifter. Schemaändringar meddelas alltid där, så det är viktigt att du loggar in regelbundet. Inloggningsuppgifterna får du via e-post när du har tackat ja till din plats.\n\n12. Studier utomlands\nUnder din utbildning kan du ha möjlighet att läsa en termin vid ett av högskolans partneruniversitet i ett annat land. Ansökan till utbytesstudier görs senast den 1 februari inför höstterminen och senast den 1 oktober inför vårterminen. För att kunna söka måste du ha klarat minst 60 högskolepoäng inom ditt program. Internationella kontoret, som ligger i hus C, plan 2, håller ett informationsmöte i början av varje termin. Kurser som du läser utomlands kan räknas in i din examen om du har fått dem godkända i förväg av din programansvarige.\n\n13. Parkering och resor\nHögskolan har ett begränsat antal parkeringsplatser för bil. Parkeringstillstånd för studenter kostar 400 kronor per termin och köps via högskolans webbplats. Studenter med parkeringstillstånd för rörelsehindrade kan parkera avgiftsfritt på de särskilt markerade platserna vid hus A. Vi uppmuntrar dig att i första hand ta cykel eller buss. Bussarna mot centrum går var femtonde minut från hållplatsen Campus Norrvik på vardagar.\n\n14. Studentinflytande och kursvärderingar\nEfter varje avslutad kurs ombeds du fylla i en anonym kursvärdering. Resultatet sammanställs av kursansvarig lärare och publiceras i lärplattformen tillsammans med en kommentar om vilka förändringar som planeras. Kursvärderingarna är ett viktigt verktyg för att förbättra utbildningen, och vi uppmanar därför alla studenter att delta. Om du vill engagera dig mer kan du bli studentrepresentant i programrådet, där studenter och lärare tillsammans diskuterar utbildningens innehåll. Programrådet sammanträder fyra gånger per läsår.\n\n15. Kontakt\nStudentcentrum: hus C, plan 1. IT-support: hus B, plan 2, öppet vardagar klockan 8–17. Vid akuta säkerhetsfrågor på campus kontaktar du högskolans väktare, som finns på plats dygnet runt i entrén till hus A.",
+     "time_min": 25,
+     "items": [
+      {
+       "id": "P1-SC-Q1",
+       "type": "short_answer",
+       "stem": "Vilken tid stänger Studentcentrum på fredagar?",
+       "accepted": [
+        "13",
+        "klockan 13",
+        "kl. 13",
+        "13.00"
+       ],
+       "reason_en": "Studentcentrum is open Fridays 9–13.",
+       "evidence": "fredag klockan 9–13",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q2",
+       "type": "short_answer",
+       "stem": "Vilket datum börjar introduktionsveckan?",
+       "accepted": [
+        "23 augusti",
+        "den 23 augusti",
+        "måndagen den 23 augusti"
+       ],
+       "reason_en": "Introduction week begins Monday 23 August.",
+       "evidence": "måndagen den 23 augusti",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q3",
+       "type": "short_answer",
+       "stem": "Vad kostar medlemskap i studentkåren per termin?",
+       "accepted": [
+        "120 kronor",
+        "120 kr",
+        "120"
+       ],
+       "reason_en": "Union membership costs 120 kronor per term.",
+       "evidence": "kostar 120 kronor per termin",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q4",
+       "type": "short_answer",
+       "stem": "Var finns kårens studentombud?",
+       "accepted": [
+        "kårens expedition i hus A",
+        "i hus A",
+        "hus A"
+       ],
+       "reason_en": "The student ombudsmen are reached at the union office in building A.",
+       "evidence": "kårens expedition i hus A",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q5",
+       "type": "short_answer",
+       "stem": "Hur många böcker kan man låna samtidigt?",
+       "accepted": [
+        "30",
+        "upp till 30",
+        "30 böcker"
+       ],
+       "reason_en": "Up to 30 books at a time.",
+       "evidence": "upp till 30 böcker samtidigt",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q6",
+       "type": "short_answer",
+       "stem": "Hur lång är lånetiden för kursböcker som många efterfrågar?",
+       "accepted": [
+        "en vecka",
+        "1 vecka"
+       ],
+       "reason_en": "Popular course books have a one-week loan.",
+       "evidence": "har en lånetid på en vecka",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q7",
+       "type": "short_answer",
+       "stem": "Hur många timmar per dag får en grupp boka ett grupprum?",
+       "accepted": [
+        "tre timmar",
+        "3 timmar",
+        "högst tre timmar",
+        "3"
+       ],
+       "reason_en": "Maximum three hours per day and group.",
+       "evidence": "högst tre timmar per dag och grupp",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q8",
+       "type": "short_answer",
+       "stem": "Vilken veckodag hålls workshopen i informationssökning?",
+       "accepted": [
+        "torsdag",
+        "på torsdagar",
+        "varje torsdag"
+       ],
+       "reason_en": "Every Thursday at 14.",
+       "evidence": "varje torsdag klockan 14",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q9",
+       "type": "short_answer",
+       "stem": "Vad kostar ett nytt studentkort?",
+       "accepted": [
+        "150 kronor",
+        "150 kr",
+        "150"
+       ],
+       "reason_en": "A replacement card costs 150 kronor.",
+       "evidence": "Ett nytt kort kostar 150 kronor.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q10",
+       "type": "short_answer",
+       "stem": "Senast hur många dagar före tentamen måste man anmäla sig?",
+       "accepted": [
+        "tio dagar",
+        "10 dagar",
+        "tio",
+        "10"
+       ],
+       "reason_en": "Registration closes ten days before the exam.",
+       "evidence": "senast tio dagar före tentamensdagen",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q11",
+       "type": "short_answer",
+       "stem": "Inom hur lång tid ska man begära omprövning av ett betyg?",
+       "accepted": [
+        "tre veckor",
+        "3 veckor",
+        "inom tre veckor"
+       ],
+       "reason_en": "Within three weeks of publication.",
+       "evidence": "inom tre veckor från det att resultatet publicerades",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q12",
+       "type": "short_answer",
+       "stem": "Vad måste en ansökan om särskilt pedagogiskt stöd innehålla?",
+       "accepted": [
+        "ett intyg",
+        "intyg"
+       ],
+       "reason_en": "The application must include a certificate.",
+       "evidence": "ska innehålla ett intyg",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q13",
+       "type": "short_answer",
+       "stem": "Vilken tid kan man ringa och boka tid hos Studenthälsan?",
+       "accepted": [
+        "8.30–9.30",
+        "klockan 8.30–9.30",
+        "8.30-9.30"
+       ],
+       "reason_en": "Phone booking weekdays 8.30–9.30.",
+       "evidence": "vardagar klockan 8.30–9.30",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q14",
+       "type": "short_answer",
+       "stem": "Vad kostar det per år att stå i bostadskön?",
+       "accepted": [
+        "200 kronor",
+        "200 kr",
+        "200"
+       ],
+       "reason_en": "The housing queue costs 200 kronor per year.",
+       "evidence": "Kostnaden för att stå i kö är 200 kronor per år.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P1-SC-Q15",
+       "type": "short_answer",
+       "stem": "Hur länge kan en avstängning som längst gälla?",
+       "accepted": [
+        "sex månader",
+        "6 månader",
+        "högst sex månader"
+       ],
+       "reason_en": "A suspension can last at most six months.",
+       "evidence": "högst sex månader",
+       "evidence_in": "text"
+      }
+     ]
+    }
+   },
+   "writing": {
+    "id": "P1-W",
+    "time_min": 150,
+    "target_words": 400,
+    "dictionary": "Swedish–Swedish dictionary only (per SU)",
+    "prompt_sv": "Digitaliseringen har förändrat hur vi arbetar, kommunicerar och tar del av samhällets tjänster. Skriv en argumenterande text med rubrik, inledning, resonemang och avslutning där du diskuterar frågan: Har digitaliseringen gjort samhället mer eller mindre jämlikt? Ta ställning och underbygg dina argument med exempel.",
+    "prompt_en": "Write an argumentative text (title, introduction, reasoning, conclusion; about 400 words): Has digitalisation made society more or less equal? Take a position and support it with examples.",
+    "model_label": "Model answer written to a C1-level target (AlmiSwedish label; Stockholm University does not state a CEFR level for Tisus).",
+    "model": "Den digitala klyftan – en ny form av ojämlikhet\n\nDet är svårt att överskatta hur genomgripande digitaliseringen har förändrat vår vardag. På bara några decennier har vi gått från bankkontor och blanketter till appar och e-legitimation. Förespråkarna framhåller gärna att tekniken har demokratiserat tillgången till information och service. I denna text vill jag dock argumentera för att digitaliseringen, trots sina obestridliga fördelar, i flera avseenden har förstärkt snarare än minskat ojämlikheten i samhället.\n\nInledningsvis bör det medges att digitaliseringen har undanröjt en rad hinder. Den som bor långt från en myndighet kan i dag sköta sina ärenden hemifrån, och den som har en funktionsnedsättning kan ofta ta del av tjänster som tidigare var svåråtkomliga. Kunskap som förr var förbehållen ett fåtal finns numera fritt tillgänglig för alla med en internetuppkoppling.\n\nProblemet ligger just i det villkoret. En betydande grupp människor – inte minst äldre, personer med begränsade ekonomiska resurser och nyanlända som ännu inte behärskar språket – saknar antingen tillgång till tekniken eller förmågan att använda den. När allt fler samhällstjänster utformas med utgångspunkten att alla är digitalt kompetenta blir dessa grupper i praktiken utestängda. Den äldre kvinna som inte kan betala sina räkningar utan att be sitt barnbarn om hjälp har förlorat en del av sin självständighet.\n\nDärtill kommer en mindre uppmärksammad aspekt: digitaliseringen tenderar att belöna dem som redan har ett försprång. Den som är van att söka information, jämföra erbjudanden och kritiskt granska källor kan dra stor nytta av nätets möjligheter, medan den som saknar dessa färdigheter lättare blir offer för bedrägerier och vilseledande information. Klyftan handlar således inte bara om tillgång till teknik, utan om kunskap och självförtroende. Även på arbetsmarknaden syns denna polarisering: yrken som kräver avancerad digital kompetens värderas allt högre, medan många enklare arbetsuppgifter automatiseras bort. För den som redan befinner sig i en utsatt position kan teknikens framsteg därmed innebära en ytterligare försämring.\n\nSammanfattningsvis menar jag att digitaliseringen i sig varken är jämlik eller ojämlik; det avgörande är hur samhället hanterar den. Om vi vill att tekniken ska bidra till ökad jämlikhet måste det finnas analoga alternativ för dem som behöver dem, och digital kompetens måste betraktas som en grundläggande färdighet som alla har rätt att tillägna sig. Bibliotek, studieförbund och vuxenutbildning har här en viktig roll att spela. Annars riskerar vi att skapa ett samhälle där den som står utanför det digitala också står utanför gemenskapen."
+   },
+   "speaking": {
+    "id": "P1-SP",
+    "prep_sec": 120,
+    "speak_sec": 120,
+    "prompt_sv": "Individuell uppgift: Argumentera för påståendet ”Arbetsgivare bör ge alla anställda rätt att arbeta på distans när arbetsuppgifterna tillåter det.” Du har två minuter att förbereda dig och två minuter att tala.",
+    "prompt_en": "Individual task: argue for the statement 'Employers should give all employees the right to work remotely when the tasks allow it.' 2 minutes preparation, 2 minutes speaking.",
+    "group_discussion_topics": [
+     "Bör högre utbildning vara avgiftsfri för alla studenter, oavsett medborgarskap?",
+     "Vilket ansvar har sociala medieföretag för det innehåll som sprids på deras plattformar?",
+     "Ska staten styra människors val för folkhälsans skull, till exempel genom skatt på socker?"
+    ],
+    "model_label": "Model answer written to a C1-level target (AlmiSwedish label).",
+    "model": [
+     {
+      "speaker": "Kandidat",
+      "voice": "sv-SE-MattiasNeural",
+      "text": "Jag vill argumentera för att arbetsgivare bör ge sina anställda rätt att arbeta på distans när arbetsuppgifterna tillåter det. Mitt första argument gäller effektivitet. Många upplever att de kan koncentrera sig bättre hemma, där de slipper avbrott och ett ständigt surr i ett kontorslandskap. Den tid som annars går åt till pendling kan i stället användas till arbete, vila eller familj, vilket i förlängningen gynnar både den anställde och arbetsgivaren. Mitt andra argument rör hållbarhet. Färre resor till och från arbetet innebär minskade utsläpp och mindre trängsel i kollektivtrafiken under rusningstid. Dessutom kan företag spara pengar på mindre kontorsytor. Ett tredje argument handlar om rättvisa på arbetsmarknaden. Distansarbete gör det möjligt för människor som bor utanför storstäderna, eller som har en funktionsnedsättning, att söka arbeten som tidigare var utom räckhåll. Jag är medveten om att det finns invändningar, till exempel att gemenskapen och den spontana kunskapsöverföringen kan försvagas. Men det talar inte för ett förbud, utan för en balans, där man exempelvis ses på kontoret vissa bestämda dagar. Det handlar alltså inte om att alla ska arbeta hemifrån jämt, utan om att den som har uppgifter som lämpar sig för det ska ha en verklig möjlighet att välja. En sådan rätt skulle också signalera förtroende från arbetsgivarens sida, och forskning om arbetsmotivation pekar ofta på att just förtroende och självbestämmande är centrala för att människor ska trivas och göra ett gott arbete. Sammanfattningsvis anser jag att rätten till distansarbete är en rimlig och framtidsinriktad reform, som gynnar individen, arbetsgivaren och samhället i stort."
+     }
+    ]
+   }
+  },
+  {
+   "id": "TISUS-P2",
+   "title": "Tisus övningsset 2",
+   "reading": {
+    "general": {
+     "time_min": 50,
+     "texts": [
+      {
+       "id": "P2-R1",
+       "title": "Sömnens osynliga arbete",
+       "text": "Sömnens osynliga arbete\n\nLänge betraktades sömnen som ett passivt tillstånd, en nödvändig paus då kroppen och hjärnan helt enkelt stängdes av. I dag vet vi att bilden är betydligt mer komplicerad. Under natten pågår en rad processer som är avgörande för hur vi mår och fungerar under dagen.\n\nEn av sömnens viktigaste funktioner tycks vara att befästa det vi har lärt oss. Forskning tyder på att hjärnan under sömnen bearbetar dagens intryck och förstärker vissa minnen, samtidigt som annan information sorteras bort. Studenter som offrar nattsömnen för att plugga in i det sista kan därför göra sig själva en björntjänst: kunskapen hinner inte förankras.\n\nSömnbrist påverkar också vårt omdöme. Den som har sovit för lite har svårare att reglera sina känslor och fattar oftare förhastade beslut. Det märkliga är att vi själva sällan märker hur försämrad vår förmåga är. Många som under en längre period sovit för lite uppger att de har vant sig, trots att tester visar att deras prestation fortfarande är nedsatt.\n\nÄndå fortsätter sömnen att ha låg status i ett samhälle som hyllar effektivitet. Att sova lite framställs ibland som ett tecken på driftighet. En mer kunskapsbaserad syn skulle vara att betrakta god sömn som en förutsättning för, snarare än ett hinder mot, prestation.",
+       "items": [
+        {
+         "id": "P2-R1-Q1",
+         "type": "mcq3",
+         "stem": "Hur betraktades sömnen tidigare enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Som den viktigaste tiden för inlärning"
+          },
+          {
+           "key": "B",
+           "text": "Som ett tecken på dålig hälsa"
+          },
+          {
+           "key": "C",
+           "text": "Som ett passivt tillstånd då hjärnan vilade"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "It used to be seen as a passive state.",
+         "evidence": "Länge betraktades sömnen som ett passivt tillstånd",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R1-Q2",
+         "type": "mcq3",
+         "stem": "Varför kan det vara fel att plugga hela natten före ett prov?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Kunskapen hinner inte förankras"
+          },
+          {
+           "key": "B",
+           "text": "Man blir för trött för att läsa snabbt"
+          },
+          {
+           "key": "C",
+           "text": "Man glömmer bort att äta frukost"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Sleep consolidates learning; without it knowledge is not anchored.",
+         "evidence": "kunskapen hinner inte förankras",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R1-Q3",
+         "type": "true_false",
+         "stem": "Enligt texten märker personer med långvarig sömnbrist oftast själva hur mycket sämre de presterar.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "False: we seldom notice how impaired we are.",
+         "evidence": "Det märkliga är att vi själva sällan märker hur försämrad vår förmåga är.",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R1-Q4",
+         "type": "mcq3",
+         "stem": "Vilken hållning förespråkar skribenten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Sömnens status är redan tillräckligt hög"
+          },
+          {
+           "key": "B",
+           "text": "Man bör sova mindre för att bli mer effektiv i arbetslivet"
+          },
+          {
+           "key": "C",
+           "text": "God sömn bör ses som en förutsättning för prestation"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "Good sleep should be seen as a precondition for performance.",
+         "evidence": "betrakta god sömn som en förutsättning för, snarare än ett hinder mot, prestation",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P2-R2",
+       "title": "Översättaren och maskinen",
+       "text": "Översättaren och maskinen\n\nMaskinöversättning har på kort tid gått från att vara en källa till skämt till att bli ett verktyg som miljontals människor använder dagligen. För den som snabbt vill förstå innebörden av en text på ett okänt språk är tekniken ofta fullt tillräcklig. Det har fått somliga att förutspå att mänskliga översättare snart kommer att vara överflödiga.\n\nVerkligheten är mer komplicerad. Visserligen har efterfrågan på vissa typer av rutinöversättning minskat, och många översättare arbetar i dag snarare med att granska och korrigera maskinens förslag än med att översätta från grunden. Men när en text innehåller ironi, kulturella anspelningar eller juridiska formuleringar där varje ord har betydelse, räcker maskinen sällan till.\n\nEtt mindre uppmärksammat problem är att maskinen kan låta övertygande även när den har fel. En mening kan vara grammatiskt felfri och flyta naturligt, men ändå säga något annat än originalet. För en läsare som inte behärskar källspråket är sådana fel nästan omöjliga att upptäcka.\n\nFrågan är därför inte om maskinerna ska användas, utan för vad. Att översätta en restaurangmeny är något annat än att översätta ett avtal, en bipacksedel eller en dikt. Ju större konsekvenserna av ett fel är, desto viktigare blir den mänskliga bedömningen.",
+       "items": [
+        {
+         "id": "P2-R2-Q1",
+         "type": "mcq3",
+         "stem": "Hur har många översättares arbete förändrats?",
+         "options": [
+          {
+           "key": "A",
+           "text": "De granskar och rättar ofta maskinens förslag"
+          },
+          {
+           "key": "B",
+           "text": "De översätter bara skönlitteratur"
+          },
+          {
+           "key": "C",
+           "text": "De har helt slutat arbeta med avtal och juridiska texter"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Many now review and correct machine output.",
+         "evidence": "många översättare arbetar i dag snarare med att granska och korrigera maskinens förslag",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R2-Q2",
+         "type": "mcq3",
+         "stem": "I vilken typ av text räcker maskinen sällan till?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Korta meddelanden mellan vänner"
+          },
+          {
+           "key": "B",
+           "text": "Text med ironi eller juridiska formuleringar"
+          },
+          {
+           "key": "C",
+           "text": "Texter som man bara vill förstå ungefär"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "Irony, cultural allusions and legal wording are hard for machines.",
+         "evidence": "när en text innehåller ironi, kulturella anspelningar eller juridiska formuleringar",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R2-Q3",
+         "type": "mcq3",
+         "stem": "Vilket problem beskrivs i tredje stycket?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Maskinerna gör många grammatiska fel"
+          },
+          {
+           "key": "B",
+           "text": "Maskinerna kan inte hantera långa och komplicerade meningar"
+          },
+          {
+           "key": "C",
+           "text": "Felaktiga översättningar kan låta helt naturliga"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "Wrong translations can sound fluent and convincing.",
+         "evidence": "maskinen kan låta övertygande även när den har fel",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R2-Q4",
+         "type": "true_false",
+         "stem": "Skribenten menar att mänsklig bedömning blir viktigare ju allvarligare följderna av ett fel är.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "True: the higher the stakes, the more human judgement matters.",
+         "evidence": "Ju större konsekvenserna av ett fel är, desto viktigare blir den mänskliga bedömningen.",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P2-R3",
+       "title": "Vad gör ett arbete meningsfullt?",
+       "text": "Vad gör ett arbete meningsfullt?\n\nUnder lång tid utgick många arbetsgivare från att lönen var den viktigaste drivkraften för de anställda. Med högre ersättning, resonerade man, skulle människor arbeta hårdare och bättre. Lönen spelar självfallet roll – den som inte kan betala sin hyra har svårt att känna engagemang. Men när de grundläggande behoven är tillgodosedda tycks andra faktorer väga tyngre.\n\nInom arbetslivsforskningen brukar tre sådana faktorer lyftas fram. Den första är självbestämmande, alltså möjligheten att själv påverka hur arbetet utförs. Den andra är känslan av att utvecklas och bli bättre på något. Den tredje är upplevelsen av att arbetet har ett syfte bortom den egna lönen, att det gör skillnad för någon.\n\nDet intressanta är att dessa faktorer inte är förbehållna vissa yrken. En lokalvårdare som får planera sitt arbete och vet att rena lokaler förebygger smitta kan uppleva större mening än en välbetald konsult som inte förstår vad hennes rapporter används till.\n\nFör arbetsgivare innebär detta både en möjlighet och ett ansvar. Att skapa meningsfulla arbeten kräver inte nödvändigtvis stora resurser, men det kräver förtroende, återkoppling och en vilja att låta medarbetarna se resultatet av sina insatser.",
+       "items": [
+        {
+         "id": "P2-R3-Q1",
+         "type": "mcq3",
+         "stem": "Vad säger texten om lönens betydelse?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Den saknar helt betydelse för de anställdas engagemang"
+          },
+          {
+           "key": "B",
+           "text": "Den är alltid den viktigaste drivkraften"
+          },
+          {
+           "key": "C",
+           "text": "Den spelar roll, men andra faktorer väger ofta tyngre"
+          }
+         ],
+         "answer": "C",
+         "reason_en": "Pay matters, but other factors weigh more once basic needs are met.",
+         "evidence": "när de grundläggande behoven är tillgodosedda tycks andra faktorer väga tyngre",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R3-Q2",
+         "type": "mcq3",
+         "stem": "Vad menas med självbestämmande i texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Att kunna arbeta helt utan chef"
+          },
+          {
+           "key": "B",
+           "text": "Att själv kunna påverka hur arbetet utförs"
+          },
+          {
+           "key": "C",
+           "text": "Att själv kunna bestämma sin lön"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "Autonomy means being able to influence how the work is done.",
+         "evidence": "möjligheten att själv påverka hur arbetet utförs",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R3-Q3",
+         "type": "true_false",
+         "stem": "Enligt texten kan meningsfullhet bara upplevas i högt betalda yrken.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "False: these factors are not reserved for certain occupations.",
+         "evidence": "dessa faktorer inte är förbehållna vissa yrken",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R3-Q4",
+         "type": "mcq3",
+         "stem": "Vad krävs enligt texten av arbetsgivare som vill skapa meningsfulla arbeten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Förtroende och återkoppling"
+          },
+          {
+           "key": "B",
+           "text": "Fler konsulter i organisationen"
+          },
+          {
+           "key": "C",
+           "text": "Stora ekonomiska resurser"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Trust, feedback and letting staff see results are required.",
+         "evidence": "det kräver förtroende, återkoppling och en vilja att låta medarbetarna se resultatet av sina insatser",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P2-R4",
+       "title": "Till försvar för tristessen",
+       "text": "Till försvar för tristessen\n\nDet har blivit allt ovanligare att ha tråkigt. I kön till kassan, på bussen eller i väntan på att vattnet ska koka fyller de flesta av oss de tomma minuterna med telefonen. Tristessen, som förr var en självklar del av vardagen, har nästan helt försvunnit.\n\nDet kan låta som en ren vinst. Vem vill egentligen ha tråkigt? Men flera tänkare har pekat på att tristessen fyller en funktion. När hjärnan inte matas med nya intryck börjar den vandra: vi minns, planerar, fantiserar och knyter ihop tankar som annars aldrig hade mötts. Många vittnar om att deras bästa idéer har kommit under en promenad eller i duschen, snarare än vid skrivbordet.\n\nBarn som får uttråkas tvingas också hitta på något själva. Ur en eftermiddag utan planerade aktiviteter kan det växa fram lekar, byggen och berättelser som ingen vuxen hade kunnat förutse.\n\nDet betyder inte att vi ska sträva efter att ha tråkigt hela tiden. Långvarig och ofrivillig tristess, till exempel hos den som är arbetslös eller isolerad, är något helt annat och kan vara djupt plågsam. Men kanske borde vi ibland låta telefonen ligga kvar i fickan och ge tankarna en chans att gå sina egna vägar.",
+       "items": [
+        {
+         "id": "P2-R4-Q1",
+         "type": "mcq3",
+         "stem": "Varför har tristessen nästan försvunnit enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Vi fyller väntetid med mobilen"
+          },
+          {
+           "key": "B",
+           "text": "Vi har fler fritidsaktiviteter än förr"
+          },
+          {
+           "key": "C",
+           "text": "Vi arbetar fler timmar per vecka"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "We fill every empty minute with our phones.",
+         "evidence": "fyller de flesta av oss de tomma minuterna med telefonen",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R4-Q2",
+         "type": "mcq3",
+         "stem": "Vad händer när hjärnan inte får nya intryck, enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Man blir snabbt irriterad och stressad"
+          },
+          {
+           "key": "B",
+           "text": "Tankarna börjar vandra och kopplas ihop"
+          },
+          {
+           "key": "C",
+           "text": "Hjärnan stänger av och vilar helt"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "The mind wanders and links ideas.",
+         "evidence": "När hjärnan inte matas med nya intryck börjar den vandra",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R4-Q3",
+         "type": "mcq3",
+         "stem": "Vad kan barn vinna på att ha tråkigt?",
+         "options": [
+          {
+           "key": "A",
+           "text": "De tvingas hitta på något själva"
+          },
+          {
+           "key": "B",
+           "text": "De sover bättre på natten"
+          },
+          {
+           "key": "C",
+           "text": "De lär sig att sitta still längre"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Bored children must invent their own activities.",
+         "evidence": "Barn som får uttråkas tvingas också hitta på något själva.",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R4-Q4",
+         "type": "true_false",
+         "stem": "Skribenten menar att all form av tristess är positiv.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "False: long-term involuntary boredom can be painful.",
+         "evidence": "Långvarig och ofrivillig tristess, till exempel hos den som är arbetslös eller isolerad, är något helt annat och kan vara djupt plågsam.",
+         "evidence_in": "text"
+        }
+       ]
+      },
+      {
+       "id": "P2-R5",
+       "title": "Kulturarvet i molnet",
+       "text": "Kulturarvet i molnet\n\nUnder de senaste decennierna har arkiv, bibliotek och museer digitaliserat miljontals dokument, fotografier och föremål. Den som tidigare behövde resa till en läsesal och fylla i beställningsblanketter kan i dag studera ett medeltida brev eller en gammal karta från sin egen soffa. För forskare, släktforskare och nyfikna har tillgängligheten ökat dramatiskt.\n\nDigitaliseringen har dock sina baksidor. Att skanna ett föremål är inte detsamma som att bevara det. Digitala filer kräver ständigt underhåll: format blir föråldrade, lagringsmedier slits och program som behövs för att öppna filerna slutar fungera. Paradoxalt nog kan en pergamentrulle som legat orörd i ett kloster i femhundra år visa sig mer beständig än en digital fil som är tjugo år gammal.\n\nDessutom innebär varje digitaliseringsprojekt ett urval. Det som skannas blir synligt och sökbart, medan det som inte prioriteras riskerar att falla i glömska. Vem som fattar dessa beslut, och på vilka grunder, är därför inte en teknisk utan en kulturpolitisk fråga.\n\nSlutsatsen är inte att digitaliseringen bör stoppas, utan att den kräver långsiktiga resurser och en medvetenhet om att det digitala kulturarvet är lika sårbart som det fysiska – om än på andra sätt.",
+       "items": [
+        {
+         "id": "P2-R5-Q1",
+         "type": "mcq3",
+         "stem": "Vilken fördel med digitaliseringen tar texten upp?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Museerna får större lokaler"
+          },
+          {
+           "key": "B",
+           "text": "Fler kan ta del av materialet utan att resa"
+          },
+          {
+           "key": "C",
+           "text": "Originalen blir mer hållbara"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "Accessibility has increased dramatically.",
+         "evidence": "För forskare, släktforskare och nyfikna har tillgängligheten ökat dramatiskt.",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R5-Q2",
+         "type": "mcq3",
+         "stem": "Vad menar skribenten med att skanning inte är detsamma som bevarande?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Skannade bilder har sämre färger"
+          },
+          {
+           "key": "B",
+           "text": "Digitala filer kräver ständigt underhåll"
+          },
+          {
+           "key": "C",
+           "text": "Originalen förstörs när de skannas"
+          }
+         ],
+         "answer": "B",
+         "reason_en": "Digital files need constant maintenance as formats and media age.",
+         "evidence": "Digitala filer kräver ständigt underhåll",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R5-Q3",
+         "type": "true_false",
+         "stem": "Enligt texten kan ett gammalt pergament ibland vara mer hållbart än en digital fil.",
+         "options": [
+          {
+           "key": "A",
+           "text": "Rätt"
+          },
+          {
+           "key": "B",
+           "text": "Fel"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "True: the text calls this a paradox.",
+         "evidence": "kan en pergamentrulle som legat orörd i ett kloster i femhundra år visa sig mer beständig än en digital fil som är tjugo år gammal",
+         "evidence_in": "text"
+        },
+        {
+         "id": "P2-R5-Q4",
+         "type": "mcq3",
+         "stem": "Varför är urvalet en kulturpolitisk fråga enligt texten?",
+         "options": [
+          {
+           "key": "A",
+           "text": "Det avgör vad som blir synligt och vad som glöms"
+          },
+          {
+           "key": "B",
+           "text": "Det bestämmer hur mycket hela skanningsprojektet kommer att kosta"
+          },
+          {
+           "key": "C",
+           "text": "Det styr vilka program som används"
+          }
+         ],
+         "answer": "A",
+         "reason_en": "Selection decides what becomes visible and what may be forgotten.",
+         "evidence": "Det som skannas blir synligt och sökbart, medan det som inte prioriteras riskerar att falla i glömska.",
+         "evidence_in": "text"
+        }
+       ]
+      }
+     ]
+    },
+    "scanning": {
+     "id": "P2-SC",
+     "title": "Utvärdering av projektet ”Cykla året runt” i Ålsta kommun (fiktiv rapport)",
+     "note": "Fictional report created for practice. Scan the text to find each answer.",
+     "text": "UTVÄRDERING AV PROJEKTET ”CYKLA ÅRET RUNT”\nÅlsta kommun, Stadsbyggnadsförvaltningen\n\nSammanfattning\nProjektet ”Cykla året runt” genomfördes i Ålsta kommun under perioden 1 oktober 2025 till 30 september 2026. Syftet var att öka andelen resor som görs med cykel under vinterhalvåret. Projektet hade en total budget på 4,2 miljoner kronor, varav 1,5 miljoner kronor kom från ett regionalt bidrag för hållbara transporter. Utvärderingen visar att antalet cykelpassager vid kommunens mätstationer under perioden november–mars ökade med 18 procent jämfört med samma period året innan. Ökningen var störst på sträckan mellan Centralstationen och sjukhusområdet.\n\n1. Bakgrund\nÅlsta är en kommun med omkring 85 000 invånare, varav ungefär två tredjedelar bor i centralorten. Kommunens trafikstrategi från 2023 anger målet att minst 25 procent av alla resor inom centralorten ska göras med cykel år 2030. Tidigare mätningar har visat att cykelandelen är relativt hög under sommarhalvåret men sjunker kraftigt när det blir kallt och mörkt. Enligt en resvaneundersökning från 2024 angav de som slutade cykla på vintern framför allt tre skäl: dåligt underhållna cykelbanor, mörker och oro för att halka.\n\n2. Åtgärder\nProjektet bestod av fem huvudsakliga åtgärder.\n\n2.1 Prioriterad vinterväghållning. På ett nät av 42 kilometer prioriterade cykelstråk infördes så kallad sopsaltning, en metod där snön sopas bort och vägbanan därefter behandlas med saltlösning. Målet var att stråken skulle vara snöröjda före klockan 7.00 på vardagar.\n\n2.2 Belysning. Belysningen förbättrades på totalt 9 kilometer cykelbana, främst i parkområden och längs ån. De nya armaturerna är utrustade med rörelsesensorer som höjer ljusstyrkan när någon närmar sig.\n\n2.3 Lånecyklar med dubbdäck. Kommunen köpte in 60 cyklar med dubbdäck som invånarna kunde låna kostnadsfritt i fyra veckor. Utlåningen skedde från biblioteket i centrum. Under projekttiden gjordes 412 lån, och väntetiden för ett lån var som längst sju veckor.\n\n2.4 Kampanj och information. En informationskampanj genomfördes under oktober och november med affischer, sociala medier och ett vinterkit som delades ut till 1 200 personer. Kitet innehöll reflexväst, lampa och en karta över de prioriterade stråken.\n\n2.5 Samverkan med arbetsgivare. Elva större arbetsgivare, däribland sjukhuset och två gymnasieskolor, deltog i projektet genom att erbjuda uppvärmda cykelrum och möjlighet att torka kläder.\n\n3. Metod\nUtvärderingen bygger på tre typer av data: automatiska cykelräknare vid åtta mätstationer, en enkätundersökning bland 950 invånare samt intervjuer med 24 personer som lånat dubbdäckscyklar. Enkäten genomfördes i april 2026 och hade en svarsfrekvens på 46 procent. Väderdata hämtades från en mätstation i kommunen. Det bör noteras att vintern 2025/26 var mildare än genomsnittet, vilket kan ha påverkat resultatet positivt.\n\n4. Resultat\n4.1 Cykelflöden. Antalet cykelpassager under november–mars ökade med 18 procent jämfört med föregående vinter. Under sommarhalvåret var ökningen endast 3 procent, vilket tyder på att projektet framför allt påverkat vintercyklingen. Den största ökningen, 31 procent, uppmättes vid mätstationen vid sjukhusområdet.\n\n4.2 Enkätresultat. Av de svarande som cyklar regelbundet uppgav 62 procent att vinterväghållningen hade blivit bättre. Belysningen bedömdes som förbättrad av 48 procent. Bland dem som inte cyklade på vintern var det vanligaste skälet fortfarande oro för att halka, följt av långa avstånd.\n\n4.3 Låneverksamheten. Av de 24 intervjuade låntagarna uppgav 17 att de efter låneperioden hade köpt egna dubbdäck eller planerade att göra det. Flera betonade att det var avgörande att kunna prova utan att först behöva göra en investering.\n\n4.4 Olyckor. Antalet cykelolyckor som rapporterades till akutmottagningen under vinterhalvåret minskade från 57 till 49, trots att fler cyklade. Det är dock för tidigt att dra säkra slutsatser om sambandet.\n\n5. Kostnader\nDen största kostnaden var vinterväghållningen, som uppgick till 2,1 miljoner kronor. Belysningen kostade 1,1 miljoner kronor och inköpet av lånecyklar 420 000 kronor. Resterande medel användes till kampanj, utvärdering och administration.\n\n6. Rekommendationer\nUtvärderingsgruppen rekommenderar att sopsaltningen permanentas på de prioriterade stråken och utökas med ytterligare 15 kilometer. Lånecykelverksamheten bör fortsätta, men flyttas till fler utlåningsställen för att minska väntetiderna. Gruppen föreslår också att en ny utvärdering genomförs efter en vinter med normala eller kallare väderförhållanden, så att effekten av det milda vädret kan bedömas.\n\n7. Synpunkter från invånare\nUtöver enkäten tog kommunen emot 133 synpunkter via kommunens webbformulär under projektperioden. De flesta synpunkterna gällde snöröjningen. Många invånare uppskattade att cykelbanorna röjdes tidigare än förut, men flera påpekade att snö från bilvägarna ibland plogades upp på cykelbanorna efter att de redan hade röjts. Ett återkommande önskemål var bättre samordning mellan entreprenörerna för bilvägar respektive cykelvägar. Andra synpunkter handlade om att cykelställen vid centrala målpunkter, till exempel vid gymnasieskolorna och simhallen, var överfulla. Ett tjugotal personer efterfrågade fler lånecyklar anpassade för barn eller för personer med nedsatt balans, exempelvis trehjulingar.\n\n8. Erfarenheter från arbetsgivarna\nI en uppföljande workshop med de deltagande arbetsgivarna framkom att uppvärmda cykelrum och möjligheten att torka kläder var de åtgärder som de anställda värderade högst. Sjukhuset rapporterade att antalet anställda som cyklade till arbetet under januari hade fördubblats jämfört med året innan. Två av arbetsgivarna har sedan projektets slut beslutat att erbjuda förmånscyklar till sina anställda. Samtidigt framhöll flera arbetsgivare att det tog längre tid än väntat att bygga om lokalerna, vilket gjorde att vissa cykelrum inte var färdiga förrän i januari.\n\n9. Begränsningar\nUtvärderingen har flera begränsningar som bör beaktas. Den milda vintern gör det svårt att avgöra hur stor del av ökningen som beror på projektets åtgärder. Enkätens svarsfrekvens innebär dessutom att resultaten inte nödvändigtvis är representativa för hela befolkningen; det är sannolikt att personer som redan cyklar har varit mer benägna att svara. Slutligen saknas jämförbara data från en kontrollkommun, vilket hade stärkt slutsatserna.\n\n10. Fortsatt arbete\nKommunstyrelsen har beslutat att föra in de permanenta åtgärderna i budgeten för 2027. Beslutet fattades den 14 november 2026. Ett nytt mål för vintercykling ska tas fram i samband med att trafikstrategin revideras under 2028.",
+     "time_min": 25,
+     "items": [
+      {
+       "id": "P2-SC-Q1",
+       "type": "short_answer",
+       "stem": "Hur stor var projektets totala budget?",
+       "accepted": [
+        "4,2 miljoner kronor",
+        "4,2 miljoner",
+        "4,2 mkr"
+       ],
+       "reason_en": "The total budget was SEK 4.2 million.",
+       "evidence": "total budget på 4,2 miljoner kronor",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q2",
+       "type": "short_answer",
+       "stem": "Hur mycket av budgeten kom från det regionala bidraget?",
+       "accepted": [
+        "1,5 miljoner kronor",
+        "1,5 miljoner"
+       ],
+       "reason_en": "SEK 1.5 million came from a regional grant.",
+       "evidence": "varav 1,5 miljoner kronor kom från ett regionalt bidrag",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q3",
+       "type": "short_answer",
+       "stem": "Hur många invånare har Ålsta kommun ungefär?",
+       "accepted": [
+        "85 000",
+        "omkring 85 000",
+        "85000"
+       ],
+       "reason_en": "About 85,000 inhabitants.",
+       "evidence": "omkring 85 000 invånare",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q4",
+       "type": "short_answer",
+       "stem": "Hur stor andel av resorna inom centralorten ska enligt målet göras med cykel år 2030?",
+       "accepted": [
+        "25 procent",
+        "minst 25 procent",
+        "25 %"
+       ],
+       "reason_en": "At least 25 percent.",
+       "evidence": "minst 25 procent av alla resor",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q5",
+       "type": "short_answer",
+       "stem": "Vad kallas metoden där snön sopas bort och vägbanan behandlas med saltlösning?",
+       "accepted": [
+        "sopsaltning"
+       ],
+       "reason_en": "It is called sopsaltning.",
+       "evidence": "så kallad sopsaltning",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q6",
+       "type": "short_answer",
+       "stem": "Före vilken tid skulle de prioriterade stråken vara snöröjda på vardagar?",
+       "accepted": [
+        "7.00",
+        "klockan 7.00",
+        "kl. 7",
+        "07.00"
+       ],
+       "reason_en": "Before 7.00 on weekdays.",
+       "evidence": "före klockan 7.00 på vardagar",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q7",
+       "type": "short_answer",
+       "stem": "På hur många kilometer cykelbana förbättrades belysningen?",
+       "accepted": [
+        "9 kilometer",
+        "9 km",
+        "nio kilometer"
+       ],
+       "reason_en": "9 kilometres.",
+       "evidence": "på totalt 9 kilometer cykelbana",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q8",
+       "type": "short_answer",
+       "stem": "Hur många lån av dubbdäckscyklar gjordes under projekttiden?",
+       "accepted": [
+        "412",
+        "412 lån"
+       ],
+       "reason_en": "412 loans were made.",
+       "evidence": "Under projekttiden gjordes 412 lån",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q9",
+       "type": "short_answer",
+       "stem": "Hur många personer fick ett vinterkit?",
+       "accepted": [
+        "1 200",
+        "1 200 personer",
+        "1200"
+       ],
+       "reason_en": "1,200 people received a winter kit.",
+       "evidence": "ett vinterkit som delades ut till 1 200 personer",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q10",
+       "type": "short_answer",
+       "stem": "Hur många arbetsgivare deltog i projektet?",
+       "accepted": [
+        "elva",
+        "11",
+        "elva större arbetsgivare"
+       ],
+       "reason_en": "Eleven large employers.",
+       "evidence": "Elva större arbetsgivare",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q11",
+       "type": "short_answer",
+       "stem": "Vilken svarsfrekvens hade enkäten?",
+       "accepted": [
+        "46 procent",
+        "46 %",
+        "46"
+       ],
+       "reason_en": "46 percent.",
+       "evidence": "svarsfrekvens på 46 procent",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q12",
+       "type": "short_answer",
+       "stem": "Vid vilken mätstation uppmättes den största ökningen av cykelpassager?",
+       "accepted": [
+        "sjukhusområdet",
+        "vid sjukhusområdet",
+        "mätstationen vid sjukhusområdet"
+       ],
+       "reason_en": "At the hospital area station.",
+       "evidence": "uppmättes vid mätstationen vid sjukhusområdet",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q13",
+       "type": "short_answer",
+       "stem": "Hur många av de intervjuade låntagarna hade köpt eller planerade att köpa egna dubbdäck?",
+       "accepted": [
+        "17",
+        "sjutton"
+       ],
+       "reason_en": "17 of the 24 interviewees.",
+       "evidence": "uppgav 17 att de efter låneperioden hade köpt egna dubbdäck",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q14",
+       "type": "short_answer",
+       "stem": "Vad kostade vinterväghållningen?",
+       "accepted": [
+        "2,1 miljoner kronor",
+        "2,1 miljoner"
+       ],
+       "reason_en": "SEK 2.1 million.",
+       "evidence": "uppgick till 2,1 miljoner kronor",
+       "evidence_in": "text"
+      },
+      {
+       "id": "P2-SC-Q15",
+       "type": "short_answer",
+       "stem": "Vilket datum fattade kommunstyrelsen beslutet om de permanenta åtgärderna?",
+       "accepted": [
+        "14 november 2026",
+        "den 14 november 2026",
+        "14 november"
+       ],
+       "reason_en": "14 November 2026.",
+       "evidence": "Beslutet fattades den 14 november 2026.",
+       "evidence_in": "text"
+      }
+     ]
+    }
+   },
+   "writing": {
+    "id": "P2-W",
+    "time_min": 150,
+    "target_words": 400,
+    "dictionary": "Swedish–Swedish dictionary only (per SU)",
+    "prompt_sv": "I många länder diskuteras hur långt staten bör gå för att påverka medborgarnas levnadsvanor, till exempel genom skatter på socker, alkohol och tobak eller genom förbud. Skriv en argumenterande text med rubrik, inledning, resonemang och avslutning: Bör staten styra människors val för folkhälsans skull? Ta ställning och underbygg dina argument.",
+    "prompt_en": "Write an argumentative text (title, introduction, reasoning, conclusion; about 400 words): Should the state steer people's choices for the sake of public health? Take a position and support your arguments.",
+    "model_label": "Model answer written to a C1-level target (AlmiSwedish label; Stockholm University does not state a CEFR level for Tisus).",
+    "model": "Frihet under ansvar – men vems ansvar?\n\nFrågan om hur långt staten bör gå för att påverka våra levnadsvanor väcker ofta starka känslor. För vissa är varje skatt på läsk eller varje varningstext på en cigarettförpackning ett uttryck för en förmyndarstat som inte litar på sina medborgare. För andra är sådana åtgärder en självklar del av ett ansvarsfullt samhälle, på samma sätt som bältestvång i bilen eller rökförbud på restauranger, som i dag knappast ifrågasätts av någon. Jag vill i denna text argumentera för att staten inte bara har rätt utan också skyldighet att styra människors val i hälsosam riktning, så länge det sker med måtta och genom öppna demokratiska beslut.\n\nMitt första argument utgår från att våra val aldrig är helt fria. Livsmedelsindustrin lägger betydande resurser på att göra ohälsosamma produkter lockande, billiga och lättillgängliga. Den enskilde konsumenten står i den situationen inte på lika villkor. När staten exempelvis beskattar socker handlar det därför inte om att inskränka friheten, utan om att balansera ett marknadstryck som redan styr oss.\n\nMitt andra argument är ekonomiskt och solidariskt. I ett land där sjukvården till stor del finansieras gemensamt bär alla kostnaderna för de sjukdomar som följer av ohälsosamma levnadsvanor. Förebyggande åtgärder är i regel betydligt billigare än behandling, och de resurser som frigörs kan användas till annan angelägen vård. Den som hävdar att hälsan enbart är en privatsak bortser alltså från att följderna av våra val i hög grad bärs gemensamt.\n\nDärtill kommer en rättviseaspekt. Livsstilsrelaterade sjukdomar är ofta vanligare i grupper med låg inkomst och kort utbildning. Generella åtgärder, som att göra frukt billigare eller begränsa reklam riktad till barn, kan därför bidra till att minska hälsoklyftorna.\n\nDet finns förstås en gräns. Staten bör inte detaljstyra vad vi äter till middag, och åtgärder som slår hårdast mot dem som redan har det svårt ekonomiskt måste utformas med omsorg. Det mest effektiva är sannolikt att göra det hälsosamma valet till det enkla valet, snarare än att förbjuda det ohälsosamma. Säkra cykelvägar, subventionerad idrott för barn och tydlig märkning av livsmedel är exempel på åtgärder som underlättar utan att tvinga.\n\nSammanfattningsvis anser jag att statlig styrning för folkhälsans skull är både legitim och nödvändig. Frihet under ansvar förutsätter att samhället skapar förutsättningar för goda val – och det ansvaret kan inte läggas enbart på individen."
+   },
+   "speaking": {
+    "id": "P2-SP",
+    "prep_sec": 120,
+    "speak_sec": 120,
+    "prompt_sv": "Individuell uppgift: Argumentera emot påståendet ”Universitetsundervisning i Sverige bör i ökande grad ske på engelska.” Du har två minuter att förbereda dig och två minuter att tala.",
+    "prompt_en": "Individual task: argue against the statement 'University teaching in Sweden should increasingly be in English.' 2 minutes preparation, 2 minutes speaking.",
+    "group_discussion_topics": [
+     "Är det rimligt att kräva att alla som bor i ett land ska lära sig landets språk?",
+     "Bör skolan lägga mer tid på praktiska ämnen och mindre på teoretiska?",
+     "Vilka är för- och nackdelarna med att allt fler arbetar i tidsbegränsade projekt i stället för fasta anställningar?"
+    ],
+    "model_label": "Model answer written to a C1-level target (AlmiSwedish label).",
+    "model": [
+     {
+      "speaker": "Kandidat",
+      "voice": "sv-SE-SofieNeural",
+      "text": "Jag vill argumentera emot tanken att universitetsundervisningen i Sverige i allt högre grad ska ske på engelska. Låt mig först säga att jag inte är emot engelska som sådan. Internationellt utbyte är värdefullt, och forskare måste kunna kommunicera med kolleger över hela världen. Men det är något annat än att göra engelska till huvudspråk i undervisningen. Mitt första argument handlar om lärande. Även studenter som är duktiga på engelska förstår och uttrycker sig oftast mer nyanserat på sitt förstaspråk eller på det språk de använder i vardagen. När undervisningen sker på ett andraspråk riskerar djupet i lärandet att gå förlorat. Mitt andra argument gäller svenskan som fackspråk. Om läkare, ingenjörer och jurister utbildas på engelska kommer det svenska fackspråket att utarmas, och det blir svårare att förklara komplicerade frågor för patienter, kunder och medborgare. Ett tredje argument rör demokratin. Universiteten ska bidra till att kunskap sprids i hela samhället, inte bara till en internationell elit. Man kan också fråga sig vad som händer med rekryteringen. Studenter från studieovana hem, som kanske redan tvekar inför högre studier, kan avskräckas ytterligare om undervisningen sker på ett språk de inte känner sig trygga i. Det vore ett steg bort från målet om en bred och jämlik högskola. Därför anser jag att svenska bör förbli det självklara undervisningsspråket, med engelska som ett viktigt komplement där det verkligen behövs, till exempel på internationella masterprogram."
+     }
+    ]
+   }
+  }
+ ]
+}

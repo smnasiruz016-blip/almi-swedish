@@ -14,7 +14,7 @@
 //               uses PlayOnceFragment and no <audio>; the player has no controls, loop or seek and asks mayPlay(); no
 //               transcript in the live view, transcripts in the review
 //  D6 WORDING   the Medborgarskapsprovet page says "practice test in the style of the Medborgarskapsprovet (UHR)" and
-//               "A Swedish language test is planned by October 2027; this practice covers the society test."; no
+//               "This practice covers the society test. A Swedish language test may come later; its date is not settled."; no
 //               "official" claim; the Tisus mock has no listening part
 //  D7 UNIQUE    no two pack questions share a title, no pack title is a practice title, no stable-id collision
 //  D8 NO TTS    no module reachable from the mock pages uses the browser speech API, TtsAudio, or a TTS/AI SDK
@@ -170,7 +170,7 @@ function check(w: World): string[] {
   // D6
   const page = flat(fileOf(w, FORM_PAGE)?.[1] ?? "");
   if (!page.includes("practice test in the style of the Medborgarskapsprovet (UHR)")) f.push("D6 WORDING   the Medborgarskapsprovet page does not say \"practice test in the style of the Medborgarskapsprovet (UHR)\"");
-  if (!page.includes("A Swedish language test is planned by October 2027; this practice covers the society test.")) f.push("D6 WORDING   the Medborgarskapsprovet page lacks the October 2027 language-test line");
+  if (!page.includes("This practice covers the society test. A Swedish language test may come later; its date is not settled.")) f.push("D6 WORDING   the Medborgarskapsprovet page lacks the language-test line");
   for (const [file, src] of w.sources) if (!src.startsWith("__PACKAGE__ ") && /\bofficial (Medborgarskapsprov|UHR test|test|result)\b/i.test(code(src).replace(/not\s+(an\s+)?official[^."]*/gi, ""))) f.push(`D6 WORDING   ${file.replace(ROOT, ".")} calls the mock official`);
   for (const form of w.forms) if (form.exam === "TISUS" && form.sections.some((s) => s.skill === "LISTENING")) f.push("D6 WORDING   the Tisus mock has a listening part (Tisus has none)");
   // D7
@@ -267,7 +267,7 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "live-transcript": ["D5", (w) => patch(w, RUNNER, (s) => s.replace("{it.passage ? <p", "{(it as any).transcript}{it.passage ? <p"))],
   seek: ["D5", (w) => patch(w, PLAYER, (s) => s.replace("a.play()", "a.currentTime = 0; a.play()"))],
   "uhr-wording": ["D6", (w) => patch(w, FORM_PAGE, (s) => s.replace("practice test in the style of the Medborgarskapsprovet (UHR)", "Medborgarskapsprovet test"))],
-  "language-line": ["D6", (w) => patch(w, FORM_PAGE, (s) => s.replace("planned by October 2027", "planned for 2028"))],
+  "language-line": ["D6", (w) => patch(w, FORM_PAGE, (s) => s.replace("its date is not settled", "it starts in 2028"))],
   official: ["D6", (w) => patch(w, FORM_PAGE, (s) => s.replace("<h1 className", "<p>The official Medborgarskapsprov</p><h1 className"))],
   "tisus-listening": ["D6", (w) => { w.forms.find((f) => f.exam === "TISUS")!.sections.push({ skill: "LISTENING", labelSv: "Hörförståelse", label: "Listening", minutes: 20 }); }],
   duplicate: ["D7", (w) => { w.pack.push(clone(w.pack[0])); }],

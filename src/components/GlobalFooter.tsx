@@ -9,6 +9,8 @@ export function GlobalFooter() {
       own={[
         { label: "AlmiSwedish", href: "/" },
         { label: "Practice", href: "/practice" },
+        { label: "Mock tests", href: "/mock" },
+        { label: "Citizenship checker", href: "/requirements/sweden/citizenship-checker" },
         { label: "Pricing", href: "/pricing" },
       ]}
     />

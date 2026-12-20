@@ -1,7 +1,7 @@
 "use client";
 
 // RR-444 · the runner for every AlmiSwedish timed mock: Medborgarskapsprovet-style A and B, and the SFI A–B, SFI C–D,
-// Swedish B1–B2 and Tisus-style language mocks.
+// general Swedish (B1–B2) and Tisus-style language mocks.
 //
 // - The mock runs part by part, each on its own countdown to a fixed end time (a slow tab cannot stretch it). At 0:00
 //   the part closes on its own and the next one opens; after the last part the mock is submitted automatically. The

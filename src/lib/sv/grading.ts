@@ -3,11 +3,11 @@
 // What each exam's real result actually is differs, and this file must not flatten
 // them (the per-exam sentence lives in ExamMeta.resultBasis):
 //   • Tisus — a real pass/fail examination judged by Stockholms universitet. The
-//     only verdict in this product. SU publishes no CEFR level, so ≈C1 is ours.
+//     only verdict in this product. SU publishes no CEFR level.
 //   • SFI A–B / C–D — courses assessed by a school, on a Skolverket scale that is
 //     NOT CEFR. Not a single exam with a mark.
-//   • Swedish B1–B2 — our own ladder. No body awards a result for it at all.
-//   • Medborgarskapsprovet — UHR has published NO pass mark.
+//   • General practice (B1–B2) — our own ladder. No body awards a result for it at all.
+//   • Medborgarskapsprovet — UHR shows the pass mark only to each candidate (28 of 40 is a media figure).
 //   • The citizenship LANGUAGE component — does not exist; we ship no practice.
 //
 // So there is no single target to band every skill against, and this engine no

@@ -17,6 +17,7 @@ import { getAnthropicClient, recordCost } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { examBySlug } from "@/lib/sv/registry";
 import { MIN_GRADE_CHARS, gradableLength } from "@/lib/sv/length";
+import { packTaskById } from "@/lib/sv/pack-2026";
 import { isCefrLevel, levelInstruction } from "@smnasiruz016-blip/almi-data";
 import type { CefrLevel } from "@smnasiruz016-blip/almi-data";
 import type { SwedishSkill, SwedishTaskType } from "@/lib/sv/types";
@@ -93,6 +94,13 @@ export async function POST(req: Request): Promise<NextResponse> {
     return NextResponse.json({ ok: false, error: "Invalid body" }, { status: 400 });
   }
 
+  // RR-488: a 2026 mock task is judged on the task the SERVER holds, whatever the browser sent along
+  const pack = packTaskById(body.itemId ?? "");
+  if (pack) {
+    const { seed } = pack;
+    body = { itemId: pack.id, response: body.response, skill: seed.skill, taskType: seed.taskType, cefr: pack.cefr, prompt: seed.prompt, criteria: (seed.payload as { criteria: string[] }).criteria };
+  }
+
   const response = (body.response ?? "").trim();
   // RR-458b: the floor counts real words only, so "— — — — — — — — — — —" never reaches the AI
   if (gradableLength(response) < MIN_GRADE_CHARS) {
@@ -118,7 +126,7 @@ export async function POST(req: Request): Promise<NextResponse> {
   if (!gate.ok) return NextResponse.json(gate.body, { status: gate.status });
 
   const exam = body.exam ? examBySlug(body.exam) : undefined;
-  const examName = exam?.name ?? "the Swedish exam";
+  const examName = pack?.examName ?? exam?.name ?? "the Swedish exam";
   // The level to judge THIS task at.
   //
   // This was `exam?.cefr`, which is the registry entry's DISPLAY LABEL — and the labels

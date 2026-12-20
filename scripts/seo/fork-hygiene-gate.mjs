@@ -96,6 +96,12 @@ const NOUN_ALLOW = new Map([
     nouns: new Set(["Norge", "Danmark", "Norway", "Denmark"]),
     why: "RR-444 Medborgarskapsprovet pack (verbatim build of the file above)",
   }],
+  // RR-488: the 300 society questions of December 2026. All 26 lines were read: borders, the Nordic region, Sápmi, the
+  // rescue of the Danish Jews, the Nato neighbours. Bare country nouns only, exam names stay banned.
+  ["src/data/pack2026/civics.json", {
+    nouns: new Set(["Norge", "Danmark", "Norway", "Denmark", "Iceland", "Norwegian", "Danish"]),
+    why: "RR-488 society pack: neighbours and shared history are in Sverige i fokus",
+  }],
 ]);
 
 // Ancestor proper nouns. A Swedish product naming any of these is a fork leak.

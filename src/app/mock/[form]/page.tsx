@@ -39,8 +39,8 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
           <p className="mt-3 text-sm text-almi-text">
             A practice test in the style of the Medborgarskapsprovet (UHR): 60 questions with four options, 90 minutes. A
             visible countdown; at zero your answers are submitted. At the end you see your result as x of 60, per area, with
-            an explanation for every question. Original AlmiSwedish material, not an official test, and no pass or fail: UHR
-            has not published a pass mark we can rely on.
+            an explanation for every question. Original AlmiSwedish material, not an official test, and no pass or fail:
+            UHR shows the pass mark only to each candidate.
           </p>
         ) : (
           <p className="mt-3 text-sm text-almi-text">
@@ -71,7 +71,7 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
         ) : null}
         {civics ? (
           <p className="mt-3 text-xs text-almi-text-muted">
-            A Swedish language test is planned by October 2027; this practice covers the society test.
+            This practice covers the society test. A Swedish language test may come later; its date is not settled.
           </p>
         ) : null}
 

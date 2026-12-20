@@ -17,10 +17,10 @@ export const metadata: Metadata = {
     template: "%s · AlmiSwedish",
   },
   description:
-    "Sweden's new 2026 citizenship rules add a civic test, with a language test to follow. Practise SFI, Tisus and the new Medborgarskapsprov with honest AI readiness bands. Try free for 48 hours, no card. Then $12/month. Original material, never copied from official exam papers. Not affiliated with UHR — confirm current requirements with UHR and Migrationsverket. Part of the AlmiWorld family.",
+    "Practise SFI course D, Tisus and the Swedish citizenship test with complete timed mocks, model answers and honest AI estimates. Try free for 48 hours, no card. Then $12/month. Original material, never copied from official exam papers. Not affiliated with UHR — confirm current requirements with UHR and Migrationsverket. Part of the AlmiWorld family.",
   applicationName: "AlmiSwedish",
   authors: [{ name: "AlmiWorld" }],
-  keywords: ["SFI practice test online", "Swedish citizenship language test", "Tisus mock test", "Medborgarskapsprov Sweden preparation", "Svenska B1 B2 evaluation", "Medborgarskapsprovet", "SFI", "Tisus", "learn Swedish", "Swedish exam practice", "AlmiSwedish", "AlmiWorld"],
+  keywords: ["SFI practice test online", "SFI course D national test practice", "Tisus mock test", "Medborgarskapsprov Sweden preparation", "Svenska B1 B2 evaluation", "Medborgarskapsprovet", "SFI", "Tisus", "learn Swedish", "Swedish exam practice", "AlmiSwedish", "AlmiWorld"],
   openGraph: {
     title: "AlmiSwedish — honest SFI, Tisus & Medborgarskapsprov practice",
     description: "Original Swedish practice for the SFI ladder, Tisus and Sweden's new Medborgarskapsprov civic test — honest per-skill readiness estimates and AI feedback.",

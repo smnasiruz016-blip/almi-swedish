@@ -101,15 +101,17 @@ export type GradeOutcome =
  * self-rating flow. Never throws.
  */
 export async function gradeProductive(body: {
-  exam: SwedishExam;
+  /** RR-488: a 2026 mock task is found on the server by this id; prompt, criteria and level then come from there */
+  itemId?: string;
+  exam?: SwedishExam;
   skill: SwedishSkill;
   taskType: SwedishTaskType;
   /** The level THIS task is pitched at — the grade route judges the answer at this
    *  level (via almi-data levelInstruction), never at the exam's "≈A2–B1+" label. */
   cefr?: CefrLevel;
-  title: string;
-  prompt: string;
-  criteria: string[];
+  title?: string;
+  prompt?: string;
+  criteria?: string[];
   response: string;
 }): Promise<GradeOutcome> {
   try {

@@ -6,15 +6,17 @@ import { isBillingEnabled } from "@/lib/billing/plans";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 import { ALL_EXAMS } from "@/lib/sv/registry";
 
+import { PACK_COUNTS, PACK_LINE } from "@/lib/sv/pack-2026";
+
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiSwedish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking (speaking answers are typed and graded as text), timed mocks, and honest readiness estimates across the Swedish ladder — SFI Courses A–B and C–D, Swedish B1–B2, Tisus — and Medborgarskapsprovet.",
+    "AlmiSwedish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking (speaking answers are typed and graded as text), timed mocks, and honest readiness estimates across the Swedish ladder — SFI Courses A–B and C–D, general Swedish and Tisus — and Medborgarskapsprovet.",
 };
 
 const FEATURES = [
   "Honest AI feedback on writing and speaking (speaking answers are typed and graded as text)",
-  "Timed mocks with a countdown: two Medborgarskapsprovet-style practice tests (60 questions, 90 minutes) and a short timed mock for each language exam",
+  `${PACK_LINE}. Plus ${PACK_COUNTS.chapters} chapter sets and short timed mocks`,
   "Honest readiness — a per-skill band against the real criteria (never a fabricated official result)",
   // Listed from the registry so the plan can never advertise an exam we do not ship.
   `Every track — ${ALL_EXAMS.map((e) => e.name).join(", ")}`,

@@ -5,10 +5,9 @@
 //
 // HONESTY GUARDRAILS — these are not style notes, they are product rules:
 //   • Readiness is a per-skill band/estimate, NEVER an official UHR result.
-//   • Never state a pass mark for Medborgarskapsprovet. UHR has not published one.
+//   • 28 of 40 for Medborgarskapsprovet is a MEDIA figure (UHR shows it only to each candidate): say so, every time.
 //   • Never imply the citizenship LANGUAGE test exists or that we prepare for it.
-//     A language test is planned by October 2027 (the law: reading and listening by
-//     1 Oct 2027 at the latest) and no level is set (RR-444; was "autumn 2028").
+//     1 October 2027 is a deadline in a government assignment, not a date in law, and it may move (exam-facts.ts).
 //   • Citizenship residency: the eight-year main rule is published and may be
 //     stated, but always paired with "confirm with Migrationsverket".
 //   • Facts about Swedish institutions must be TRUE and Swedish. This file's
@@ -16,6 +15,7 @@
 //     health regulator labelled "the Norwegian Patient Safety Authority", to      hygiene-allow
 //     production. Check every proper noun against the country you are in.
 
+import { GENERAL_SWEDISH, LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, PASS_MARK, TISUS_IS } from "@/lib/sv/exam-facts";
 import { ALL_EXAMS, examBySlug, SOCIETY_FORMAT_HEDGE, type ExamMeta } from "@/lib/sv/registry";
 import {
   hash, pick, studyPath, jobsPath,
@@ -66,7 +66,7 @@ const SUBJECT_META: Record<string, { field: string; regulated: boolean }> = {
 };
 
 // The exams the funnel links to.
-const TISUS = examBySlug("tisus")!; // university admission (≈C1) — equivalent to Svenska 3
+const TISUS = examBySlug("tisus")!; // university admission — equivalent to Svenska 3
 const SVENSKA_B1B2 = examBySlug("svenska-b1b2")!; // general working Swedish (B1–B2)
 const SFI_CD = examBySlug("sfi-cd")!; // the common SFI exit (≈A2–B1+)
 const MEDBORGARSKAPSPROV = examBySlug("medborgarskapsprov")!; // citizenship society test (lead)
@@ -81,7 +81,7 @@ const SE_UNIS =
 const READINESS_LINE =
   "AlmiSwedish gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official result. AlmiSwedish is not affiliated with UHR, and UHR does not endorse unofficial practice tests, including ours.";
 const CITIZENSHIP_HEDGE =
-  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — Medborgarskapsprovet. Only the society component of that test exists: UHR's first sitting, on 15 August 2026, is a pilot. A Swedish language test is planned by October 2027 (reading and listening first), and no level has been set for it. The rules are new and still moving, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
+  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — knowledge of Swedish and of Swedish society. A pass in SFI course D is an accepted proof of both; otherwise the society part is the civics test. A Swedish-language test has been assigned to UHR but may be postponed. The rules are new, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
 const MISSION_LINE =
   "25% of AlmiSwedish proceeds fund the Shamool Foundation's social mission.";
 const CTA_LINE =
@@ -102,9 +102,9 @@ function levelForStudy(): ExamMeta {
 }
 
 // Display label for an exam. Append the level only when the name doesn't already
-// carry it, to avoid duplication like "Swedish B1–B2 (B1–B2)".
+// carry it, to avoid duplication like "General Swedish practice (B1–B2) (B1–B2)".
 function examLabel(e: ExamMeta): string {
-  return e.name.includes(e.cefr) ? e.name : `${e.name} (${e.cefr})`;
+  return e.name.includes(e.cefr) || e.exam === "TISUS" ? e.name : `${e.name} (${e.cefr})`;
 }
 
 // A few sibling internal links (same subject, other origin countries).
@@ -185,7 +185,7 @@ export function buildStudyPage(subject: SeoSubject, country: SeoCountry, uni: Se
       { q: `Will a Swedish degree be recognised in ${country.name}?`, a: origin.localized
         ? `Recognition of a foreign degree in ${country.name} goes through ${origin.recognitionBody}. ${origin.equivalenceNote} Confirm the current process on the official site${origin.recognitionUrl ? ` (${origin.recognitionUrl})` : ""}.`
         : origin.equivalenceNote },
-      { q: `Which level should I aim for?`, a: `Swedish-taught higher education asks for Svenska 3 or its equivalent, and ${TISUS.name} (≈C1) is the usual route for applicants educated outside Sweden. Regulated fields and professional practice may need more. AlmiSwedish shows an honest per-skill readiness band, not an official score.` },
+      { q: `Which level should I aim for?`, a: `Swedish-taught higher education asks for Svenska 3 or its equivalent, and ${TISUS.name} is the usual route for applicants educated outside Sweden. Regulated fields and professional practice may need more. AlmiSwedish shows an honest per-skill readiness band, not an official score.` },
       { q: `Is the readiness estimate my real result?`, a: `No. It's a practice estimate against the real criteria to guide your prep. Only the official assessment issues a real result.` },
     ],
     related: [
@@ -278,20 +278,20 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
   // fenced behind SOCIETY_FORMAT_HEDGE, and we say plainly that the language
   // component does not exist yet rather than letting readers assume it does.
   const knowledgeLine = ` It is a multiple-choice test of knowledge about Swedish society — a knowledge test, not a language-proficiency exam. UHR develops, administers and marks it; Migrationsverket assesses citizenship applications and instructs applicants to register.`;
-  const universityLine = ` It is the advanced (≈C1) Swedish exam used for admission to Swedish-taught university programmes, run by Stockholms universitet, and it is accepted as equivalent to the upper-secondary course Svenska 3.`;
+  const universityLine = ` It is the advanced Swedish exam used for admission to Swedish-taught university programmes, run by Stockholms universitet, and it is accepted as equivalent to the upper-secondary course Svenska 3. Stockholm University does not state a CEFR level for it.`;
   const ladderLine = ` It sits on the Swedish ladder and assesses Reading (Läsförståelse), Listening (Hörförståelse), Writing (Skriftlig framställning) and Speaking (Muntlig framställning).`;
   const trackLine = isKnowledge ? knowledgeLine : isUniversity ? universityLine : ladderLine;
 
   const levelSentence = isKnowledge
-    ? `${exam.name} is Sweden's new citizenship test of knowledge about Swedish society, introduced under rules in force since 6 June 2026 and mandatory for applicants aged 16–66.`
-    : `${exam.name} sits at CEFR ${exam.cefr}.`;
+    ? `${exam.name} is Sweden's new citizenship test of knowledge about Swedish society, introduced under rules in force since 6 June 2026 and for applicants aged 16–66 who have no other accepted proof.`
+    : isUniversity ? TISUS_IS : exam.exam === "SVENSKA_B1B2" ? GENERAL_SWEDISH : `${exam.name} sit at about ${exam.cefr} by our estimate; SFI does not use the CEFR scale.`;
   const levelQ = `What is ${exam.name}?`;
   const levelA = isKnowledge
     ? `${exam.name} is a multiple-choice knowledge test about Swedish society — not a language exam. ${SOCIETY_FORMAT_HEDGE} AlmiSwedish gives you honest original practice, never an official result.`
-    : `${exam.name} maps to CEFR ${exam.cefr}. AlmiSwedish shows an honest per-skill readiness band, not an official result.`;
+    : `${levelSentence} AlmiSwedish shows an honest per-skill readiness band, not an official result.`;
 
   const skillsAssessed = isKnowledge
-    ? " It is answered as multiple-choice questions; a strong result means you know the material well. A Swedish language test is planned by October 2027; this practice covers the society test."
+    ? " It is answered as multiple-choice questions; a strong result means you know the material well. This practice covers the society test."
     : exam.exam === "TISUS"
       ? " Tisus has three parts: reading comprehension, written proficiency and oral proficiency; it has no listening part. AlmiSwedish adds lecture and seminar listening as extra practice."
       : " It assesses Reading, Listening, Writing and Speaking; a strong result means being ready across all four.";
@@ -300,7 +300,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     h1: isKnowledge
       ? `${exam.name} — Sweden's citizenship test of society knowledge`
       : isUniversity
-        ? `${exam.name} (${exam.cefr}) — Swedish for university admission`
+        ? `${exam.name} — Swedish for university admission`
         : `${examLabel(exam)} — Swedish exam`,
     subtitle: exam.blurb,
     metaTitle: isKnowledge
@@ -308,7 +308,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
       : isUniversity
         ? `${exam.name}: Swedish for university admission — format & honest practice`
         : `${examLabel(exam)} — Swedish exam format & honest practice`,
-    metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isKnowledge ? "New in 2026 — the first sitting is a pilot and UHR has published no pass mark. Confirm current rules with UHR and Migrationsverket." : isUniversity ? "Accepted as equivalent to Svenska 3. A practice estimate, not an official result." : "A practice estimate, not an official result."}`,
+    metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isKnowledge ? "New in 2026: the next test is planned for spring 2027. Confirm current rules with UHR and Migrationsverket." : isUniversity ? "Accepted as equivalent to Svenska 3. A practice estimate, not an official result." : "A practice estimate, not an official result."}`,
     canonicalPath: path,
     indexable: true,
     intro: [
@@ -319,12 +319,12 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         ? { heading: "What is actually known about this test", body: [SOCIETY_FORMAT_HEDGE, CITIZENSHIP_HEDGE] }
         : isUniversity
           ? { heading: `Who ${exam.name} is for`, body: [`${exam.blurb} For a Swedish-taught programme, the general entry requirement is Swedish equivalent to Svenska 3 — and ${exam.name} is accepted as equivalent. A qualifying course in Swedish (behörighetsgivande kurs) is the other common route. Confirm with the university and programme.`] }
-          : { heading: `Who ${exam.name} is for`, body: [`${exam.blurb} It suits learners who can already handle Swedish at roughly ${exam.cefr} and want an honest read on whether they're ready across all four skills.`] },
+          : { heading: `Who ${exam.name} is for`, body: [`${exam.blurb} It suits learners who can already handle Swedish at about ${exam.cefr} and want an honest read on whether they're ready across all four skills.`] },
       ...(isKnowledge
         ? [{
             heading: "Our practice is not UHR's test",
             body: [
-              `Our questions are original practice written against the 13 society areas UHR's own study material Sverige i fokus covers — they are not UHR's question bank, and no practice score here is an official result. UHR has said plainly that it does not stand behind unofficial practice tests found online and that their quality is not checked by UHR. That includes ours. Use UHR's free material as your source of truth; use this to find your gaps.`,
+              `Our questions are original practice on the 13 chapters of UHR's own study book Sverige i fokus, with the page for each answer in the complete mocks — they are not UHR's question bank, and no practice score here is an official result. UHR has said plainly that it does not stand behind unofficial practice tests found online and that their quality is not checked by UHR. That includes ours. Use UHR's free material as your source of truth; use this to find your gaps.`,
             ],
           }]
         : []),
@@ -332,7 +332,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
         heading: "Honest readiness, not a fake score",
         body: [
           isKnowledge
-            ? `Every question is auto-marked so you see exactly where you stand. Because UHR has not published a pass mark, we do not show one — we show what you got right and where the gaps are. ${READINESS_LINE}`
+            ? `Every question is auto-marked so you see exactly where you stand. The complete mocks show our own practice guide line of 70 %, which is not an official pass mark. ${READINESS_LINE}`
             : `Reading and Listening are auto-marked to a clear per-skill band — Clear or Borderline — against the real criteria. Writing and Speaking get AI feedback labelled an estimate. ${READINESS_LINE}`,
           isKnowledge ? CTA_LINE_KNOWLEDGE : CTA_LINE,
         ],
@@ -345,10 +345,10 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
     faq: [
       { q: levelQ, a: levelA },
       isKnowledge
-        ? { q: `Is there a Swedish language test for citizenship too?`, a: `Not yet. A Swedish language test is planned by October 2027 (reading and listening first) and no CEFR level has been set. We do not sell practice for it, because there is nothing published to practise against. The Swedish ladder on this site builds the language you'll need either way — but it is not the citizenship language test.` }
+        ? { q: `Is there a Swedish language test for citizenship too?`, a: `Not yet. ${LANGUAGE_TEST} ${LANGUAGE_NOW}` }
         : { q: `Is my AlmiSwedish result official?`, a: `No — it's an honest practice estimate to guide your prep. Only the official assessment issues a real result.` },
       ...(isKnowledge
-        ? [{ q: `What score do I need to pass ${exam.name}?`, a: `UHR has not published a pass mark, so nobody can honestly tell you. Anyone quoting one is guessing. The first sitting, on 15 August 2026, is a pilot (utprövningsprov) and is free of charge. Check UHR for the current details.` }]
+        ? [{ q: `What score do I need to pass ${exam.name}?`, a: `${PASS_MARK} ${NEXT_TEST}` }]
         : []),
     ],
     related: [

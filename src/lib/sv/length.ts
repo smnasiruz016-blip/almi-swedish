@@ -35,7 +35,7 @@ export const WRITING_TARGETS: Partial<Record<SwedishExam, WritingTarget>> = {
   SFI_CD: { unit: "words", min: 80, max: 250, basis: SKOLVERKET_SFI_NO_LENGTH, source: SKOLVERKET, read: "2026-12-18" },
   SVENSKA_B1B2: {
     unit: "words", min: 150, max: 400,
-    basis: "Swedish B1–B2 is this site's own ladder, not an exam: no official rule exists; the band is practice guidance in words.",
+    basis: "General Swedish (B1–B2) is this site's own ladder, not an exam: no official rule exists; the band is practice guidance in words.",
     source: "none (not an exam)", read: "2026-12-18",
   },
   TISUS: {
