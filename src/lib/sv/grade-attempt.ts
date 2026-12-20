@@ -24,6 +24,7 @@ import { prisma } from "@/lib/prisma";
 import { gradeObjective } from "@/lib/sv/grading";
 import { getItemById } from "@/lib/sv/items";
 import { isMockItemId } from "@/lib/sv/mocks";
+import { isPackId } from "@/lib/sv/pack-2026";
 import { isObjectiveTask, isFreeSkill } from "@/lib/sv/types";
 import type { ObjectiveAnswer } from "@/lib/sv/types";
 
@@ -62,6 +63,7 @@ export async function gradeAttempt(
   // RR-444: a mock question is marked only by /api/sv/mock/submit, as part of its whole form (which reveals nothing
   // before Finish). A mock id posted here would be a per-question answer oracle, so it is refused.
   if (isMockItemId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." };
+  if (isPackId(itemId)) return { ok: false, status: 400, error: "This task belongs to a mock; finish the mock to see results." }; // RR-488: the 2026 mocks, same rule
 
   // An id that resolves to nothing FAILS LOUDLY. Returning a 0/0 "ok" here would be the
   // same defect in a quieter coat: the caller could not tell a wrong answer from an

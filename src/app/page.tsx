@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TRACKS, examsByTrack } from "@/lib/sv/registry";
+import { FEE, GENERAL_SWEDISH, LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, PASS_MARK, SOCIETY_PROOFS, SWEDEX, SWEDISH_PROOFS, TISUS_IS } from "@/lib/sv/exam-facts";
+import { PACK_COUNTS, PACK_LINE, packGroup } from "@/lib/sv/pack-2026";
+import { HeroAccountLink } from "@/components/sv/HeroAccountLink";
+import { PackMockList } from "@/components/sv/PackMockList";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
 // Re-render daily so newly approved testimonials appear without a redeploy (COST FIX 2026-10-26: was hourly).
@@ -11,7 +15,7 @@ export const metadata: Metadata = {
     absolute: "AlmiSwedish | Practise Swedish Exams with Honest Readiness",
   },
   description:
-    "Sweden's new 2026 citizenship rules add a civic test, with a language test to follow. Practise SFI, Tisus and the new Medborgarskapsprov with honest AI readiness bands. Not affiliated with UHR.",
+    "Practise SFI course D, Tisus and the Swedish citizenship test with complete timed mocks, recorded Swedish voices, model answers and honest AI estimates. Not affiliated with UHR.",
   openGraph: {
     title: "AlmiSwedish — honest SFI, Tisus & Medborgarskapsprov practice",
     description:
@@ -23,12 +27,12 @@ const PROMISES = [
   {
     title: "Every Swedish goal mapped",
     detail:
-      "Citizenship (Medborgarskapsprovet — the civic test), university admission (Tisus), getting started (SFI Courses A–B) and building proficiency (SFI C–D → Swedish B1–B2) — the language exams across Reading, Listening, Writing and Speaking, plus the civic questions.",
+      "Citizenship (Medborgarskapsprovet — the civic test), university admission (Tisus), getting started (SFI Courses A–B) and building proficiency (SFI C–D → general Swedish) — the language exams across Reading, Listening, Writing and Speaking, plus the civic questions.",
   },
   {
     title: "Honest readiness, not a fake score",
     detail:
-      "Objective Reading, Listening and civic questions are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate. We never invent an official UHR, Skolverket or university result — and for the civic test, where UHR has published no pass mark, we don’t show one.",
+      "Objective Reading, Listening and civic questions are auto-marked to a clear readiness band. Writing and Speaking get AI feedback labelled an estimate. We never invent an official UHR, Skolverket or university result. For the civic test we show our own practice guide line, 70 %, and say that it is not an official pass mark.",
   },
   {
     title: "100% original material",
@@ -46,26 +50,26 @@ const PRICING_LINES = [
   "Full access to Writing & Speaking AI-evaluation modules across every track",
   "Free, unlimited auto-marked Reading, Listening and Medborgarskapsprov civic-practice sets",
   "AI analysis modelled on the real task formats and criteria — always an estimate, never an official UHR result",
-  "Timed mocks with a countdown: two Medborgarskapsprovet-style practice tests (60 questions, 90 minutes) and a short timed mock for each language exam",
+  `${PACK_LINE}. Plus ${PACK_COUNTS.chapters} chapter sets and short timed mocks`,
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
 const FAQ = [
   {
     q: "Which Swedish exams does AlmiSwedish cover?",
-    a: "The SFI ladder — SFI Courses A–B (≈A1–A2) and C–D (≈A2–B1+) — plus general Swedish B1–B2 and Tisus (≈C1, university admission, run by Stockholms universitet), all across Reading, Listening, Writing and Speaking. And Medborgarskapsprovet, Sweden's new citizenship test of knowledge about Swedish society. You pick your exam in your account, and your practice runs for it.",
+    a: "SFI courses A–B and C–D, Tisus (university admission, run by Stockholms universitet) and general Swedish practice at B1–B2, across Reading, Listening, Writing and Speaking. And Medborgarskapsprovet, Sweden's new citizenship test of knowledge about Swedish society. You pick your exam in your account, and your practice runs for it.",
   },
   {
     q: "What do I need for Swedish citizenship?",
-    a: "Since 6 June 2026 the main rule is eight years' habitual residence, plus a self-sufficiency requirement, plus Medborgarskapsprovet for applicants aged 16–66. There are no transitional arrangements. Only the society component of the test exists so far; UHR's first sitting on 15 August 2026 is a pilot. Always confirm the current requirement with Migrationsverket and UHR before you rely on it. We help you prepare fairly; we never claim to help anyone shortcut the process.",
+    a: `Since 6 June 2026 the main rule is eight years in Sweden, plus your own income, plus, at ages 16–66, knowledge of Swedish and of Swedish society. There are no transitional rules. ${SOCIETY_PROOFS} Swedish can be shown by: ${SWEDISH_PROOFS.map((p) => p.charAt(0).toLowerCase() + p.slice(1)).join("; ")}. Migrationsverket decides each case. Check its pages before you apply.`,
   },
   {
     q: "Is there a Swedish language test for citizenship?",
-    a: "Not yet. A Swedish language test is planned by October 2027 (reading and listening first, by law by 1 October 2027 at the latest), and no CEFR level has been set. We don't sell practice for it, because there is nothing published to practise against. The SFI/CEFR ladder here builds the Swedish you'll need either way — but it is not the citizenship language test.",
+    a: `Not yet. ${LANGUAGE_TEST} ${LANGUAGE_NOW} ${SWEDEX}`,
   },
   {
     q: "What score do I need to pass Medborgarskapsprovet?",
-    a: "UHR has not published a pass mark, so nobody can honestly tell you — anyone quoting a number is guessing. We don't show one either. We show what you got right and where your gaps are.",
+    a: `${PASS_MARK} ${NEXT_TEST} ${FEE}`,
   },
   {
     q: "Is my AlmiSwedish estimate my real exam result?",
@@ -73,7 +77,7 @@ const FAQ = [
   },
   {
     q: "Is the practice copied from a real exam?",
-    a: "No. Every text, audio transcript, writing task, speaking prompt and civic question is original, written from scratch to mirror the real task types. Our civic questions are written against the same 13 areas of Swedish society that UHR's own free study material, Sverige i fokus, covers — they are not UHR's question bank.",
+    a: "No. Every text, audio transcript, writing task, speaking prompt and civic question is original, written from scratch to mirror the real task types. Our civic questions follow the 13 chapters of UHR's free study book, Sverige i fokus, and name the page. They are not UHR's question bank.",
   },
   {
     q: "How much does AlmiSwedish cost?",
@@ -104,7 +108,7 @@ function ReadinessMockup() {
     <div className="relative mx-auto w-full max-w-sm">
       <div className="rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 shadow-xl">
         <div className="flex items-center justify-between">
-          <p className="text-xs font-bold uppercase tracking-wider text-almi-text-muted">Sample readiness · Swedish B1–B2</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-almi-text-muted">Sample readiness · General Swedish</p>
           <span className="rounded-full bg-almi-bg-peach px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-almi-ink">Sample</span>
         </div>
         <ul className="mt-4 space-y-3">
@@ -155,8 +159,8 @@ export default function Home() {
             </h1>
             <p className="mt-5 text-lg text-almi-text">
               Original practice for three pathways — the <strong>SFI</strong> (Svenska för invandrare) steps,
-              academic <strong>Tisus</strong> preparation, and Sweden&apos;s newly legislated{" "}
-              <strong>Medborgarskapsprov</strong> citizenship test — with an honest readiness estimate against
+              academic <strong>Tisus</strong> preparation, and Sweden&apos;s new{" "}
+              <strong>Medborgarskapsprov</strong>{" "}citizenship test — with an honest readiness estimate against
               each exam&apos;s real criteria, so you know exactly where you stand.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -166,9 +170,7 @@ export default function Home() {
               >
                 Try free for 48 hours
               </Link>
-              <Link href="/login" className="text-sm font-medium text-almi-coral hover:underline">
-                Already have an account? Log in →
-              </Link>
+              <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
               Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied
@@ -186,7 +188,7 @@ export default function Home() {
             The official tests are set and marked by their own bodies — the new citizenship test
             (<strong>Medborgarskapsprovet</strong>) by the <strong>Swedish Council for Higher Education (UHR)</strong>;{" "}
             <strong>SFI</strong> within the municipal adult-education system (<strong>Skolverket</strong>); and{" "}
-            <strong>Tisus</strong> by Stockholms universitet — so anyone promising a guaranteed official grade
+            <strong>Tisus</strong>{" "}by Stockholms universitet — so anyone promising a guaranteed official grade
             from an online simulation is guessing. AlmiSwedish does the honest thing instead: we estimate your
             readiness from your practice and map it into clear bands (Clear or Borderline) against each
             exam&apos;s real criteria.
@@ -210,17 +212,15 @@ export default function Home() {
           <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Getting ready for SFI or the new Medborgarskapsprov? Start here.</h2>
           <p className="mt-4 text-base text-almi-text">
             Sweden&apos;s citizenship rules changed on <strong>6 June 2026</strong> — eight years&apos; habitual
-            residence as the main rule, a self-sufficiency requirement, and a new{" "}
-            <strong>Medborgarskapsprov</strong> for applicants aged <strong>16–66</strong>. It arrives in stages:
-            the knowledge-of-society test starts with a <strong>pilot sitting on 15 August 2026</strong>, and a
-            Swedish language test follows later — it is planned <strong>by October 2027</strong> (reading and
-            listening first), with no level set yet.
+            residence as the main rule, a self-sufficiency requirement, and, for applicants aged{" "}
+            <strong>16–66</strong>, knowledge of Swedish and of Swedish society. A pass in{" "}
+            <strong>SFI course D</strong> is accepted for both. Otherwise you take the civics test.
           </p>
+          <p className="mt-4 text-base text-almi-text">{LANGUAGE_TEST} {LANGUAGE_NOW}</p>
+          <p className="mt-4 text-base text-almi-text">{PASS_MARK} {NEXT_TEST}</p>
           <p className="mt-4 text-base text-almi-text">
-            Because the details are still rolling out, UHR has published <strong>no pass mark</strong> — so we
-            don&apos;t show one, and we don&apos;t invent a format or a level.{" "}
-            <Link href="/requirements/sweden/medborgarskapsprov" className="font-semibold text-almi-coral-deep hover:underline">
-              See exactly what is and isn&apos;t known
+            <Link href="/requirements/sweden/citizenship-checker" className="font-semibold text-almi-coral-deep hover:underline">
+              Check what you still need
             </Link>
             , practise realistic civic questions, and get an honest read on your readiness. We help you prepare
             fairly — never to shortcut the process.
@@ -233,6 +233,24 @@ export default function Home() {
               Practise the Swedish tracks — try free for 48 hours, no card
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* RR-488 · SFI course D */}
+      <section id="sfi-d" className="scroll-mt-32 border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="text-center text-3xl font-semibold text-almi-ink">SFI course D: practise all four parts</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-center text-base text-almi-text">
+            SFI course D is an accepted proof of Swedish for citizenship. Sit {PACK_COUNTS.sfid} full practice tests with Läsa,
+            Höra, Skriva and Tala: recorded Swedish voices, your own recording, two model answers for every text, and AI feedback.
+            The real national test is secret, so the tasks are our own.
+          </p>
+          <PackMockList mocks={packGroup("sfid")} />
+          <p className="mt-6 text-center text-sm text-almi-text">
+            Also: {PACK_COUNTS.civics} society tests with {PACK_COUNTS.questions} different questions, and {PACK_COUNTS.tisus} full
+            Tisus tests. <Link href="/mock" className="font-semibold text-almi-coral-deep underline">See every mock test</Link>
+          </p>
+          <p className="mt-2 text-center text-sm text-almi-text">{TISUS_IS} {GENERAL_SWEDISH}</p>
         </div>
       </section>
 

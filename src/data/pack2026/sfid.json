@@ -1,0 +1,4425 @@
+{
+ "product": "AlmiSwedish",
+ "pack": "SFI kurs D practice",
+ "version": "2026-12-18",
+ "generated": "2026-12-18",
+ "format_label": "AlmiSwedish practice format",
+ "format_note": "Skolverket's national SFI D test has four parts: Läsa, Höra, Skriva, Tala (su.se/enheter/nationella-prov-i-sfi/om-sfi-proven). Task counts, timings and item types are NOT published on the pages read (UNCONFIRMED); every section here is an AlmiSwedish practice format. No Skolverket/SU test items were used: the national tests are secret until 2036.",
+ "sources": [
+  "https://www.su.se/enheter/nationella-prov-i-sfi/om-sfi-proven",
+  "https://www.skolverket.se/download/18.10ca3e4c19b2c04f0f07f563/1767783014200/VT_2026_Bestallningsbrev_Sfi_251215.pdf"
+ ],
+ "audio": {
+  "voices": [
+   "sv-SE-SofieNeural",
+   "sv-SE-MattiasNeural",
+   "sv-SE-HilleviNeural"
+  ],
+  "fallback": {
+   "sv-SE-HilleviNeural": "sv-SE-SofieNeural"
+  },
+  "note": "Audio is pre-rendered by CC with free Edge sv-SE voices. sv-SE-HilleviNeural is listed as an Azure neural voice (third-party listing); if it is not in the Edge voice list at render time, render those lines with sv-SE-SofieNeural at pitch -10Hz and rate -5%, so that a Hillevi speaker stays audibly different from a Sofie speaker in the same recording. Never rewrite a transcript during audio generation."
+ },
+ "word_count_rule": "A word = a whitespace-separated token containing at least one letter or digit.",
+ "writing_levels": {
+  "godkand": "Model at a clear pass level: task fully answered, simple but correct language.",
+  "stark": "Model at a strong level: richer vocabulary, varied syntax, clear structure and cohesion."
+ },
+ "tests": [
+  {
+   "id": "SFID-T1",
+   "title": "Övningsprov 1",
+   "lasa": [
+    {
+     "id": "T1-L1",
+     "title": "Anslag i bostadsområdet",
+     "genre": "korta meddelanden",
+     "text": "A. TVÄTTSTUGAN\nFrån och med måndag den 3 mars är tvättstugan i hus A stängd för renovering i två veckor. Under tiden kan ni använda tvättstugan i hus B. Boka tid på tavlan vid entrén som vanligt. /Styrelsen\n\nB. SPRÅKCAFÉ PÅ BIBLIOTEKET\nSpråkcafé varje torsdag kl. 17–19 i bibliotekets läsesal. Träffa andra som vill öva svenska. Ingen anmälan behövs. Kaffe och te kostar 10 kronor.\n\nC. SIMHALLEN\nSimhallen har kortare öppettider under sportlovet: vardagar kl. 10–18. Babysimmet ställs in vecka 9. Vattengympan fortsätter som vanligt på onsdagar.\n\nD. LOPPIS PÅ GÅRDEN\nLoppis på gården lördag den 12 april kl. 10–14! Vill du sälja? Anmäl dig till Jonas i lägenhet 1102 senast den 5 april. Ett bord kostar 50 kronor. Pengarna går till nya lekredskap.",
+     "items": [
+      {
+       "id": "T1-L1-Q1",
+       "type": "mcq3",
+       "stem": "Var kan man tvätta medan tvättstugan i hus A renoveras?",
+       "options": [
+        {
+         "key": "A",
+         "text": "I tvättstugan i hus B"
+        },
+        {
+         "key": "B",
+         "text": "På en tvättinrättning i centrum"
+        },
+        {
+         "key": "C",
+         "text": "I en tvättstuga vid bibliotekets entré"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Notice A says residents can use the laundry room in building B.",
+       "evidence": "Under tiden kan ni använda tvättstugan i hus B.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L1-Q2",
+       "type": "mcq3",
+       "stem": "Vad måste man göra för att gå på språkcaféet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Anmäla sig till biblioteket i förväg"
+        },
+        {
+         "key": "B",
+         "text": "Betala tio kronor i inträde"
+        },
+        {
+         "key": "C",
+         "text": "Ingenting, man kan bara komma dit"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Notice B says no registration is needed; the 10 kronor is for coffee or tea, not entry.",
+       "evidence": "Ingen anmälan behövs.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L1-Q3",
+       "type": "mcq3",
+       "stem": "Vilken aktivitet blir inställd i simhallen under sportlovet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Babysimmet"
+        },
+        {
+         "key": "B",
+         "text": "Simskolan för vuxna"
+        },
+        {
+         "key": "C",
+         "text": "Vattengympan"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Notice C says baby swimming is cancelled in week 9; water aerobics continues.",
+       "evidence": "Babysimmet ställs in vecka 9.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L1-Q4",
+       "type": "mcq3",
+       "stem": "Vad ska pengarna från loppisen användas till?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Nya lekredskap på gården"
+        },
+        {
+         "key": "B",
+         "text": "Kaffe och te till språkcaféet"
+        },
+        {
+         "key": "C",
+         "text": "En ny tvättstuga i hus A"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Notice D says the money goes to new play equipment.",
+       "evidence": "Pengarna går till nya lekredskap.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T1-L2",
+     "title": "Mejl från förskolan",
+     "genre": "mejl",
+     "text": "Ämne: Planeringsdag fredag 14 mars\n\nHej alla föräldrar!\n\nFredagen den 14 mars har förskolan Solrosen planeringsdag. Då är förskolan stängd och personalen planerar vårens arbete. Om ni inte kan ordna barnomsorg själva den dagen kan ert barn vara på förskolan Kotten på Björkvägen 4. Anmäl i så fall detta till mig senast fredag den 7 mars, så att Kotten vet hur många barn som kommer.\n\nVi vill också påminna om att vi går till skogen varje tisdag, oavsett väder. Ta gärna med regnkläder och extra strumpor i en påse som är märkt med barnets namn.\n\nHar ni frågor är ni välkomna att prata med mig när ni lämnar eller hämtar.\n\nVänliga hälsningar\nAmina Berg, förskollärare",
+     "items": [
+      {
+       "id": "T1-L2-Q1",
+       "type": "mcq3",
+       "stem": "Varför är förskolan Solrosen stängd den 14 mars?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Personalen ska gå en kurs i första hjälpen"
+        },
+        {
+         "key": "B",
+         "text": "Personalen ska planera vårens arbete"
+        },
+        {
+         "key": "C",
+         "text": "Lokalerna ska renoveras under dagen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The e-mail says the staff are planning the spring's work.",
+       "evidence": "Då är förskolan stängd och personalen planerar vårens arbete.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L2-Q2",
+       "type": "mcq3",
+       "stem": "Vad ska föräldrarna göra om barnet behöver vara på Kotten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Ringa till Kotten samma morgon"
+        },
+        {
+         "key": "B",
+         "text": "Skicka en anmälan till kommunen"
+        },
+        {
+         "key": "C",
+         "text": "Meddela Amina senast den 7 mars"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Parents must tell Amina (the writer) by 7 March.",
+       "evidence": "Anmäl i så fall detta till mig senast fredag den 7 mars",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L2-Q3",
+       "type": "mcq3",
+       "stem": "Vad ska barnen ha med sig på tisdagarna?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Matsäck, vattenflaska och sittunderlag"
+        },
+        {
+         "key": "B",
+         "text": "Gympaskor och en handduk"
+        },
+        {
+         "key": "C",
+         "text": "Regnkläder och extra strumpor"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "On Tuesdays the group goes to the forest, so rain clothes and extra socks are needed.",
+       "evidence": "Ta gärna med regnkläder och extra strumpor",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T1-L3",
+     "title": "Elcykeln lockar nya pendlare",
+     "genre": "tidningsartikel",
+     "text": "Elcykeln lockar nya pendlare\n\nFörr var det mest unga och vältränade personer som cyklade till jobbet i Norrsta. Nu ser man allt fler i femtio- och sextioårsåldern på cykelbanorna, och förklaringen är ofta elcykeln.\n\n– Jag bor åtta kilometer från jobbet och det finns en lång backe på vägen. Med en vanlig cykel kom jag fram svettig och trött. Med elcykeln tar det tjugo minuter och jag kan ha samma kläder hela dagen, säger Leila Haddad, 58 år, som arbetar på ett lager i industriområdet.\n\nKommunen har märkt förändringen. Förra året räknade man cyklisterna på tre platser i centrum, och antalet var högre än någonsin tidigare. Därför bygger kommunen nu fler cykelbanor och säkra cykelparkeringar vid busstationen.\n\nMen alla är inte positiva. En del fotgängare tycker att cyklisterna kör för fort på de smala gångvägarna i gamla stan.\n\n– Elcyklar är tyngre och snabbare än vanliga cyklar. Man måste visa hänsyn, särskilt mot äldre och barn, säger Per Lindqvist, som är trafikplanerare på kommunen.\n\nHan tycker ändå att utvecklingen är bra. När fler cyklar blir det färre bilar i centrum, mindre buller och bättre luft. Dessutom får många mer motion än de annars skulle ha fått, även om motorn hjälper till.\n\nEtt problem är att elcyklar är dyra. Därför ska kommunen under hösten låta invånarna låna en elcykel gratis i två veckor.\n\n– Vi vill att folk ska kunna prova innan de bestämmer sig, säger Per Lindqvist.",
+     "items": [
+      {
+       "id": "T1-L3-Q1",
+       "type": "mcq3",
+       "stem": "Varför tycker Leila Haddad om sin elcykel?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Bussen till hennes jobb slutade gå"
+        },
+        {
+         "key": "B",
+         "text": "Hon fick den gratis av sin arbetsgivare"
+        },
+        {
+         "key": "C",
+         "text": "Hon kommer inte fram svettig till jobbet"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "With the e-bike she arrives without needing to change clothes; before she arrived sweaty and tired.",
+       "evidence": "Med elcykeln tar det tjugo minuter och jag kan ha samma kläder hela dagen",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L3-Q2",
+       "type": "mcq3",
+       "stem": "Vad visade kommunens räkning av cyklister?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Fler cyklade i centrum än någonsin förut"
+        },
+        {
+         "key": "B",
+         "text": "De flesta cyklister var unga och vältränade"
+        },
+        {
+         "key": "C",
+         "text": "Antalet bilar i centrum hade ökat"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The count showed a record number of cyclists.",
+       "evidence": "antalet var högre än någonsin tidigare",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L3-Q3",
+       "type": "mcq3",
+       "stem": "Vad klagar en del fotgängare på?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att cykelparkeringarna tar för stor plats"
+        },
+        {
+         "key": "B",
+         "text": "Att cyklisterna kör för fort i gamla stan"
+        },
+        {
+         "key": "C",
+         "text": "Att elcyklarna låter alldeles för mycket"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Some pedestrians think cyclists ride too fast on narrow paths in the old town.",
+       "evidence": "En del fotgängare tycker att cyklisterna kör för fort på de smala gångvägarna i gamla stan.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L3-Q4",
+       "type": "mcq3",
+       "stem": "Vad ska kommunen göra under hösten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Förbjuda cyklar på gångvägarna"
+        },
+        {
+         "key": "B",
+         "text": "Låna ut elcyklar gratis i två veckor"
+        },
+        {
+         "key": "C",
+         "text": "Sälja begagnade elcyklar till ett lägre pris"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The municipality will let residents borrow an e-bike free for two weeks.",
+       "evidence": "låta invånarna låna en elcykel gratis i två veckor",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T1-L4",
+     "title": "Låt oss få betala med kontanter",
+     "genre": "insändare",
+     "text": "Låt oss få betala med kontanter\n\nI förra veckan stod jag i kön på mitt lokala kafé. Framför mig stod en äldre man med en hundralapp i handen. Han fick inte köpa sitt kaffe, eftersom kaféet bara tar kort och mobilbetalning. Mannen gick därifrån utan att säga något, men jag såg att han skämdes.\n\nJag förstår att det är enklare för företagen att slippa kontanter. Det blir mindre risk för rån och mindre arbete med att räkna pengar. Själv betalar jag nästan alltid med mobilen. Men vi måste komma ihåg att inte alla kan eller vill göra som jag.\n\nMånga äldre har inte en smart telefon. Andra har svårt att använda appar eller har ännu inte fått något bankkonto, till exempel om de nyss har kommit till Sverige. Det finns också de som vill använda kontanter för att ha bättre kontroll över sin ekonomi. När man ser sedlarna i plånboken märker man hur mycket som finns kvar.\n\nDessutom är ett samhälle utan kontanter sårbart. Om elen eller internet slutar fungera kan ingen betala.\n\nDärför tycker jag att alla butiker och kaféer som säljer mat borde ta emot kontanter. Det handlar inte om att stoppa utvecklingen, utan om att ingen ska lämnas utanför.\n\nMira, 34 år",
+     "items": [
+      {
+       "id": "T1-L4-Q1",
+       "type": "mcq3",
+       "stem": "Vad hände med den äldre mannen på kaféet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han kunde inte betala med sin sedel"
+        },
+        {
+         "key": "B",
+         "text": "Han fick vänta länge i kön"
+        },
+        {
+         "key": "C",
+         "text": "Han hade glömt både plånbok och mobil hemma"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The café only accepted card and mobile payment, so his banknote was refused.",
+       "evidence": "Han fick inte köpa sitt kaffe, eftersom kaféet bara tar kort och mobilbetalning.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L4-Q2",
+       "type": "mcq3",
+       "stem": "Hur betalar Mira själv oftast?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Med en check"
+        },
+        {
+         "key": "B",
+         "text": "Med mobilen"
+        },
+        {
+         "key": "C",
+         "text": "Med kontanter"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Mira says she almost always pays with her phone.",
+       "evidence": "Själv betalar jag nästan alltid med mobilen.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L4-Q3",
+       "type": "mcq3",
+       "stem": "Vilken fördel med kontanter tar Mira upp?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Det blir mindre risk för rån i butikerna"
+        },
+        {
+         "key": "B",
+         "text": "Det går snabbare att betala i kassan"
+        },
+        {
+         "key": "C",
+         "text": "Man får bättre kontroll över sin ekonomi"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Seeing the notes helps people control their spending; less robbery risk is an advantage of going cashless.",
+       "evidence": "för att ha bättre kontroll över sin ekonomi",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T1-L4-Q4",
+       "type": "mcq3",
+       "stem": "Vad vill Mira att butikerna ska göra?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Lära alla kunder att betala med mobilen"
+        },
+        {
+         "key": "B",
+         "text": "Sluta ta emot kort från sina kunder"
+        },
+        {
+         "key": "C",
+         "text": "Ta emot kontanter om de säljer mat"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "She wants shops and cafés that sell food to accept cash.",
+       "evidence": "alla butiker och kaféer som säljer mat borde ta emot kontanter",
+       "evidence_in": "text"
+      }
+     ]
+    }
+   ],
+   "hora": [
+    {
+     "id": "T1-H1",
+     "title": "Röstmeddelande från vårdcentralen",
+     "setting": "Telefonsvarare",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Karin, sjuksköterska",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Hej, det här är Karin på Ekbackens vårdcentral. Jag söker Ahmed Yusuf. Du har en tid hos doktor Nyberg på torsdag klockan tio, men tyvärr är doktorn sjuk den dagen. Vi kan i stället erbjuda dig en tid på måndag nästa vecka klockan halv två. Om det inte passar kan du ringa oss mellan åtta och nio på morgonen, då har vi telefontid för ombokningar. Kom ihåg att ta med din medicinlista när du kommer. Tack och hej!"
+      }
+     ],
+     "transcript": "Karin, sjuksköterska: Hej, det här är Karin på Ekbackens vårdcentral. Jag söker Ahmed Yusuf. Du har en tid hos doktor Nyberg på torsdag klockan tio, men tyvärr är doktorn sjuk den dagen. Vi kan i stället erbjuda dig en tid på måndag nästa vecka klockan halv två. Om det inte passar kan du ringa oss mellan åtta och nio på morgonen, då har vi telefontid för ombokningar. Kom ihåg att ta med din medicinlista när du kommer. Tack och hej!",
+     "items": [
+      {
+       "id": "T1-H1-Q1",
+       "type": "mcq3",
+       "stem": "Varför ringer Karin till Ahmed?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hans tid hos läkaren måste flyttas"
+        },
+        {
+         "key": "B",
+         "text": "Han har glömt att betala sitt besök"
+        },
+        {
+         "key": "C",
+         "text": "Hans provsvar har kommit tillbaka"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The doctor is ill on Thursday, so the appointment must be moved.",
+       "evidence": "tyvärr är doktorn sjuk den dagen",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H1-Q2",
+       "type": "mcq3",
+       "stem": "Vad ska Ahmed ta med sig till vårdcentralen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Sin medicinlista"
+        },
+        {
+         "key": "B",
+         "text": "Sitt id-kort och sitt pass"
+        },
+        {
+         "key": "C",
+         "text": "Sina gamla provsvar"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Karin reminds him to bring his list of medicines.",
+       "evidence": "Kom ihåg att ta med din medicinlista när du kommer.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T1-H2",
+     "title": "På banken",
+     "setting": "Samtal vid bankdisken",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Bankrådgivare",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Hej och välkommen. Vad kan jag hjälpa dig med?"
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hej. Jag har precis fått ett nytt jobb, och min arbetsgivare vill att jag har ett svenskt bankkonto för lönen."
+      },
+      {
+       "speaker": "Bankrådgivare",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Då ska vi öppna ett konto. Har du med dig en giltig id-handling?"
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag har mitt pass och mitt uppehållstillståndskort. Räcker det?"
+      },
+      {
+       "speaker": "Bankrådgivare",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Ja, passet räcker. Jag behöver också se ditt anställningsavtal, så att vi vet varifrån pengarna kommer."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det har jag i mobilen. Kan jag visa det här?"
+      },
+      {
+       "speaker": "Bankrådgivare",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Absolut. ... Tack, då är kontot klart. Bankkortet skickas hem till dig inom en vecka."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Och mobilt BankID, hur gör jag med det?"
+      },
+      {
+       "speaker": "Bankrådgivare",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det kan du beställa i internetbanken när du har fått dina inloggningsuppgifter. De kommer med posten i ett separat brev."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Okej. Tack så mycket för hjälpen!"
+      }
+     ],
+     "transcript": "Bankrådgivare: Hej och välkommen. Vad kan jag hjälpa dig med?\nKund: Hej. Jag har precis fått ett nytt jobb, och min arbetsgivare vill att jag har ett svenskt bankkonto för lönen.\nBankrådgivare: Då ska vi öppna ett konto. Har du med dig en giltig id-handling?\nKund: Jag har mitt pass och mitt uppehållstillståndskort. Räcker det?\nBankrådgivare: Ja, passet räcker. Jag behöver också se ditt anställningsavtal, så att vi vet varifrån pengarna kommer.\nKund: Det har jag i mobilen. Kan jag visa det här?\nBankrådgivare: Absolut. ... Tack, då är kontot klart. Bankkortet skickas hem till dig inom en vecka.\nKund: Och mobilt BankID, hur gör jag med det?\nBankrådgivare: Det kan du beställa i internetbanken när du har fått dina inloggningsuppgifter. De kommer med posten i ett separat brev.\nKund: Okej. Tack så mycket för hjälpen!",
+     "items": [
+      {
+       "id": "T1-H2-Q1",
+       "type": "mcq3",
+       "stem": "Varför vill mannen öppna ett bankkonto?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hans lön ska betalas in där"
+        },
+        {
+         "key": "B",
+         "text": "Han vill låna pengar till en bostad"
+        },
+        {
+         "key": "C",
+         "text": "Han ska börja studera på hösten"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "His employer wants his salary paid into a Swedish account.",
+       "evidence": "min arbetsgivare vill att jag har ett svenskt bankkonto för lönen",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H2-Q2",
+       "type": "mcq3",
+       "stem": "Vad vill banken se förutom passet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hans hyreskontrakt"
+        },
+        {
+         "key": "B",
+         "text": "Hans anställningsavtal"
+        },
+        {
+         "key": "C",
+         "text": "Hans betyg från skolan"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The adviser needs to see his employment contract.",
+       "evidence": "Jag behöver också se ditt anställningsavtal",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H2-Q3",
+       "type": "mcq3",
+       "stem": "Hur får mannen sina inloggningsuppgifter?",
+       "options": [
+        {
+         "key": "A",
+         "text": "När han hämtar sitt bankkort"
+        },
+        {
+         "key": "B",
+         "text": "Med ett sms direkt efter besöket"
+        },
+        {
+         "key": "C",
+         "text": "Med posten i ett eget brev"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "The login details come by post in a separate letter.",
+       "evidence": "De kommer med posten i ett separat brev.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T1-H3",
+     "title": "Utrop på stationen",
+     "setting": "Högtalarutrop",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Utropare",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Information till resenärer som väntar på tåget till Uppsala med avgång klockan 14.25 från spår 3. På grund av ett signalfel norr om stationen är tåget försenat cirka 25 minuter. Tåget kommer i stället att avgå från spår 6. Resenärer som ska vidare till Gävle rekommenderas att ta bussen som avgår klockan 14.40 från hållplats B utanför stationshuset. Tågbiljetterna gäller på bussen. Vi ber om ursäkt för förseningen."
+      }
+     ],
+     "transcript": "Utropare: Information till resenärer som väntar på tåget till Uppsala med avgång klockan 14.25 från spår 3. På grund av ett signalfel norr om stationen är tåget försenat cirka 25 minuter. Tåget kommer i stället att avgå från spår 6. Resenärer som ska vidare till Gävle rekommenderas att ta bussen som avgår klockan 14.40 från hållplats B utanför stationshuset. Tågbiljetterna gäller på bussen. Vi ber om ursäkt för förseningen.",
+     "items": [
+      {
+       "id": "T1-H3-Q1",
+       "type": "mcq3",
+       "stem": "Varför är tåget försenat?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Föraren har blivit sjuk"
+        },
+        {
+         "key": "B",
+         "text": "Det ligger snö på spåret"
+        },
+        {
+         "key": "C",
+         "text": "Det är fel på en signal"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "A signal fault north of the station causes the delay.",
+       "evidence": "På grund av ett signalfel norr om stationen",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H3-Q2",
+       "type": "mcq3",
+       "stem": "Från vilket spår avgår tåget nu?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Spår 6"
+        },
+        {
+         "key": "B",
+         "text": "Spår 3"
+        },
+        {
+         "key": "C",
+         "text": "Spår B"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The train will depart from track 6 instead of track 3.",
+       "evidence": "Tåget kommer i stället att avgå från spår 6.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H3-Q3",
+       "type": "mcq3",
+       "stem": "Vad gäller för resenärer som ska till Gävle?",
+       "options": [
+        {
+         "key": "A",
+         "text": "De ska vänta på nästa tåg"
+        },
+        {
+         "key": "B",
+         "text": "De kan åka buss med sin tågbiljett"
+        },
+        {
+         "key": "C",
+         "text": "De måste köpa en ny biljett till bussen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Their train tickets are valid on the bus.",
+       "evidence": "Tågbiljetterna gäller på bussen.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T1-H4",
+     "title": "Intervju i lokalradion",
+     "setting": "Radioprogram",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Programledare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "I dag har vi besök av Samira Khalil, som för ett år sedan öppnade kaféet Granatäpplet i Västerby. Välkommen, Samira."
+      },
+      {
+       "speaker": "Samira",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Tack så mycket!"
+      },
+      {
+       "speaker": "Programledare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hur kom du på idén att öppna ett kafé?"
+      },
+      {
+       "speaker": "Samira",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Jag har alltid älskat att baka. När jag läste sfi brukade jag ta med kakor till klassen, och min lärare sa att jag borde sälja dem. Först skrattade jag, men tanken fanns kvar."
+      },
+      {
+       "speaker": "Programledare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Var det svårt att komma igång?"
+      },
+      {
+       "speaker": "Samira",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Ja, det svåraste var allt pappersarbete. Jag visste inte vilka tillstånd jag behövde. Men jag fick hjälp av en rådgivare på kommunens nyföretagarcentrum, och hon förklarade allt steg för steg."
+      },
+      {
+       "speaker": "Programledare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Vad säljer ni som är speciellt?"
+      },
+      {
+       "speaker": "Samira",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Vi blandar svenskt och syriskt. Kanelbullar med kardemumma och pistagenötter är våra mest populära. Folk kommer från andra delar av stan bara för dem."
+      },
+      {
+       "speaker": "Programledare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Och vilka är dina gäster?"
+      },
+      {
+       "speaker": "Samira",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "På förmiddagen är det mest pensionärer och föräldrar med små barn. Efter skolan kommer ungdomarna. Jag tycker om att kaféet är en plats där alla möts."
+      },
+      {
+       "speaker": "Programledare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Vad har du för planer framåt?"
+      },
+      {
+       "speaker": "Samira",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Till hösten vill jag anställa en person till, gärna någon som behöver sin första arbetslivserfarenhet i Sverige. Jag vet själv hur viktigt det är."
+      }
+     ],
+     "transcript": "Programledare: I dag har vi besök av Samira Khalil, som för ett år sedan öppnade kaféet Granatäpplet i Västerby. Välkommen, Samira.\nSamira: Tack så mycket!\nProgramledare: Hur kom du på idén att öppna ett kafé?\nSamira: Jag har alltid älskat att baka. När jag läste sfi brukade jag ta med kakor till klassen, och min lärare sa att jag borde sälja dem. Först skrattade jag, men tanken fanns kvar.\nProgramledare: Var det svårt att komma igång?\nSamira: Ja, det svåraste var allt pappersarbete. Jag visste inte vilka tillstånd jag behövde. Men jag fick hjälp av en rådgivare på kommunens nyföretagarcentrum, och hon förklarade allt steg för steg.\nProgramledare: Vad säljer ni som är speciellt?\nSamira: Vi blandar svenskt och syriskt. Kanelbullar med kardemumma och pistagenötter är våra mest populära. Folk kommer från andra delar av stan bara för dem.\nProgramledare: Och vilka är dina gäster?\nSamira: På förmiddagen är det mest pensionärer och föräldrar med små barn. Efter skolan kommer ungdomarna. Jag tycker om att kaféet är en plats där alla möts.\nProgramledare: Vad har du för planer framåt?\nSamira: Till hösten vill jag anställa en person till, gärna någon som behöver sin första arbetslivserfarenhet i Sverige. Jag vet själv hur viktigt det är.",
+     "items": [
+      {
+       "id": "T1-H4-Q1",
+       "type": "mcq3",
+       "stem": "Vem gav Samira idén att sälja sina kakor?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hennes lärare på sfi"
+        },
+        {
+         "key": "B",
+         "text": "En rådgivare på kommunen"
+        },
+        {
+         "key": "C",
+         "text": "En granne i Västerby"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Her sfi teacher said she should sell them; the adviser helped later with permits.",
+       "evidence": "min lärare sa att jag borde sälja dem",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H4-Q2",
+       "type": "mcq3",
+       "stem": "Vad var svårast när Samira startade kaféet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Pappersarbetet och tillstånden"
+        },
+        {
+         "key": "B",
+         "text": "Att få ett lån från banken"
+        },
+        {
+         "key": "C",
+         "text": "Att hitta en bra lokal"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "She says the paperwork was the hardest part.",
+       "evidence": "det svåraste var allt pappersarbete",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H4-Q3",
+       "type": "mcq3",
+       "stem": "Vad säljer kaféet mest av?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Chokladkakor med kardemumma"
+        },
+        {
+         "key": "B",
+         "text": "Syriskt bröd med ost"
+        },
+        {
+         "key": "C",
+         "text": "Kanelbullar med pistagenötter"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Cinnamon buns with cardamom and pistachios are the most popular.",
+       "evidence": "Kanelbullar med kardemumma och pistagenötter är våra mest populära.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H4-Q4",
+       "type": "mcq3",
+       "stem": "Vem vill Samira anställa till hösten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Någon som behöver sin första erfarenhet i Sverige"
+        },
+        {
+         "key": "B",
+         "text": "En ungdom som vill ha ett sommarjobb"
+        },
+        {
+         "key": "C",
+         "text": "En erfaren bagare som kan baka både svenskt och syriskt"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "She wants to hire someone who needs their first work experience in Sweden.",
+       "evidence": "gärna någon som behöver sin första arbetslivserfarenhet i Sverige",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T1-H5",
+     "title": "Samtal i fikarummet",
+     "setting": "Två kolleger pratar",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Elin",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Har du hört att chefen vill att vi ska vara på kontoret fyra dagar i veckan från och med maj?"
+      },
+      {
+       "speaker": "Johan",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, jag såg mejlet i morse. Jag är faktiskt inte så förvånad. Det har varit tomt här på fredagarna."
+      },
+      {
+       "speaker": "Elin",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Men jag gillar att jobba hemifrån. Jag sparar nästan två timmar om dagen när jag slipper pendla, och jag får mer gjort när det är tyst."
+      },
+      {
+       "speaker": "Johan",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det förstår jag. För mig är det tvärtom. Hemma har jag tre barn och en hund, så det är lugnare här. Och jag saknar att prata med kollegerna."
+      },
+      {
+       "speaker": "Elin",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Visst, det sociala är viktigt. Men då kunde vi ju ha gemensamma kontorsdagar, till exempel tisdag och torsdag, när alla är här."
+      },
+      {
+       "speaker": "Johan",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det är en bra idé. Du borde ta upp den på personalmötet på onsdag."
+      },
+      {
+       "speaker": "Elin",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det ska jag göra. Kan du stötta mig om chefen säger nej direkt?"
+      },
+      {
+       "speaker": "Johan",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Absolut, även om jag själv kommer att vara här varje dag."
+      }
+     ],
+     "transcript": "Elin: Har du hört att chefen vill att vi ska vara på kontoret fyra dagar i veckan från och med maj?\nJohan: Ja, jag såg mejlet i morse. Jag är faktiskt inte så förvånad. Det har varit tomt här på fredagarna.\nElin: Men jag gillar att jobba hemifrån. Jag sparar nästan två timmar om dagen när jag slipper pendla, och jag får mer gjort när det är tyst.\nJohan: Det förstår jag. För mig är det tvärtom. Hemma har jag tre barn och en hund, så det är lugnare här. Och jag saknar att prata med kollegerna.\nElin: Visst, det sociala är viktigt. Men då kunde vi ju ha gemensamma kontorsdagar, till exempel tisdag och torsdag, när alla är här.\nJohan: Det är en bra idé. Du borde ta upp den på personalmötet på onsdag.\nElin: Det ska jag göra. Kan du stötta mig om chefen säger nej direkt?\nJohan: Absolut, även om jag själv kommer att vara här varje dag.",
+     "items": [
+      {
+       "id": "T1-H5-Q1",
+       "type": "mcq3",
+       "stem": "Vad vill chefen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att alla ska vara på kontoret fyra dagar i veckan"
+        },
+        {
+         "key": "B",
+         "text": "Att alla ska jobba hemifrån på fredagarna"
+        },
+        {
+         "key": "C",
+         "text": "Att kontoret ska flytta till nya och större lokaler i maj"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The boss wants staff in the office four days a week from May.",
+       "evidence": "chefen vill att vi ska vara på kontoret fyra dagar i veckan",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H5-Q2",
+       "type": "mcq3",
+       "stem": "Varför föredrar Johan att arbeta på kontoret?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han har ingen bra dator hemma"
+        },
+        {
+         "key": "B",
+         "text": "Det är lugnare där än hemma"
+        },
+        {
+         "key": "C",
+         "text": "Han har lång väg att pendla hem"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "With three children and a dog at home, the office is calmer for him.",
+       "evidence": "så det är lugnare här",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T1-H5-Q3",
+       "type": "mcq3",
+       "stem": "Vad föreslår Elin?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att alla ska få jobba hemma varje dag"
+        },
+        {
+         "key": "B",
+         "text": "Gemensamma kontorsdagar för alla"
+        },
+        {
+         "key": "C",
+         "text": "Att personalmötet flyttas till tisdag"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Elin proposes shared office days, e.g. Tuesday and Thursday.",
+       "evidence": "då kunde vi ju ha gemensamma kontorsdagar",
+       "evidence_in": "transcript"
+      }
+     ]
+    }
+   ],
+   "skriva": [
+    {
+     "id": "T1-S1",
+     "kind": "kort meddelande",
+     "prompt_sv": "Du ska ha födelsedagsfest för ditt barn hemma på lördag. Skriv en lapp till dina grannar. Berätta när festen är, att det kan bli lite högljutt och hur de kan kontakta dig.",
+     "prompt_en": "You are having a birthday party for your child at home on Saturday. Write a note to your neighbours: when the party is, that it may be noisy, and how to contact you.",
+     "word_range": [
+      40,
+      70
+     ],
+     "models": {
+      "godkand": "Hej grannar!\nPå lördag har min son Adam födelsedagskalas hemma hos oss. Festen börjar klockan 14 och slutar klockan 18. Det kommer tio barn, så det kan bli lite högljutt. Förlåt för det! Om det blir för mycket ljud kan ni knacka på hos oss.\nHälsningar Nadia, lägenhet 1203",
+      "stark": "Hej alla grannar!\nPå lördag fyller vår dotter Lina sju år, och vi firar med ett kalas hemma i lägenheten mellan klockan 14 och 18. Ett tiotal barn kommer, så det kan tyvärr bli ganska livligt under eftermiddagen. Om ljudet stör er får ni gärna knacka på eller skicka ett sms till mig på telefonnumret på dörren.\nTack för ert tålamod!\nNadia, lägenhet 1203"
+     }
+    },
+    {
+     "id": "T1-S2",
+     "kind": "formellt mejl",
+     "prompt_sv": "Kylskåpet i din hyreslägenhet har gått sönder. Skriv ett mejl till din hyresvärd. Beskriv problemet, berätta vad du redan har gjort och föreslå när någon kan komma och laga det.",
+     "prompt_en": "The fridge in your rented flat has broken. Write an e-mail to your landlord: describe the problem, say what you have already done, and suggest when someone can come to repair it.",
+     "word_range": [
+      70,
+      120
+     ],
+     "models": {
+      "godkand": "Ämne: Trasigt kylskåp i lägenhet 1203\n\nHej!\nJag bor på Storgatan 12, lägenhet 1203. Sedan i söndags fungerar inte vårt kylskåp. Det är varmt inuti och lampan lyser inte. Jag har kontrollerat sladden och provat ett annat uttag, men det hjälper inte. Nu förvarar vi maten hos en granne. Kan någon komma och laga kylskåpet snart? Jag är hemma efter klockan 15 varje dag. Tack på förhand!\n\nMed vänliga hälsningar\nNadia Karimi",
+      "stark": "Ämne: Felanmälan – kylskåpet i lägenhet 1203 fungerar inte\n\nHej!\nJag vill anmäla att kylskåpet i min lägenhet på Storgatan 12 (lägenhet 1203) slutade fungera i söndags kväll. Det är lika varmt inuti som i rummet, och lampan tänds inte när man öppnar dörren. Jag har redan kontrollerat sladden, provat ett annat uttag och sett att säkringen är hel, så felet verkar sitta i själva kylskåpet. Just nu förvarar vi maten hos en granne, vilket inte fungerar i längden. Skulle en reparatör kunna komma i början av nästa vecka? Jag är hemma alla vardagar efter klockan 15.\n\nTack på förhand!\nMed vänliga hälsningar\nNadia Karimi"
+     }
+    },
+    {
+     "id": "T1-S3",
+     "kind": "berättande text",
+     "prompt_sv": "Berätta om en dag i ditt liv som du minns särskilt väl. Vad hände? Vem var med? Varför minns du just den dagen?",
+     "prompt_en": "Tell about a day in your life that you remember especially well. What happened, who was there, and why do you remember it?",
+     "word_range": [
+      110,
+      170
+     ],
+     "models": {
+      "godkand": "En dag som jag minns mycket väl är min första dag i Sverige. Det var i januari för fem år sedan. Jag landade på Arlanda tidigt på morgonen, och min bror väntade på mig vid utgången. Det var mörkt och kallt, och jag hade inte riktigt varma kläder. Vi åkte tåg till Uppsala, där min bror bodde. Allt var nytt för mig. Jag såg snö för första gången och tyckte att den var vacker, men jag frös mycket. På kvällen lagade min bror soppa och vi pratade länge om vår familj och om framtiden. Jag var trött men glad. Jag minns dagen eftersom mitt nya liv började då. Jag var lite rädd, men jag kände också hopp.",
+      "stark": "Den dag jag minns allra tydligast är dagen då jag fick mitt första fasta jobb i Sverige. Jag hade sökt arbete i nästan ett år och hade börjat tvivla på mig själv. En tisdag i oktober ringde telefonen medan jag stod och lagade middag. Det var chefen på ett hotell där jag hade varit på intervju veckan innan. Hon sa att de ville anställa mig som receptionist. Jag minns att jag nästan tappade telefonen och att såsen brändes vid medan vi pratade. Efter samtalet ringde jag genast min mamma, som bor kvar i mitt hemland. Hon började gråta av glädje. På kvällen bjöd jag mina vänner från sfi på tårta. Jag minns dagen så väl eftersom den visade att allt slit med språket och alla ansökningar hade lönat sig. För första gången kände jag att jag verkligen hade en plats i det nya landet."
+     }
+    },
+    {
+     "id": "T1-S4",
+     "kind": "argumenterande text",
+     "prompt_sv": "I din kommun diskuterar man om mobiltelefoner ska vara förbjudna under hela skoldagen. Skriv en insändare till lokaltidningen. Ta ställning och ge minst två argument.",
+     "prompt_en": "Your municipality is discussing whether mobile phones should be banned for the whole school day. Write a letter to the local paper; take a position and give at least two arguments.",
+     "word_range": [
+      130,
+      220
+     ],
+     "models": {
+      "godkand": "Mobilerna ska bort under skoldagen\n\nJag har två barn i grundskolan och jag tycker att mobiltelefoner ska vara förbjudna under hela skoldagen.\n\nMitt första argument är att eleverna lär sig bättre utan mobilen. När telefonen ligger på bänken tittar barnen på den hela tiden. De kan inte koncentrera sig på lektionen. Om mobilen ligger i ett skåp blir det lugnare i klassrummet.\n\nMitt andra argument handlar om rasterna. Förr lekte barnen ute eller pratade med varandra. Nu sitter många ensamma med sina mobiler. Barn behöver röra på sig och träffa sina kompisar på riktigt.\n\nVissa föräldrar säger att de måste kunna nå sina barn. Men man kan alltid ringa till skolan om något är viktigt. Barnen klarar sig utan mobil några timmar.\n\nDärför hoppas jag att politikerna säger ja till förbudet.\n\nFatima, mamma till två skolbarn",
+      "stark": "Låt skoldagen bli mobilfri\n\nSom förälder till två barn i grundskolan välkomnar jag förslaget om att förbjuda mobiltelefoner under hela skoldagen. Jag vill ge tre skäl till min åsikt.\n\nFör det första stör mobilen inlärningen. Varje gång telefonen vibrerar tappar eleven koncentrationen, och det tar tid att komma tillbaka till uppgiften. Om mobilerna samlas in på morgonen får lärarna arbetsro och eleverna kan fokusera på det de faktiskt är där för.\n\nFör det andra påverkar mobilen gemenskapen. På rasterna sitter många barn tysta med var sin skärm i stället för att spela fotboll eller prata med varandra. Ett förbud skulle tvinga fram mer lek och fler riktiga möten.\n\nFör det tredje skyddar ett förbud mot mobbning, eftersom det blir svårare att filma och sprida bilder under skoltid.\n\nJag förstår att en del föräldrar vill kunna nå sina barn. Men i ett nödläge går det alltid att ringa skolan. Fördelarna väger tyngre.\n\nFatima, mamma till två skolbarn"
+     }
+    }
+   ],
+   "tala": [
+    {
+     "id": "T1-T1",
+     "kind": "berätta",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Berätta om ditt arbete eller om ett arbete som du skulle vilja ha. Vad gör man? Vad är bra och mindre bra med arbetet?",
+     "prompt_en": "Talk about your job or a job you would like to have: what it involves and its good and less good sides.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Jag arbetar som undersköterska på ett äldreboende i Malmö. Jag har jobbat där i ungefär två år. På morgonen hjälper jag de boende att stiga upp, tvätta sig och klä på sig. Sedan äter vi frukost tillsammans. Under dagen delar jag ut mediciner, pratar med de anhöriga och skriver i journalen. Det bästa med jobbet är att jag får hjälpa människor varje dag. Många av de äldre är ensamma, och de blir så glada när man sätter sig ner och pratar en stund. Jag har också lärt mig mycket svenska på jobbet, eftersom jag måste prata hela tiden. Det som är mindre bra är att vi ofta har för lite personal. Då blir det stressigt och man hinner inte ge alla den tid de behöver. Dessutom arbetar jag varannan helg, och det är svårt för min familj. Men i framtiden vill jag utbilda mig till sjuksköterska, så att jag kan ta mer ansvar."
+      }
+     ]
+    },
+    {
+     "id": "T1-T2",
+     "kind": "jämföra",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Jämför att bo i en stor stad med att bo på landet. Vilka fördelar och nackdelar finns? Var skulle du helst vilja bo?",
+     "prompt_en": "Compare living in a big city with living in the countryside: advantages, disadvantages and your own preference.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det finns både fördelar och nackdelar med att bo i en stor stad. En stor fördel är att det finns många jobb, och man har nära till affärer, skolor och sjukhus. Bussarna och tågen går ofta, så man behöver inte ha bil. Men i staden är det ofta dyrt att bo, och det kan vara svårt att hitta en lägenhet. Det är också mycket trafik och buller. På landet är det tvärtom. Där är det lugnt och man har naturen precis utanför dörren. Bostäderna är billigare, och barnen kan leka ute mer fritt. Nackdelen är att man ofta måste ha bil, eftersom bussen kanske bara går några gånger om dagen. Det kan också vara svårare att hitta jobb. Själv bor jag i Göteborg nu, och jag trivs bra, men när mina barn blir äldre skulle jag gärna vilja flytta till ett mindre samhälle nära en stad. Då får man det bästa av två världar."
+      }
+     ]
+    },
+    {
+     "id": "T1-T3",
+     "kind": "samtal i par",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Ni ska planera en avslutningsfest för er sfi-klass. Diskutera och kom överens om var och när festen ska vara, vilken mat ni ska ha och hur ni ska betala.",
+     "prompt_en": "Plan an end-of-course party for your sfi class with a partner: agree on place, time, food and how to pay.",
+     "model": [
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ska vi börja med var festen ska vara? Jag tycker att vi kan vara i skolans matsal. Den är stor och kostar ingenting."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är en bra tanke, men matsalen känns lite tråkig. Om det är fint väder kan vi kanske ha picknick i parken i stället?"
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, men vädret är svårt att lova. Vad säger du om att vi bokar parken, men har matsalen som reserv om det regnar?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Perfekt, då gör vi så. När passar det? Kursen slutar ju fredagen den sjätte juni."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Den sjätte är nationaldagen, så många är lediga. Kanske torsdagen innan, efter sista lektionen?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Bra, torsdag eftermiddag. Och maten? Vi kommer ju från så många olika länder. Alla kan ta med en rätt från sitt hemland."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, knytkalas är jättebra. Då blir det billigt också. Men vi behöver dryck, tallrikar och kanske en tårta till läraren."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Då föreslår jag att alla betalar fyrtio kronor var till det. Jag kan swisha till dig, och den som inte har swish kan betala kontant."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Bra. Då köper jag tårtan och dryckerna, och du gör en lista över vem som tar med vilken mat. Är vi överens?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Ja, vi är överens!"
+      }
+     ]
+    },
+    {
+     "id": "T1-T4",
+     "kind": "argumentera",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Vissa tycker att alla borde ha en arbetsvecka på fyra dagar. Vad tycker du? Ge argument för din åsikt.",
+     "prompt_en": "Some people think everyone should have a four-day working week. What do you think? Give arguments.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Jag tycker att en arbetsvecka på fyra dagar skulle vara bra för många människor. Mitt viktigaste argument är hälsan. Många är stressade i dag och hinner inte vila. Med en extra ledig dag skulle man få mer tid för familjen, för motion och för att sova ordentligt. Då blir man kanske mindre sjuk, och det sparar pengar för både arbetsgivaren och samhället. Ett annat argument är att man ofta arbetar mer effektivt när man vet att man har kort tid. Men jag förstår också att det inte passar alla yrken. På ett sjukhus eller i en butik måste det finnas personal varje dag, och då behöver man anställa fler. Det kostar mycket. Därför tror jag att man kan börja med att prova fyradagarsvecka på vissa arbetsplatser och se hur det fungerar. Om resultatet blir bra kan fler följa efter."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SFID-T2",
+   "title": "Övningsprov 2",
+   "lasa": [
+    {
+     "id": "T2-L1",
+     "title": "Annonser på anslagstavlan",
+     "genre": "korta annonser",
+     "text": "A. SÄLJES\nBarnvagn i mycket gott skick, använd i ett år. Regnskydd och myggnät ingår. Pris 900 kronor. Kan hämtas i Ekdalen efter klockan 17. Sms:a Kerstin.\n\nB. KURS I SÖMNAD\nLär dig laga och sy om dina kläder! Studieförbundet startar en nybörjarkurs i sömnad den 15 september. Kursen pågår i åtta veckor, måndagar kl. 18–20. Symaskiner finns på plats, men ta med eget tyg. Avgift: 600 kronor.\n\nC. VI SÖKER\nBageriet Vetekornet söker en medarbetare som kan börja arbeta klockan 05.00 tre morgnar i veckan. Erfarenhet är inget krav – vi lär upp dig. Du behöver kunna kommunicera på svenska med kunderna. Skicka en kort presentation till bageriets mejl senast den 30 augusti.\n\nD. UPPHITTAT\nEtt par glasögon i ett blått fodral har hittats på bänken utanför vårdcentralen. Glasögonen finns nu i receptionen på vårdcentralen och kan hämtas under öppettiderna.",
+     "items": [
+      {
+       "id": "T2-L1-Q1",
+       "type": "mcq3",
+       "stem": "Vad ingår när man köper barnvagnen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "En extra barnvagn för syskon"
+        },
+        {
+         "key": "B",
+         "text": "Regnskydd och myggnät"
+        },
+        {
+         "key": "C",
+         "text": "Hemkörning till köparen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Ad A says rain cover and mosquito net are included.",
+       "evidence": "Regnskydd och myggnät ingår.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L1-Q2",
+       "type": "mcq3",
+       "stem": "Vad måste deltagarna i sömnadskursen ta med sig?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Eget tyg"
+        },
+        {
+         "key": "B",
+         "text": "En egen symaskin"
+        },
+        {
+         "key": "C",
+         "text": "Ett intyg om tidigare kurser"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Sewing machines are provided, but participants bring their own fabric.",
+       "evidence": "ta med eget tyg",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L1-Q3",
+       "type": "mcq3",
+       "stem": "Vad krävs för jobbet på bageriet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att man har arbetat som bagare tidigare"
+        },
+        {
+         "key": "B",
+         "text": "Att man kan prata svenska med kunderna"
+        },
+        {
+         "key": "C",
+         "text": "Att man kan arbeta alla dagar i veckan"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Experience is not required, but you must communicate in Swedish with customers.",
+       "evidence": "Du behöver kunna kommunicera på svenska med kunderna.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L1-Q4",
+       "type": "mcq3",
+       "stem": "Var kan ägaren hämta sina glasögon?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hos polisen i centrum"
+        },
+        {
+         "key": "B",
+         "text": "I vårdcentralens reception"
+        },
+        {
+         "key": "C",
+         "text": "På bänken utanför vårdcentralen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The glasses are at the health centre's reception.",
+       "evidence": "Glasögonen finns nu i receptionen på vårdcentralen",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T2-L2",
+     "title": "Brev från kommunen",
+     "genre": "informationsbrev",
+     "text": "Till dig som bor i villa eller radhus i Ekdalen\n\nNya regler för sophämtning från den 1 oktober\n\nFrån och med den 1 oktober förändras sophämtningen i ditt område. Matavfall och restavfall kommer att hämtas varannan vecka i stället för varje vecka. Samtidigt får alla hushåll ett nytt kärl med fyra fack, så att du kan sortera tidningar, plastförpackningar, glas och metall direkt hemma.\n\nDet nya kärlet levereras under vecka 38. Ditt gamla kärl hämtar vi samma dag som det nya kommer. Ställ därför det gamla kärlet vid tomtgränsen på morgonen, tömt och rengjort.\n\nMed den nya ordningen behöver du inte längre åka till återvinningsstationen lika ofta. Glödlampor, batterier och farligt avfall ska du dock fortfarande lämna på återvinningscentralen.\n\nHar du frågor? Kontakta kommunens kundtjänst eller läs mer på kommunens webbplats.\n\nMed vänliga hälsningar\nAvfallsenheten, Ekdalens kommun",
+     "items": [
+      {
+       "id": "T2-L2-Q1",
+       "type": "mcq3",
+       "stem": "Vad förändras för matavfallet från den 1 oktober?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Det hämtas två gånger i veckan"
+        },
+        {
+         "key": "B",
+         "text": "Det hämtas varannan vecka"
+        },
+        {
+         "key": "C",
+         "text": "Det ska lämnas på återvinningscentralen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Food and residual waste will be collected every other week instead of every week.",
+       "evidence": "Matavfall och restavfall kommer att hämtas varannan vecka i stället för varje vecka.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L2-Q2",
+       "type": "mcq3",
+       "stem": "Vad ska man göra med det gamla kärlet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Behålla det för att sortera glas"
+        },
+        {
+         "key": "B",
+         "text": "Köra det själv till återvinningscentralen"
+        },
+        {
+         "key": "C",
+         "text": "Ställa det tömt och rent vid tomtgränsen"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "The old bin should be placed at the property line, emptied and cleaned.",
+       "evidence": "Ställ därför det gamla kärlet vid tomtgränsen på morgonen, tömt och rengjort.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L2-Q3",
+       "type": "mcq3",
+       "stem": "Vad får man inte lägga i det nya kärlet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Batterier"
+        },
+        {
+         "key": "B",
+         "text": "Plastförpackningar"
+        },
+        {
+         "key": "C",
+         "text": "Tidningar"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Batteries must still be taken to the recycling centre.",
+       "evidence": "Glödlampor, batterier och farligt avfall ska du dock fortfarande lämna på återvinningscentralen.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T2-L3",
+     "title": "Säkrare ut i naturen",
+     "genre": "tidningsartikel",
+     "text": "Säkrare ut i naturen\n\nAllt fler upptäcker hur skönt det är att vandra i skog och fjäll. Men varje år behöver räddningstjänsten och fjällräddningen leta efter personer som har gått vilse eller skadat sig. Ofta hade olyckan kunnat undvikas med lite planering.\n\n– Det vanligaste misstaget är att man underskattar hur lång tid en tur tar, säger Maria Engström, som leder vandringar i Jämtland. På kartan ser tio kilometer inte så mycket ut, men i kuperad terräng kan det ta en hel dag.\n\nHon råder alla att berätta för någon vart de ska gå och när de räknar med att vara tillbaka. Då vet någon att larma om man inte kommer hem i tid.\n\nKläderna är också viktiga. I fjällen kan vädret ändras snabbt, även på sommaren. En regnjacka och en varm tröja ska alltid ligga i ryggsäcken, tycker Maria Engström. Bomull bör man undvika närmast kroppen, eftersom det blir kallt när det är blött.\n\nMånga litar på mobilen för att hitta vägen. Men batteriet tar fort slut i kyla, och på många platser saknas täckning.\n\n– Ta med en papperskarta och lär dig att använda kompass. Det är gammaldags, men det fungerar alltid, säger hon.\n\nTrots riskerna vill Maria Engström inte skrämma någon.\n\n– Naturen är till för alla. Med rätt förberedelser blir upplevelsen både tryggare och roligare.",
+     "items": [
+      {
+       "id": "T2-L3-Q1",
+       "type": "mcq3",
+       "stem": "Vilket är det vanligaste misstaget enligt Maria Engström?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Man går ut utan att ha ätit ordentligt"
+        },
+        {
+         "key": "B",
+         "text": "Man vandrar ensam i stället för tillsammans med andra"
+        },
+        {
+         "key": "C",
+         "text": "Man tror att turen går snabbare än den gör"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "People underestimate how long a hike takes.",
+       "evidence": "Det vanligaste misstaget är att man underskattar hur lång tid en tur tar",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L3-Q2",
+       "type": "mcq3",
+       "stem": "Varför ska man berätta för någon vart man ska gå?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Så att någon kan följa med på turen"
+        },
+        {
+         "key": "B",
+         "text": "Så att någon kan larma om man inte kommer hem"
+        },
+        {
+         "key": "C",
+         "text": "Så att kommunen kan räkna hur många som vandrar i fjällen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Then someone knows to raise the alarm if you don't return on time.",
+       "evidence": "Då vet någon att larma om man inte kommer hem i tid.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L3-Q3",
+       "type": "mcq3",
+       "stem": "Varför bör man undvika bomull närmast kroppen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Den är för tung att bära"
+        },
+        {
+         "key": "B",
+         "text": "Den skyddar inte mot solen"
+        },
+        {
+         "key": "C",
+         "text": "Den blir kall när den är blöt"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Cotton gets cold when wet.",
+       "evidence": "Bomull bör man undvika närmast kroppen, eftersom det blir kallt när det är blött.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L3-Q4",
+       "type": "mcq3",
+       "stem": "Vad tycker Maria Engström om mobilen som hjälpmedel?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Man ska ha karta och kompass som komplement"
+        },
+        {
+         "key": "B",
+         "text": "Den är det säkraste sättet att hitta"
+        },
+        {
+         "key": "C",
+         "text": "Man ska helst lämna den hemma"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Batteries die in the cold and coverage is missing, so bring a paper map and compass.",
+       "evidence": "Ta med en papperskarta och lär dig att använda kompass.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T2-L4",
+     "title": "Sluta slänga mat!",
+     "genre": "insändare",
+     "text": "Sluta slänga mat!\n\nVarje söndag när jag rensar mitt kylskåp blir jag lika irriterad på mig själv. En halv gurka, en öppnad yoghurt, några skivor bröd som har blivit hårda. Allt hamnar i påsen för matavfall. Och jag vet att jag inte är ensam.\n\nDet är lätt att skylla på butikerna, som lockar med erbjudanden som \"köp tre, betala för två\". Men ansvaret ligger också hos oss konsumenter. Vi handlar ofta utan inköpslista, och vi tror att datumet på förpackningen betyder att maten är farlig efter den dagen. Så är det inte alltid. \"Bäst före\" betyder att varan håller sin kvalitet till och med det datumet, men den kan ofta ätas även senare. Lukta och smaka innan du slänger!\n\nJag har själv börjat planera veckans middagar på söndagen. Jag skriver en lista och köper bara det som står på den. En gång i veckan lagar jag en \"rester-middag\" med det som finns kvar. Barnen kallar den för \"överraskningsmiddagen\", och den är faktiskt ofta godast.\n\nOm alla gjorde lite mer skulle vi spara både pengar och miljö. Börja i dag – titta i ditt eget kylskåp!\n\nJonas, Hägersten",
+     "items": [
+      {
+       "id": "T2-L4-Q1",
+       "type": "mcq3",
+       "stem": "Varför blir Jonas irriterad varje söndag?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Barnen vill inte äta söndagsmiddagen"
+        },
+        {
+         "key": "B",
+         "text": "Butikerna har stängt tidigt på söndagar"
+        },
+        {
+         "key": "C",
+         "text": "Han måste slänga mat som har blivit gammal"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "When he clears his fridge he has to throw away old food.",
+       "evidence": "Allt hamnar i påsen för matavfall.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L4-Q2",
+       "type": "mcq3",
+       "stem": "Vad betyder \"bäst före\" enligt Jonas?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att kvaliteten är garanterad till och med datumet"
+        },
+        {
+         "key": "B",
+         "text": "Att butiken måste slänga varan samma dag"
+        },
+        {
+         "key": "C",
+         "text": "Att maten blir farlig att äta redan dagen efter datumet"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Best-before means quality is guaranteed to that date; it can often be eaten later.",
+       "evidence": "\"Bäst före\" betyder att varan håller sin kvalitet till och med det datumet",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L4-Q3",
+       "type": "mcq3",
+       "stem": "Vad gör Jonas numera för att slänga mindre?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han planerar middagarna och handlar efter lista"
+        },
+        {
+         "key": "B",
+         "text": "Han låter barnen bestämma vad familjen ska köpa varje vecka"
+        },
+        {
+         "key": "C",
+         "text": "Han handlar bara när det finns erbjudanden"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "He plans the week's dinners and buys only what is on the list.",
+       "evidence": "Jag skriver en lista och köper bara det som står på den.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T2-L4-Q4",
+       "type": "mcq3",
+       "stem": "Vad är \"överraskningsmiddagen\"?",
+       "options": [
+        {
+         "key": "A",
+         "text": "En middag som lagas av det som finns kvar"
+        },
+        {
+         "key": "B",
+         "text": "En middag som barnen lagar helt själva"
+        },
+        {
+         "key": "C",
+         "text": "En middag på restaurang en gång i månaden"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "It is the weekly leftovers dinner.",
+       "evidence": "En gång i veckan lagar jag en \"rester-middag\" med det som finns kvar.",
+       "evidence_in": "text"
+      }
+     ]
+    }
+   ],
+   "hora": [
+    {
+     "id": "T2-H1",
+     "title": "Meddelande från bilverkstaden",
+     "setting": "Telefonsvarare",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Mekaniker",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hej, det är Patrik på Ekdalens bilverkstad. Jag ringer om din bil som du lämnade i morse. Vi har tittat på bromsarna, och du hade rätt: de främre bromsbeläggen är nästan helt slitna och måste bytas. Det kostar ungefär 2 400 kronor med arbete. Vi har delarna på lager, så om du säger ja före lunch blir bilen klar i eftermiddag, runt klockan fyra. Ring mig tillbaka på verkstadens nummer. Hej då!"
+      }
+     ],
+     "transcript": "Mekaniker: Hej, det är Patrik på Ekdalens bilverkstad. Jag ringer om din bil som du lämnade i morse. Vi har tittat på bromsarna, och du hade rätt: de främre bromsbeläggen är nästan helt slitna och måste bytas. Det kostar ungefär 2 400 kronor med arbete. Vi har delarna på lager, så om du säger ja före lunch blir bilen klar i eftermiddag, runt klockan fyra. Ring mig tillbaka på verkstadens nummer. Hej då!",
+     "items": [
+      {
+       "id": "T2-H1-Q1",
+       "type": "mcq3",
+       "stem": "Vad är fel på bilen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Ett av däcken är punkterat"
+        },
+        {
+         "key": "B",
+         "text": "De främre bromsbeläggen är slitna"
+        },
+        {
+         "key": "C",
+         "text": "Batteriet måste laddas om"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The front brake pads are almost worn out.",
+       "evidence": "de främre bromsbeläggen är nästan helt slitna och måste bytas",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H1-Q2",
+       "type": "mcq3",
+       "stem": "Vad krävs för att bilen ska bli klar samma dag?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att ägaren hämtar bilen klockan tolv"
+        },
+        {
+         "key": "B",
+         "text": "Att verkstaden beställer nya delar"
+        },
+        {
+         "key": "C",
+         "text": "Att ägaren säger ja före lunch"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "If the owner approves before lunch, the car will be ready around four.",
+       "evidence": "om du säger ja före lunch blir bilen klar i eftermiddag",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T2-H2",
+     "title": "Samtal till kundtjänst",
+     "setting": "Telefonsamtal om internet",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Kundtjänst",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Kundtjänst, du pratar med Sanna. Vad gäller det?"
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hej, jag heter Dawit Haile. Vårt internet har inte fungerat sedan i går kväll."
+      },
+      {
+       "speaker": "Kundtjänst",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det var tråkigt att höra. Har du provat att starta om routern?"
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, två gånger. Lampan lyser rött hela tiden."
+      },
+      {
+       "speaker": "Kundtjänst",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Okej. Jag ser att det är ett avbrott i hela ditt område. En kabel skadades när kommunen grävde i gatan i går."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jaha. Vet du när det blir lagat? Jag jobbar hemifrån i morgon."
+      },
+      {
+       "speaker": "Kundtjänst",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Våra tekniker räknar med att det fungerar igen i morgon förmiddag, senast klockan tolv."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Får jag någon ersättning för de dagarna?"
+      },
+      {
+       "speaker": "Kundtjänst",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Ja, eftersom avbrottet varar mer än ett dygn får du automatiskt avdrag på nästa faktura. Du behöver inte göra någonting."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Vad bra. Tack för informationen!"
+      }
+     ],
+     "transcript": "Kundtjänst: Kundtjänst, du pratar med Sanna. Vad gäller det?\nKund: Hej, jag heter Dawit Haile. Vårt internet har inte fungerat sedan i går kväll.\nKundtjänst: Det var tråkigt att höra. Har du provat att starta om routern?\nKund: Ja, två gånger. Lampan lyser rött hela tiden.\nKundtjänst: Okej. Jag ser att det är ett avbrott i hela ditt område. En kabel skadades när kommunen grävde i gatan i går.\nKund: Jaha. Vet du när det blir lagat? Jag jobbar hemifrån i morgon.\nKundtjänst: Våra tekniker räknar med att det fungerar igen i morgon förmiddag, senast klockan tolv.\nKund: Får jag någon ersättning för de dagarna?\nKundtjänst: Ja, eftersom avbrottet varar mer än ett dygn får du automatiskt avdrag på nästa faktura. Du behöver inte göra någonting.\nKund: Vad bra. Tack för informationen!",
+     "items": [
+      {
+       "id": "T2-H2-Q1",
+       "type": "mcq3",
+       "stem": "Varför fungerar inte internet hos Dawit?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han har inte betalat sin faktura"
+        },
+        {
+         "key": "B",
+         "text": "Hans router är för gammal"
+        },
+        {
+         "key": "C",
+         "text": "En kabel skadades vid ett grävarbete"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "A cable was damaged by road works in the area.",
+       "evidence": "En kabel skadades när kommunen grävde i gatan i går.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H2-Q2",
+       "type": "mcq3",
+       "stem": "När ska internet fungera igen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Senast klockan tolv i morgon"
+        },
+        {
+         "key": "B",
+         "text": "Redan i kväll efter klockan sex"
+        },
+        {
+         "key": "C",
+         "text": "Om ungefär en vecka, efter helgen"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Technicians expect it to work again tomorrow morning, by twelve at the latest.",
+       "evidence": "senast klockan tolv",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H2-Q3",
+       "type": "mcq3",
+       "stem": "Vad måste Dawit göra för att få ersättning?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Ingenting, avdraget kommer automatiskt"
+        },
+        {
+         "key": "B",
+         "text": "Fylla i ett formulär på webben"
+        },
+        {
+         "key": "C",
+         "text": "Skicka ett mejl till kundtjänst"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "He gets an automatic deduction on the next invoice.",
+       "evidence": "Du behöver inte göra någonting.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T2-H3",
+     "title": "Väderprognos",
+     "setting": "Radio",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Meteorolog",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Och så vädret. I morgon, lördag, fortsätter det soliga och torra vädret i södra Sverige, med temperaturer upp mot 24 grader i Skåne. I Svealand blir det växlande molnighet, och på eftermiddagen kan det komma enstaka regnskurar, framför allt i Dalarna. Norrland får en kylig dag med blåst och regn, och i fjällen kan regnet övergå i snöblandat regn under natten. På söndag drar ett regnområde in över hela landet från väster, så passa på att vara ute i morgon om du bor i söder."
+      }
+     ],
+     "transcript": "Meteorolog: Och så vädret. I morgon, lördag, fortsätter det soliga och torra vädret i södra Sverige, med temperaturer upp mot 24 grader i Skåne. I Svealand blir det växlande molnighet, och på eftermiddagen kan det komma enstaka regnskurar, framför allt i Dalarna. Norrland får en kylig dag med blåst och regn, och i fjällen kan regnet övergå i snöblandat regn under natten. På söndag drar ett regnområde in över hela landet från väster, så passa på att vara ute i morgon om du bor i söder.",
+     "items": [
+      {
+       "id": "T2-H3-Q1",
+       "type": "mcq3",
+       "stem": "Var blir det varmast på lördag?",
+       "options": [
+        {
+         "key": "A",
+         "text": "I fjällen"
+        },
+        {
+         "key": "B",
+         "text": "I Dalarna"
+        },
+        {
+         "key": "C",
+         "text": "I Skåne"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Skåne will have up to 24 degrees.",
+       "evidence": "med temperaturer upp mot 24 grader i Skåne",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H3-Q2",
+       "type": "mcq3",
+       "stem": "Vad kan hända i fjällen under natten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Det kan komma snöblandat regn"
+        },
+        {
+         "key": "B",
+         "text": "Det kan bli 24 grader varmt"
+        },
+        {
+         "key": "C",
+         "text": "Det kan bli helt vindstilla"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Rain may turn to sleet in the mountains overnight.",
+       "evidence": "i fjällen kan regnet övergå i snöblandat regn under natten",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H3-Q3",
+       "type": "mcq3",
+       "stem": "Hur blir vädret på söndag?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Soligt i hela landet"
+        },
+        {
+         "key": "B",
+         "text": "Regnigt i hela landet"
+        },
+        {
+         "key": "C",
+         "text": "Soligt i söder och regnigt i norr"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "A rain front moves across the whole country on Sunday.",
+       "evidence": "På söndag drar ett regnområde in över hela landet från väster",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T2-H4",
+     "title": "Från läkare till legitimation",
+     "setting": "Radiointervju",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Omar Saleh arbetade som läkare i tio år innan han kom till Sverige. I dag arbetar han som läkare på en vårdcentral i Örebro. Omar, hur lång tid tog det att komma tillbaka till yrket?"
+      },
+      {
+       "speaker": "Omar",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ungefär fyra år. Det låter kanske länge, men det fanns många steg."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vad var det svåraste steget?"
+      },
+      {
+       "speaker": "Omar",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Språket, utan tvekan. Medicinen kunde jag redan, men jag måste kunna förklara en diagnos så att en orolig patient förstår. Det är något helt annat än att beställa mat på restaurang."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Hur lärde du dig svenska så bra?"
+      },
+      {
+       "speaker": "Omar",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag läste sfi och sedan en särskild kurs i medicinsk svenska. Men det som hjälpte mest var att jag praktiserade på ett sjukhus. Där hörde jag hur kollegerna pratade med patienterna, och jag skrev upp alla nya ord i en liten bok."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Fick du något stöd under tiden?"
+      },
+      {
+       "speaker": "Omar",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, min handledare på praktiken var fantastisk. Hon tog sig alltid tid att svara på mina frågor. Jag försöker göra likadant nu, när jag själv har nyanlända kolleger."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vad vill du säga till andra i samma situation?"
+      },
+      {
+       "speaker": "Omar",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ge inte upp. Det tar tid, men varje litet steg för dig närmare målet."
+      }
+     ],
+     "transcript": "Reporter: Omar Saleh arbetade som läkare i tio år innan han kom till Sverige. I dag arbetar han som läkare på en vårdcentral i Örebro. Omar, hur lång tid tog det att komma tillbaka till yrket?\nOmar: Ungefär fyra år. Det låter kanske länge, men det fanns många steg.\nReporter: Vad var det svåraste steget?\nOmar: Språket, utan tvekan. Medicinen kunde jag redan, men jag måste kunna förklara en diagnos så att en orolig patient förstår. Det är något helt annat än att beställa mat på restaurang.\nReporter: Hur lärde du dig svenska så bra?\nOmar: Jag läste sfi och sedan en särskild kurs i medicinsk svenska. Men det som hjälpte mest var att jag praktiserade på ett sjukhus. Där hörde jag hur kollegerna pratade med patienterna, och jag skrev upp alla nya ord i en liten bok.\nReporter: Fick du något stöd under tiden?\nOmar: Ja, min handledare på praktiken var fantastisk. Hon tog sig alltid tid att svara på mina frågor. Jag försöker göra likadant nu, när jag själv har nyanlända kolleger.\nReporter: Vad vill du säga till andra i samma situation?\nOmar: Ge inte upp. Det tar tid, men varje litet steg för dig närmare målet.",
+     "items": [
+      {
+       "id": "T2-H4-Q1",
+       "type": "mcq3",
+       "stem": "Hur lång tid tog det för Omar att få arbeta som läkare igen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Ungefär tio år"
+        },
+        {
+         "key": "B",
+         "text": "Ungefär ett år"
+        },
+        {
+         "key": "C",
+         "text": "Ungefär fyra år"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "He says it took about four years.",
+       "evidence": "Ungefär fyra år.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H4-Q2",
+       "type": "mcq3",
+       "stem": "Vad var svårast för Omar?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att hitta en praktikplats på ett sjukhus i närheten"
+        },
+        {
+         "key": "B",
+         "text": "Att lära sig medicinska fakta på nytt"
+        },
+        {
+         "key": "C",
+         "text": "Att kunna förklara saker för patienter på svenska"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Language was the hardest; he already knew the medicine.",
+       "evidence": "Språket, utan tvekan.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H4-Q3",
+       "type": "mcq3",
+       "stem": "Vad hjälpte Omar mest att lära sig svenska?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att han läste många böcker hemma"
+        },
+        {
+         "key": "B",
+         "text": "Att han praktiserade på ett sjukhus"
+        },
+        {
+         "key": "C",
+         "text": "Att han såg svenska filmer varje dag"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "His hospital placement helped most.",
+       "evidence": "det som hjälpte mest var att jag praktiserade på ett sjukhus",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H4-Q4",
+       "type": "mcq3",
+       "stem": "Hur försöker Omar själv hjälpa andra i dag?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han skriver en bok om sin resa"
+        },
+        {
+         "key": "B",
+         "text": "Han tar sig tid för nyanlända kolleger"
+        },
+        {
+         "key": "C",
+         "text": "Han undervisar i svenska på sfi"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Like his supervisor, he makes time for newly arrived colleagues.",
+       "evidence": "Jag försöker göra likadant nu, när jag själv har nyanlända kolleger.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T2-H5",
+     "title": "Ska vi flytta?",
+     "setting": "Ett par pratar hemma",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Hanna",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Jag har hittat en lägenhet i Bergsjön. Fyra rum och kök, och hyran är bara lite högre än nu."
+      },
+      {
+       "speaker": "Ali",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Fyra rum? Då skulle barnen få var sitt rum. Men Bergsjön ligger ju långt från mitt jobb."
+      },
+      {
+       "speaker": "Hanna",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det går en spårvagn direkt till centrum var tionde minut. Du skulle bara behöva byta en gång."
+      },
+      {
+       "speaker": "Ali",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hm. Och skolan då? Yasmin trivs så bra i sin klass."
+      },
+      {
+       "speaker": "Hanna",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Hon kan gå kvar i samma skola till sommaren, sedan börjar hon ändå i sjuan på en ny skola. Det finns en högstadieskola alldeles bredvid lägenheten."
+      },
+      {
+       "speaker": "Ali",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det låter faktiskt bra. När kan vi titta på den?"
+      },
+      {
+       "speaker": "Hanna",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är visning på torsdag klockan sex. Men vi måste svara senast på fredag, för det är många som är intresserade."
+      },
+      {
+       "speaker": "Ali",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Då tar jag ledigt tidigare på torsdag. Vi åker dit tillsammans."
+      }
+     ],
+     "transcript": "Hanna: Jag har hittat en lägenhet i Bergsjön. Fyra rum och kök, och hyran är bara lite högre än nu.\nAli: Fyra rum? Då skulle barnen få var sitt rum. Men Bergsjön ligger ju långt från mitt jobb.\nHanna: Det går en spårvagn direkt till centrum var tionde minut. Du skulle bara behöva byta en gång.\nAli: Hm. Och skolan då? Yasmin trivs så bra i sin klass.\nHanna: Hon kan gå kvar i samma skola till sommaren, sedan börjar hon ändå i sjuan på en ny skola. Det finns en högstadieskola alldeles bredvid lägenheten.\nAli: Det låter faktiskt bra. När kan vi titta på den?\nHanna: Det är visning på torsdag klockan sex. Men vi måste svara senast på fredag, för det är många som är intresserade.\nAli: Då tar jag ledigt tidigare på torsdag. Vi åker dit tillsammans.",
+     "items": [
+      {
+       "id": "T2-H5-Q1",
+       "type": "mcq3",
+       "stem": "Vad är det bästa med den nya lägenheten enligt Ali?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att hyran är lägre än i dag"
+        },
+        {
+         "key": "B",
+         "text": "Att den ligger nära hans arbete"
+        },
+        {
+         "key": "C",
+         "text": "Att barnen kan få var sitt rum"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Four rooms means each child gets a room.",
+       "evidence": "Då skulle barnen få var sitt rum.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H5-Q2",
+       "type": "mcq3",
+       "stem": "Varför behöver Yasmin inte byta skola direkt?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Familjen ska inte flytta förrän om ett år"
+        },
+        {
+         "key": "B",
+         "text": "Hon börjar ändå i en ny skola efter sommaren"
+        },
+        {
+         "key": "C",
+         "text": "Spårvagnen går direkt till hennes gamla skola"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "She can stay until summer, when she starts year 7 at a new school anyway.",
+       "evidence": "Hon kan gå kvar i samma skola till sommaren",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T2-H5-Q3",
+       "type": "mcq3",
+       "stem": "Varför måste de bestämma sig snabbt?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hyran höjs om de väntar för länge"
+        },
+        {
+         "key": "B",
+         "text": "Många andra är intresserade av lägenheten"
+        },
+        {
+         "key": "C",
+         "text": "Hanna ska börja ett nytt jobb redan på fredag"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Many people are interested, so they must answer by Friday.",
+       "evidence": "för det är många som är intresserade",
+       "evidence_in": "transcript"
+      }
+     ]
+    }
+   ],
+   "skriva": [
+    {
+     "id": "T2-S1",
+     "kind": "kort meddelande",
+     "prompt_sv": "Du behöver byta arbetspass med en kollega. Skriv ett meddelande till kollegan. Förklara varför, föreslå ett byte och be om svar.",
+     "prompt_en": "You need to swap a shift with a colleague. Write a message explaining why, proposing a swap and asking for an answer.",
+     "word_range": [
+      40,
+      70
+     ],
+     "models": {
+      "godkand": "Hej Maja!\nJag har fått en tid hos tandläkaren på onsdag förmiddag. Kan du byta pass med mig? Du tar mitt pass på onsdag klockan 7–16 och jag tar ditt pass på fredag. Säg till om det går bra.\nTack!\nYusuf",
+      "stark": "Hej Maja!\nJag har tyvärr fått en akut tandläkartid på onsdag förmiddag och kan inte flytta den. Skulle du kunna ta mitt morgonpass på onsdag (7–16)? I gengäld tar jag gärna ditt kvällspass på fredag. Kan du svara senast i morgon, så att jag hinner meddela chefen?\nTack så mycket!\nYusuf"
+     }
+    },
+    {
+     "id": "T2-S2",
+     "kind": "formellt mejl",
+     "prompt_sv": "Du har beställt en jacka från en webbutik, men du har fått fel storlek och jackan har en skada. Skriv ett mejl till butiken. Beskriv problemet och berätta vad du vill att de ska göra.",
+     "prompt_en": "You ordered a jacket online but received the wrong size and it is damaged. Write to the shop describing the problem and what you want them to do.",
+     "word_range": [
+      70,
+      120
+     ],
+     "models": {
+      "godkand": "Ämne: Fel storlek och skadad jacka, order 48213\n\nHej!\nJag beställde en vinterjacka i storlek M den 2 november. I går kom paketet, men jackan är i storlek XL. Dessutom är dragkedjan trasig. Jag vill byta jackan mot en ny i rätt storlek. Kan ni skicka en returetikett till mig? Jag vill inte betala för returen, eftersom felet inte är mitt. Jag hoppas att ni svarar snart.\n\nVänliga hälsningar\nLeyla Ahmadi",
+      "stark": "Ämne: Reklamation av order 48213 – fel storlek och trasig dragkedja\n\nHej!\nDen 2 november beställde jag en grön vinterjacka i storlek M från er webbutik. När paketet kom i går upptäckte jag två problem: jackan är i storlek XL, och dragkedjan är trasig redan från början. Jag har bifogat bilder på både etiketten och skadan.\n\nJag vill gärna behålla samma modell, så jag ber er skicka en ny jacka i rätt storlek så snart som möjligt. Eftersom felet inte är mitt utgår jag från att ni står för returfrakten. Skicka gärna en returetikett till den här adressen.\n\nMed vänliga hälsningar\nLeyla Ahmadi"
+     }
+    },
+    {
+     "id": "T2-S3",
+     "kind": "beskrivande text",
+     "prompt_sv": "Beskriv staden eller orten där du bor nu. Hur ser den ut? Vad kan man göra där? Vad tycker du om att bo där?",
+     "prompt_en": "Describe the town or place where you live now: what it looks like, what you can do there and what you think of living there.",
+     "word_range": [
+      110,
+      170
+     ],
+     "models": {
+      "godkand": "Jag bor i Borlänge, en stad i Dalarna. Den ligger vid Dalälven och är inte så stor. I centrum finns det många affärer, kaféer och ett stort bibliotek. Runt staden finns det mycket skog och några fina sjöar. På sommaren kan man bada och grilla vid sjön, och på vintern kan man åka skidor i spåret nära vårt hus. Bussarna går ofta, men på kvällen är det ibland svårt att åka hem. Jag tycker om att bo här, eftersom det är lugnt och människorna är vänliga. Det är också lätt att komma ut i naturen. Men jag saknar ibland storstaden och alla människor där. Ändå tror jag att jag stannar här länge.",
+      "stark": "Sedan tre år tillbaka bor jag i Borlänge, en medelstor stad mitt i Dalarna. Staden ligger vid Dalälven och omges av skog, sjöar och små byar med röda trähus. I centrum finns ett gågatuområde med butiker och kaféer, och det nya biblioteket har blivit en populär mötesplats där man kan låna böcker, studera och gå på språkcafé. Det som gör Borlänge speciellt för mig är närheten till naturen. På tio minuter kan jag cykla från lägenheten till ett elljusspår i skogen, och på helgerna åker vi ofta till en sjö för att bada eller fiska. Kollektivtrafiken fungerar bra på dagarna, men kvällsturerna är få, vilket är en nackdel för den som inte har bil. Sammantaget trivs jag ändå mycket bra. Här har jag hittat både lugn och gemenskap, och jag känner mig hemma."
+     }
+    },
+    {
+     "id": "T2-S4",
+     "kind": "argumenterande text",
+     "prompt_sv": "Vissa politiker vill att kollektivtrafiken i din kommun ska bli gratis för alla. Skriv en insändare där du tar ställning för eller emot förslaget. Ge minst två argument.",
+     "prompt_en": "Some politicians want public transport in your municipality to be free for everyone. Write a letter taking a position for or against, with at least two arguments.",
+     "word_range": [
+      130,
+      220
+     ],
+     "models": {
+      "godkand": "Gör bussen gratis!\n\nJag tycker att kollektivtrafiken i vår kommun ska vara gratis för alla.\n\nMitt första argument är miljön. Om bussen är gratis kommer fler att lämna bilen hemma. Då blir det mindre trafik och bättre luft i staden.\n\nMitt andra argument är rättvisa. Många har inte råd med ett månadskort, till exempel studenter, pensionärer och de som söker jobb. Med gratis buss kan alla åka till skolan, jobbet eller vårdcentralen.\n\nNågon säger kanske att det blir för dyrt för kommunen. Men kommunen sparar också pengar, eftersom vägarna inte slits lika mycket och färre människor blir sjuka av dålig luft.\n\nDärför hoppas jag att politikerna säger ja till förslaget. Det är bra för både människor och miljö, och det gör vår kommun till en bättre plats att bo i.\n\nAmira, Borlänge",
+      "stark": "Gratis kollektivtrafik – en investering, inte en kostnad\n\nJag vill uttrycka mitt starka stöd för förslaget om avgiftsfri kollektivtrafik i vår kommun.\n\nFör det första skulle förslaget gynna miljön. Så länge det är billigare och smidigare att ta bilen kommer många att välja den. Tar man bort biljettpriset blir bussen ett verkligt alternativ, och resultatet blir mindre trafik, mindre buller och renare luft.\n\nFör det andra handlar det om rättvisa. För en student eller en arbetssökande kan ett månadskort vara en stor utgift. Gratis resor skulle göra det lättare för alla att ta sig till utbildning, arbete och vård, oavsett inkomst.\n\nKritikerna menar att kommunen inte har råd. Visst kostar det, men biljettintäkterna täcker ofta bara en del av kostnaderna, och samhället sparar på minskat vägslitage och bättre folkhälsa.\n\nJag uppmanar därför politikerna att våga satsa. Gratis kollektivtrafik är en investering i både människor och miljö.\n\nAmira, Borlänge"
+     }
+    }
+   ],
+   "tala": [
+    {
+     "id": "T2-T1",
+     "kind": "berätta",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Berätta om vad du gör på din fritid. Hur ofta gör du det? Varför tycker du om det?",
+     "prompt_en": "Talk about what you do in your free time, how often, and why you enjoy it.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "På min fritid spelar jag fotboll. Jag är med i ett korpenlag här i Västerås, och vi tränar varje tisdag kväll och spelar match på söndagar. Jag har spelat fotboll sedan jag var liten, så det är en stor del av mitt liv. Jag tycker om det av flera anledningar. Först och främst är det bra motion. Jag sitter vid en dator hela dagen på jobbet, så det är skönt att få springa och röra på sig. Dessutom har jag fått många nya vänner i laget. De flesta är svenskar, och när vi fikar efter träningen pratar vi bara svenska. Det har hjälpt mig mycket med språket. När jag inte spelar fotboll läser jag gärna, och på helgerna går jag ofta ut i skogen med min familj. Men fotbollen är nog det jag skulle sakna mest om jag inte kunde göra det längre."
+      }
+     ]
+    },
+    {
+     "id": "T2-T2",
+     "kind": "jämföra",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Jämför att arbeta inomhus med att arbeta utomhus. Ge exempel på yrken. Vad passar dig bäst och varför?",
+     "prompt_en": "Compare working indoors with working outdoors, with examples of jobs. Which suits you best and why?",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är stor skillnad mellan att arbeta inomhus och utomhus. Om man arbetar inomhus, till exempel som kontorist, lärare eller frisör, har man en jämn temperatur hela året och behöver inte tänka på vädret. Man har oftast tillgång till kaffe, toalett och ett varmt lunchrum. Nackdelen kan vara att man sitter still mycket och inte får frisk luft. Den som arbetar utomhus, till exempel som trädgårdsarbetare, brevbärare eller byggarbetare, får mycket motion och ser hur årstiderna förändras. Men det kan vara jobbigt när det är minus tjugo grader eller regnar hela dagen. Man måste ha bra kläder och vara stark. Jag själv har arbetat i en butik i flera år, men nu vill jag hellre jobba utomhus. Jag har börjat på en utbildning till trädgårdsanläggare. Jag älskar att vara i naturen, och jag tycker att det är härligt att se resultatet av mitt arbete när en park blir fin."
+      }
+     ]
+    },
+    {
+     "id": "T2-T3",
+     "kind": "samtal i par",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "En kollega ska gå i pension. Ni har samlat in 1 500 kronor. Diskutera och kom överens om vilken present ni ska köpa och hur ni ska överlämna den.",
+     "prompt_en": "A colleague is retiring and you have collected 1,500 kronor. Agree on a present and how to hand it over.",
+     "model": [
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vi har femtonhundra kronor till Göran. Har du någon idé om vad vi kan köpa?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Han pratar ju hela tiden om sin trädgård. Kanske ett presentkort på en plantskola?"
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är en bra idé, men ett presentkort känns lite opersonligt. Vad tycker du om att köpa ett fint äppelträd i stället?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ett träd är personligt, det håller jag med om. Men tänk om han redan har för många träd? Då blir det svårt för honom."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Sant. Vi kanske kan kombinera? Ett presentkort på tusen kronor och en bok om trädgårdsodling."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, det gillar jag. Då har vi femhundra kronor kvar. Vi kan köpa tårta till fikat på hans sista dag."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Perfekt. Och vem ska hålla talet? Jag blir så nervös när jag ska prata inför många."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag kan hålla talet om du skriver kortet. Du skriver så fint."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det gör jag gärna. Ska vi be alla skriva en hälsning i kortet också?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, det blir bra. Då är vi överens: presentkort, en bok, tårta, jag håller tal och du fixar kortet."
+      }
+     ]
+    },
+    {
+     "id": "T2-T4",
+     "kind": "argumentera",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Någon föreslår att alla vuxna som flyttar till Sverige ska erbjudas en gratis simkurs. Vad tycker du om förslaget? Ge argument.",
+     "prompt_en": "Someone proposes that all adults who move to Sweden be offered a free swimming course. What do you think? Give arguments.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag tycker att det är ett mycket bra förslag. Sverige är ett land med tusentals sjöar och en lång kust, och på sommaren badar nästan alla. Men många som kommer från andra länder har aldrig fått lära sig simma. Det kan vara farligt, både för dem själva och för deras barn. Om man kan simma blir man tryggare vid vattnet, och man kan också hjälpa någon annan som har det svårt. Ett annat argument är att simkursen är ett sätt att delta i det svenska samhället. Man kan följa med sina barn till badet, åka på utflykt med kollegerna och kanske träffa nya vänner på kursen. Visst kostar det pengar för kommunen, men det är billigare än en olycka. Kanske kan man ha särskilda tider för kvinnor och för män, så att fler vågar komma. Därför tycker jag att alla kommuner borde erbjuda sådana kurser."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SFID-T3",
+   "title": "Övningsprov 3",
+   "lasa": [
+    {
+     "id": "T3-L1",
+     "title": "Information på vuxenutbildningen",
+     "genre": "korta meddelanden",
+     "text": "A. DATORKURS FÖR NYBÖRJARE\nVill du bli säkrare på att använda datorn? Vi går igenom e-post, att söka information och att fylla i formulär på nätet. Kursen är gratis för alla elever på skolan. Anmälan görs i receptionen senast fredag. Max tolv deltagare.\n\nB. STUDIE- OCH YRKESVÄGLEDNING\nFunderar du på vad du ska göra efter sfi? Vår studie- och yrkesvägledare har öppen mottagning varje måndag kl. 13–15 i rum 214. Du behöver inte boka tid. Vill du ha ett längre samtal kan du boka tid via skolans webbplats.\n\nC. ÄNDRAT SCHEMA\nObservera! Från vecka 12 börjar kvällsgruppen i kurs D klockan 17.30 i stället för 18.00. Lektionen slutar som vanligt klockan 20.30.\n\nD. BOKCIRKEL\nTycker du om att läsa? Följ med i vår bokcirkel! Vi läser lättlästa romaner på svenska och träffas varannan onsdag för att prata om boken. Böckerna lånar du gratis på skolans bibliotek.",
+     "items": [
+      {
+       "id": "T3-L1-Q1",
+       "type": "mcq3",
+       "stem": "Vad måste man göra för att gå datorkursen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Betala en avgift i förväg"
+        },
+        {
+         "key": "B",
+         "text": "Ha en egen dator med sig"
+        },
+        {
+         "key": "C",
+         "text": "Anmäla sig i receptionen"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Registration is at reception by Friday; the course is free.",
+       "evidence": "Anmälan görs i receptionen senast fredag.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L1-Q2",
+       "type": "mcq3",
+       "stem": "Vad gäller för ett kort besök hos studie- och yrkesvägledaren på måndagar?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Man måste ha slutat sfi först"
+        },
+        {
+         "key": "B",
+         "text": "Man måste boka tid på webbplatsen"
+        },
+        {
+         "key": "C",
+         "text": "Man kan komma utan att boka tid"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Monday drop-in needs no booking; longer talks are booked online.",
+       "evidence": "Du behöver inte boka tid.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L1-Q3",
+       "type": "mcq3",
+       "stem": "Vad ändras för kvällsgruppen från vecka 12?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Lektionen börjar en halvtimme tidigare"
+        },
+        {
+         "key": "B",
+         "text": "Lektionen slutar en halvtimme senare"
+        },
+        {
+         "key": "C",
+         "text": "Lektionen flyttas till ett annat rum"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Start moves from 18.00 to 17.30; the end time stays 20.30.",
+       "evidence": "börjar kvällsgruppen i kurs D klockan 17.30 i stället för 18.00",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L1-Q4",
+       "type": "mcq3",
+       "stem": "Hur får deltagarna i bokcirkeln sina böcker?",
+       "options": [
+        {
+         "key": "A",
+         "text": "De laddar ner dem från skolans webbplats"
+        },
+        {
+         "key": "B",
+         "text": "De lånar dem gratis på skolans bibliotek"
+        },
+        {
+         "key": "C",
+         "text": "De köper dem billigt i receptionen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Books are borrowed free from the school library.",
+       "evidence": "Böckerna lånar du gratis på skolans bibliotek.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T3-L2",
+     "title": "Välkommen till ditt nya jobb",
+     "genre": "mejl",
+     "text": "Ämne: Välkommen till Lagerhuset – information inför måndag\n\nHej Tarek!\n\nVad roligt att du ska börja hos oss på måndag. Här kommer lite praktisk information inför din första dag.\n\nKom till huvudentrén klockan 7.45. Där möter jag dig och visar dig runt. Ta med id-handling och ditt bankkontonummer, så att vi kan registrera dig i lönesystemet.\n\nArbetskläder och skyddsskor får du av oss. Om du har en särskild skostorlek får du gärna mejla mig den redan nu, så att skorna finns på plats.\n\nUnder de första två veckorna arbetar du tillsammans med din handledare Lena, som har jobbat här i femton år. Hon visar dig hur scannrarna fungerar och går igenom våra säkerhetsregler. Du får inte köra truck förrän du har gått vår truckutbildning, som är planerad till vecka tre.\n\nLunchen är klockan 11.30–12.00. Det finns mikrovågsugnar och kylskåp i personalrummet, men ingen restaurang i närheten, så ta med egen mat.\n\nHör av dig om du har frågor!\n\nHälsningar\nSofia Nordin, personalansvarig",
+     "items": [
+      {
+       "id": "T3-L2-Q1",
+       "type": "mcq3",
+       "stem": "Vad ska Tarek ta med sig på första dagen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Id-handling och bankkontonummer"
+        },
+        {
+         "key": "B",
+         "text": "Ett intyg från sin truckutbildning"
+        },
+        {
+         "key": "C",
+         "text": "Egna arbetskläder och skor"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "He needs ID and his bank account number for payroll.",
+       "evidence": "Ta med id-handling och ditt bankkontonummer",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L2-Q2",
+       "type": "mcq3",
+       "stem": "Varför ska Tarek mejla sin skostorlek?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Så att skyddsskorna finns klara när han börjar"
+        },
+        {
+         "key": "B",
+         "text": "Så att Lena vet vilka skor hon ska låna ut till honom"
+        },
+        {
+         "key": "C",
+         "text": "Så att han kan köpa egna skor med rabatt"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "So that the safety shoes are ready for him.",
+       "evidence": "så att skorna finns på plats",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L2-Q3",
+       "type": "mcq3",
+       "stem": "När får Tarek börja köra truck?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Efter femton dagars arbete"
+        },
+        {
+         "key": "B",
+         "text": "Redan första dagen med Lena"
+        },
+        {
+         "key": "C",
+         "text": "Efter truckutbildningen vecka tre"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "He may not drive a forklift until after the training planned for week three.",
+       "evidence": "Du får inte köra truck förrän du har gått vår truckutbildning",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T3-L3",
+     "title": "Skärmarna stjäl vår sömn",
+     "genre": "tidningsartikel",
+     "text": "Skärmarna stjäl vår sömn\n\nKlockan är elva på kvällen. Lampan är släckt, men ansiktet lyses upp av ett blått sken. ”Bara en video till”, tänker många – och plötsligt är klockan ett.\n\nSömnforskare varnar för att mobilen i sängen gör att många sover för lite. Det handlar inte bara om tiden man förlorar. Ljuset från skärmen kan också göra att kroppen tror att det fortfarande är dag, vilket gör det svårare att somna.\n\n– Men det största problemet är egentligen inte ljuset, utan att innehållet håller oss vakna, säger Annika Ström, som är sömnrådgivare. Man blir arg av en kommentar eller nyfiken på nästa avsnitt. Då är hjärnan i full aktivitet när den borde varva ner.\n\nDen som sover för lite under en längre tid får svårare att koncentrera sig och blir lättare irriterad. Många känner sig också mer nedstämda.\n\nAnnika Ström ger några enkla råd. Lägg undan mobilen en timme innan du ska sova, och ladda den gärna i ett annat rum. Köp en vanlig väckarklocka, så att du inte behöver telefonen på morgonen. Och försök gå och lägga dig ungefär samma tid varje kväll, även på helgerna.\n\n– Det låter kanske tråkigt, men efter en vecka brukar de flesta märka att de vaknar piggare, säger hon.",
+     "items": [
+      {
+       "id": "T3-L3-Q1",
+       "type": "mcq3",
+       "stem": "Vad är det största problemet med mobilen på kvällen enligt Annika Ström?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att ljuset från skärmen är för starkt"
+        },
+        {
+         "key": "B",
+         "text": "Att mobilen tar för mycket plats i sängen"
+        },
+        {
+         "key": "C",
+         "text": "Att innehållet håller hjärnan aktiv"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "She says the content, not the light, is the biggest problem.",
+       "evidence": "det största problemet är egentligen inte ljuset, utan att innehållet håller oss vakna",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L3-Q2",
+       "type": "mcq3",
+       "stem": "Vad kan hända om man sover för lite under en längre tid?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Man får lättare att somna på dagen"
+        },
+        {
+         "key": "B",
+         "text": "Man behöver mindre mat än vanligt"
+        },
+        {
+         "key": "C",
+         "text": "Man får svårare att koncentrera sig"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Long-term lack of sleep makes it harder to concentrate.",
+       "evidence": "får svårare att koncentrera sig",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L3-Q3",
+       "type": "mcq3",
+       "stem": "Varför ska man köpa en vanlig väckarklocka?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Så att man inte behöver mobilen på morgonen"
+        },
+        {
+         "key": "B",
+         "text": "Så att man vaknar tidigare än vanligt"
+        },
+        {
+         "key": "C",
+         "text": "Så att man kan ladda mobilen i sängen"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Then you don't need the phone in the morning.",
+       "evidence": "så att du inte behöver telefonen på morgonen",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L3-Q4",
+       "type": "mcq3",
+       "stem": "Vad säger Annika Ström om resultatet av hennes råd?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Det tar flera månader innan man märker något"
+        },
+        {
+         "key": "B",
+         "text": "De flesta vaknar piggare efter en vecka"
+        },
+        {
+         "key": "C",
+         "text": "De flesta tycker att råden är omöjliga"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Most people wake up more refreshed after a week.",
+       "evidence": "efter en vecka brukar de flesta märka att de vaknar piggare",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T3-L4",
+     "title": "Svenskan satt i händerna",
+     "genre": "krönika",
+     "text": "Svenskan satt i händerna\n\nNär jag kom till Sverige trodde jag att jag skulle lära mig svenska i klassrummet. Jag gick till sfi varje dag, gjorde mina läxor och fick bra resultat på proven. Men när jag skulle prata med en svensk i affären frös jag. Orden fanns i huvudet men ville inte komma ut.\n\nDet var min granne Birgitta som förändrade allt. Hon var med i en förening som lagade gamla cyklar och skänkte dem till barn som inte hade någon. ”Kom med på lördag”, sa hon. ”Du behöver inte kunna något om cyklar.”\n\nJag kunde faktiskt ingenting om cyklar. Men varje lördag stod jag där i verkstaden med smutsiga händer och lyssnade. Jag lärde mig ord som ”ekrar”, ”växelvajer” och ”punktering” – ord som inte fanns i någon av mina läroböcker. Viktigare var att ingen brydde sig om att jag ibland sa fel. Vi hade ett gemensamt mål: att cykeln skulle bli klar.\n\nEfter ett halvår märkte jag att jag inte längre översatte i huvudet. Jag skämtade, frågade och till och med grälade lite om hur man bäst justerar en broms.\n\nKlassrummet gav mig grammatiken. Men det var verkstaden som gav mig modet att använda den. Därför säger jag till alla som lär sig ett nytt språk: hitta något du vill göra tillsammans med andra. Språket kommer på köpet.\n\nNasrin Rahimi",
+     "items": [
+      {
+       "id": "T3-L4-Q1",
+       "type": "mcq3",
+       "stem": "Vilket problem hade Nasrin trots bra resultat på sfi?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hon förstod inte grammatiken"
+        },
+        {
+         "key": "B",
+         "text": "Hon hade svårt att läsa böcker"
+        },
+        {
+         "key": "C",
+         "text": "Hon vågade inte prata med svenskar"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "She knew the words but froze when speaking.",
+       "evidence": "Men när jag skulle prata med en svensk i affären frös jag.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L4-Q2",
+       "type": "mcq3",
+       "stem": "Vad gjorde föreningen som Birgitta var med i?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Den lagade cyklar och gav dem till barn"
+        },
+        {
+         "key": "B",
+         "text": "Den lärde ut svenska till nyanlända"
+        },
+        {
+         "key": "C",
+         "text": "Den sålde begagnade cyklar billigt"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "It repaired old bikes and donated them to children without one.",
+       "evidence": "lagade gamla cyklar och skänkte dem till barn som inte hade någon",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L4-Q3",
+       "type": "mcq3",
+       "stem": "Varför kändes det lättare att prata i verkstaden?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hon fick betalt för att vara där"
+        },
+        {
+         "key": "B",
+         "text": "Ingen brydde sig om att hon sa fel ibland"
+        },
+        {
+         "key": "C",
+         "text": "Alla i verkstaden talade hennes eget modersmål"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Nobody minded her mistakes; they shared a common goal.",
+       "evidence": "ingen brydde sig om att jag ibland sa fel",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T3-L4-Q4",
+       "type": "mcq3",
+       "stem": "Vad är Nasrins råd till den som lär sig ett nytt språk?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Gör något tillsammans med andra"
+        },
+        {
+         "key": "B",
+         "text": "Läs fler läroböcker på kvällarna"
+        },
+        {
+         "key": "C",
+         "text": "Börja i en förening för cyklister"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "She advises finding an activity to do together with others.",
+       "evidence": "hitta något du vill göra tillsammans med andra",
+       "evidence_in": "text"
+      }
+     ]
+    }
+   ],
+   "hora": [
+    {
+     "id": "T3-H1",
+     "title": "Meddelande från skolan",
+     "setting": "Telefonsvarare",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Lärare",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Hej, det här är Karin Lund, klassföreståndare i 4B. Jag vill påminna om utflykten till naturreservatet på fredag. Vi åker buss från skolan klockan halv nio och är tillbaka ungefär klockan två. Barnen behöver inte ta med matsäck, för skolan bjuder på lunch, men de ska ha med sig en vattenflaska och kläder efter väder. Om ditt barn har någon allergi som jag inte vet om, ring skolans expedition senast på onsdag. Tack!"
+      }
+     ],
+     "transcript": "Lärare: Hej, det här är Karin Lund, klassföreståndare i 4B. Jag vill påminna om utflykten till naturreservatet på fredag. Vi åker buss från skolan klockan halv nio och är tillbaka ungefär klockan två. Barnen behöver inte ta med matsäck, för skolan bjuder på lunch, men de ska ha med sig en vattenflaska och kläder efter väder. Om ditt barn har någon allergi som jag inte vet om, ring skolans expedition senast på onsdag. Tack!",
+     "items": [
+      {
+       "id": "T3-H1-Q1",
+       "type": "mcq3",
+       "stem": "Vad behöver barnen inte ta med sig till utflykten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Vattenflaska"
+        },
+        {
+         "key": "B",
+         "text": "Matsäck"
+        },
+        {
+         "key": "C",
+         "text": "Kläder efter väder"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The school provides lunch, so no packed lunch is needed.",
+       "evidence": "Barnen behöver inte ta med matsäck, för skolan bjuder på lunch",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H1-Q2",
+       "type": "mcq3",
+       "stem": "Varför ska föräldrar ringa expeditionen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Om barnet av någon anledning inte kan följa med på utflykten"
+        },
+        {
+         "key": "B",
+         "text": "Om de vill följa med som extra vuxna"
+        },
+        {
+         "key": "C",
+         "text": "Om barnet har en allergi som läraren inte känner till"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Parents should call about any allergy the teacher doesn't know of.",
+       "evidence": "Om ditt barn har någon allergi som jag inte vet om",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T3-H2",
+     "title": "På apoteket",
+     "setting": "Samtal vid disken",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Farmaceut",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Hej, vad kan jag hjälpa till med?"
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hej. Jag har ett recept på antibiotika från läkaren. Jag vill hämta ut det."
+      },
+      {
+       "speaker": "Farmaceut",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Då behöver jag se din legitimation. ... Tack. Ja, här är det. Du ska ta en tablett tre gånger om dagen i sju dagar."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ska jag ta dem med mat?"
+      },
+      {
+       "speaker": "Farmaceut",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Det spelar ingen roll, men drick inte mjölk samtidigt, för då tar kroppen inte upp medicinen lika bra. Vänta gärna två timmar."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Okej. Och om jag känner mig bättre efter tre dagar, kan jag sluta då?"
+      },
+      {
+       "speaker": "Farmaceut",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Nej, det är viktigt att du tar alla tabletterna, även om du mår bättre. Annars kan infektionen komma tillbaka."
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag förstår. Vad kostar det?"
+      },
+      {
+       "speaker": "Farmaceut",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Det blir 145 kronor. Vill du ha en påse?"
+      },
+      {
+       "speaker": "Kund",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Nej tack, det behövs inte."
+      }
+     ],
+     "transcript": "Farmaceut: Hej, vad kan jag hjälpa till med?\nKund: Hej. Jag har ett recept på antibiotika från läkaren. Jag vill hämta ut det.\nFarmaceut: Då behöver jag se din legitimation. ... Tack. Ja, här är det. Du ska ta en tablett tre gånger om dagen i sju dagar.\nKund: Ska jag ta dem med mat?\nFarmaceut: Det spelar ingen roll, men drick inte mjölk samtidigt, för då tar kroppen inte upp medicinen lika bra. Vänta gärna två timmar.\nKund: Okej. Och om jag känner mig bättre efter tre dagar, kan jag sluta då?\nFarmaceut: Nej, det är viktigt att du tar alla tabletterna, även om du mår bättre. Annars kan infektionen komma tillbaka.\nKund: Jag förstår. Vad kostar det?\nFarmaceut: Det blir 145 kronor. Vill du ha en påse?\nKund: Nej tack, det behövs inte.",
+     "items": [
+      {
+       "id": "T3-H2-Q1",
+       "type": "mcq3",
+       "stem": "Hur länge ska mannen ta medicinen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "I två veckor"
+        },
+        {
+         "key": "B",
+         "text": "I tre dagar"
+        },
+        {
+         "key": "C",
+         "text": "I sju dagar"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "One tablet three times a day for seven days.",
+       "evidence": "Du ska ta en tablett tre gånger om dagen i sju dagar.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H2-Q2",
+       "type": "mcq3",
+       "stem": "Vad ska mannen undvika när han tar tabletterna?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att dricka mjölk samtidigt"
+        },
+        {
+         "key": "B",
+         "text": "Att äta mat samtidigt"
+        },
+        {
+         "key": "C",
+         "text": "Att ta dem på kvällen"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Milk reduces how well the body absorbs the medicine.",
+       "evidence": "drick inte mjölk samtidigt",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H2-Q3",
+       "type": "mcq3",
+       "stem": "Varför ska mannen ta alla tabletterna?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Annars kan infektionen komma tillbaka"
+        },
+        {
+         "key": "B",
+         "text": "Annars blir han trött och yr"
+        },
+        {
+         "key": "C",
+         "text": "Annars måste han betala igen"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Stopping early can let the infection return.",
+       "evidence": "Annars kan infektionen komma tillbaka.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T3-H3",
+     "title": "Lokala nyheter",
+     "setting": "Lokalradio",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Nyhetsuppläsare",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Lokala nyheter. Från och med måndag stängs Storbron av för biltrafik i tre veckor, medan den repareras. Bussarna kör i stället via Västra vägen, vilket gör att resan tar ungefär tio minuter längre. Gående och cyklister kan fortfarande använda bron. Kommunen planerar att bygga ett nytt kulturhus i stadsparken, och nu vill man veta vad invånarna tycker. Fram till den sista maj kan man lämna synpunkter på kommunens webbplats eller på biblioteket. Och så till sist: konserten med stadens ungdomsorkester på lördag är slutsåld, men den sänds direkt här i radion klockan sju."
+      }
+     ],
+     "transcript": "Nyhetsuppläsare: Lokala nyheter. Från och med måndag stängs Storbron av för biltrafik i tre veckor, medan den repareras. Bussarna kör i stället via Västra vägen, vilket gör att resan tar ungefär tio minuter längre. Gående och cyklister kan fortfarande använda bron. Kommunen planerar att bygga ett nytt kulturhus i stadsparken, och nu vill man veta vad invånarna tycker. Fram till den sista maj kan man lämna synpunkter på kommunens webbplats eller på biblioteket. Och så till sist: konserten med stadens ungdomsorkester på lördag är slutsåld, men den sänds direkt här i radion klockan sju.",
+     "items": [
+      {
+       "id": "T3-H3-Q1",
+       "type": "mcq3",
+       "stem": "Vilka får fortfarande använda Storbron?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Alla utom lastbilar"
+        },
+        {
+         "key": "B",
+         "text": "Gående och cyklister"
+        },
+        {
+         "key": "C",
+         "text": "Bussar och taxibilar"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Pedestrians and cyclists may still use the bridge.",
+       "evidence": "Gående och cyklister kan fortfarande använda bron.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H3-Q2",
+       "type": "mcq3",
+       "stem": "Vad vill kommunen veta om kulturhuset?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Vem som vill arbeta i huset"
+        },
+        {
+         "key": "B",
+         "text": "Hur mycket invånarna vill betala"
+        },
+        {
+         "key": "C",
+         "text": "Vad invånarna tycker om planerna"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "The municipality wants residents' views.",
+       "evidence": "nu vill man veta vad invånarna tycker",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H3-Q3",
+       "type": "mcq3",
+       "stem": "Hur kan man höra ungdomsorkesterns konsert?",
+       "options": [
+        {
+         "key": "A",
+         "text": "På bibliotekets webbplats"
+        },
+        {
+         "key": "B",
+         "text": "Genom att köpa biljett på lördag"
+        },
+        {
+         "key": "C",
+         "text": "I radion klockan sju"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "The concert is sold out but broadcast live on the radio at seven.",
+       "evidence": "den sänds direkt här i radion klockan sju",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T3-H4",
+     "title": "Laga i stället för att slänga",
+     "setting": "Radioreportage",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vi är i en liten verkstad i Gävle där Mehmet Aydin driver företaget Lagat. Här kan man lämna in trasiga kläder, väskor och skor. Mehmet, varför startade du företaget?"
+      },
+      {
+       "speaker": "Mehmet",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag är skräddare från början. När jag kom hit såg jag hur mycket bra kläder folk slänger bara för att en söm har gått upp eller en dragkedja har gått sönder. Det gjorde mig nästan arg."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vilka är dina kunder?"
+      },
+      {
+       "speaker": "Mehmet",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det är alla möjliga. Men jag märker att det har kommit fler unga de senaste åren. De vill tänka på miljön, och de har ofta köpt dyra jackor som de vill ha kvar länge."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vad är det vanligaste du lagar?"
+      },
+      {
+       "speaker": "Mehmet",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Dragkedjor, utan tvekan. Kanske fem eller sex om dagen. Sedan kommer jeans som ska läggas upp."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Går det att leva på att laga saker?"
+      },
+      {
+       "speaker": "Mehmet",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, men det är inte lätt. Mitt arbete tar tid, och kunderna tycker ibland att det är dyrt. Därför har jag också börjat hålla kurser, där folk får lära sig att laga själva. Det tycker jag är roligt."
+      }
+     ],
+     "transcript": "Reporter: Vi är i en liten verkstad i Gävle där Mehmet Aydin driver företaget Lagat. Här kan man lämna in trasiga kläder, väskor och skor. Mehmet, varför startade du företaget?\nMehmet: Jag är skräddare från början. När jag kom hit såg jag hur mycket bra kläder folk slänger bara för att en söm har gått upp eller en dragkedja har gått sönder. Det gjorde mig nästan arg.\nReporter: Vilka är dina kunder?\nMehmet: Det är alla möjliga. Men jag märker att det har kommit fler unga de senaste åren. De vill tänka på miljön, och de har ofta köpt dyra jackor som de vill ha kvar länge.\nReporter: Vad är det vanligaste du lagar?\nMehmet: Dragkedjor, utan tvekan. Kanske fem eller sex om dagen. Sedan kommer jeans som ska läggas upp.\nReporter: Går det att leva på att laga saker?\nMehmet: Ja, men det är inte lätt. Mitt arbete tar tid, och kunderna tycker ibland att det är dyrt. Därför har jag också börjat hålla kurser, där folk får lära sig att laga själva. Det tycker jag är roligt.",
+     "items": [
+      {
+       "id": "T3-H4-Q1",
+       "type": "mcq3",
+       "stem": "Varför startade Mehmet sitt företag?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han tyckte att folk slängde kläder i onödan"
+        },
+        {
+         "key": "B",
+         "text": "Han hade inte hittat något annat arbete som skräddare"
+        },
+        {
+         "key": "C",
+         "text": "Han ville sälja nya kläder billigt"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "He was upset that people throw away good clothes over small faults.",
+       "evidence": "jag hur mycket bra kläder folk slänger",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H4-Q2",
+       "type": "mcq3",
+       "stem": "Vilka kunder har blivit fler de senaste åren?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Äldre som inte kan sy själva"
+        },
+        {
+         "key": "B",
+         "text": "Unga som tänker på miljön"
+        },
+        {
+         "key": "C",
+         "text": "Företag med många anställda"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "More young customers who care about the environment.",
+       "evidence": "det har kommit fler unga de senaste åren",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H4-Q3",
+       "type": "mcq3",
+       "stem": "Vad lagar Mehmet oftast?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Skor"
+        },
+        {
+         "key": "B",
+         "text": "Dragkedjor"
+        },
+        {
+         "key": "C",
+         "text": "Jeans"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Zips are the most common repair.",
+       "evidence": "Dragkedjor, utan tvekan.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H4-Q4",
+       "type": "mcq3",
+       "stem": "Vad har Mehmet börjat med för att kunna leva på sitt arbete?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han har höjt sina priser kraftigt"
+        },
+        {
+         "key": "B",
+         "text": "Han säljer begagnade jackor"
+        },
+        {
+         "key": "C",
+         "text": "Han håller kurser i att laga själv"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "He now runs courses where people learn to repair things themselves.",
+       "evidence": "jag också börjat hålla kurser",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T3-H5",
+     "title": "Semesterplaner",
+     "setting": "Två vänner pratar",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Lina",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vad ska du göra i sommar? Ska du resa hem till Chile?"
+      },
+      {
+       "speaker": "Diego",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Nej, inte i år. Flygbiljetterna är för dyra. Jag tänkte upptäcka Sverige i stället. Jag har bott här i sex år men har knappt sett något utanför Stockholm."
+      },
+      {
+       "speaker": "Lina",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vad roligt! Vart vill du åka?"
+      },
+      {
+       "speaker": "Diego",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag funderar på Höga kusten. Jag har sett bilder på klipporna och havet."
+      },
+      {
+       "speaker": "Lina",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är jättevackert. Men du behöver bil, annars blir det svårt att ta sig runt."
+      },
+      {
+       "speaker": "Diego",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag har inget körkort. Kan man inte cykla?"
+      },
+      {
+       "speaker": "Lina",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det kan man, men det är mycket backar. Du kan ju följa med oss! Vi hyr en stuga där i juli och har en ledig säng."
+      },
+      {
+       "speaker": "Diego",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Menar du allvar? Då betalar jag för maten och bensinen."
+      },
+      {
+       "speaker": "Lina",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är en deal. Jag frågar Erik i kväll, men jag är säker på att han säger ja."
+      }
+     ],
+     "transcript": "Lina: Vad ska du göra i sommar? Ska du resa hem till Chile?\nDiego: Nej, inte i år. Flygbiljetterna är för dyra. Jag tänkte upptäcka Sverige i stället. Jag har bott här i sex år men har knappt sett något utanför Stockholm.\nLina: Vad roligt! Vart vill du åka?\nDiego: Jag funderar på Höga kusten. Jag har sett bilder på klipporna och havet.\nLina: Det är jättevackert. Men du behöver bil, annars blir det svårt att ta sig runt.\nDiego: Jag har inget körkort. Kan man inte cykla?\nLina: Det kan man, men det är mycket backar. Du kan ju följa med oss! Vi hyr en stuga där i juli och har en ledig säng.\nDiego: Menar du allvar? Då betalar jag för maten och bensinen.\nLina: Det är en deal. Jag frågar Erik i kväll, men jag är säker på att han säger ja.",
+     "items": [
+      {
+       "id": "T3-H5-Q1",
+       "type": "mcq3",
+       "stem": "Varför reser Diego inte till Chile i sommar?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han måste arbeta hela sommaren"
+        },
+        {
+         "key": "B",
+         "text": "Hans familj kommer till Sverige"
+        },
+        {
+         "key": "C",
+         "text": "Biljetterna kostar för mycket"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "The flights are too expensive.",
+       "evidence": "Flygbiljetterna är för dyra.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H5-Q2",
+       "type": "mcq3",
+       "stem": "Vilket problem har Diego med resan till Höga kusten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han har ingen semester i juli"
+        },
+        {
+         "key": "B",
+         "text": "Han har inget körkort"
+        },
+        {
+         "key": "C",
+         "text": "Han tycker inte om att cykla"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "He has no driving licence, and you need a car there.",
+       "evidence": "Jag har inget körkort.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T3-H5-Q3",
+       "type": "mcq3",
+       "stem": "Vad erbjuder sig Diego att betala?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Maten och bensinen"
+        },
+        {
+         "key": "B",
+         "text": "Hälften av stugan"
+        },
+        {
+         "key": "C",
+         "text": "Hela hyran för stugan"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "He offers to pay for food and petrol.",
+       "evidence": "Då betalar jag för maten och bensinen.",
+       "evidence_in": "transcript"
+      }
+     ]
+    }
+   ],
+   "skriva": [
+    {
+     "id": "T3-S1",
+     "kind": "kort meddelande",
+     "prompt_sv": "Du vill bjuda några vänner på middag hemma hos dig. Skriv ett sms eller ett meddelande i en chatt. Berätta när och varför, vad ni ska äta och be dem svara.",
+     "prompt_en": "Invite some friends to dinner by text message: when and why, what you will eat, and ask them to reply.",
+     "word_range": [
+      40,
+      70
+     ],
+     "models": {
+      "godkand": "Hej alla!\nVill ni komma på middag hos mig på lördag klockan 18? Jag har klarat mitt körkortsprov och vill fira. Jag lagar biryani och min mamma bakar en tårta. Skriv till mig senast torsdag om ni kan komma.\nKramar, Sami",
+      "stark": "Hej på er!\nNu har jag äntligen klarat körkortet, och det vill jag fira med er! Kom på middag hos mig på lördag klockan 18. Jag bjuder på min mammas biryani och hembakad tårta till kaffet. Säg gärna till om någon är vegetarian eller allergisk. Svara senast på torsdag, så att jag vet hur mycket jag ska handla.\nKram, Sami"
+     }
+    },
+    {
+     "id": "T3-S2",
+     "kind": "formellt mejl",
+     "prompt_sv": "En förening i ditt område söker frivilliga som kan hjälpa barn med läxor två kvällar i veckan. Skriv ett mejl där du presenterar dig, berättar varför du vill hjälpa till och när du kan.",
+     "prompt_en": "A local association seeks volunteers to help children with homework two evenings a week. Write an e-mail presenting yourself, why you want to help and when you are available.",
+     "word_range": [
+      70,
+      120
+     ],
+     "models": {
+      "godkand": "Ämne: Läxhjälp\n\nHej!\nJag heter Rahel Tesfaye och bor i Tensta. Jag såg er annons om läxhjälp och vill gärna hjälpa till. I mitt hemland arbetade jag som lärare i matematik i sex år. Nu läser jag sfi kurs D. Jag tycker om barn och vill använda min erfarenhet. Jag kan komma på måndagar och onsdagar efter klockan 17. Ni får gärna ringa mig om ni vill träffas.\n\nVänliga hälsningar\nRahel Tesfaye",
+      "stark": "Ämne: Intresseanmälan – frivillig läxhjälpare\n\nHej!\nJag heter Rahel Tesfaye, bor i Tensta och har läst er annons om frivilliga läxhjälpare med stort intresse. I Eritrea arbetade jag som matematiklärare på högstadiet i sex år, och i dag studerar jag svenska på sfi kurs D.\n\nJag skulle gärna vilja hjälpa till av två skäl. Dels saknar jag att undervisa, dels vet jag själv hur viktigt det är att få stöd när man lär sig på ett nytt språk. Jag tror att jag kan vara en förebild för barnen.\n\nJag kan komma på måndagar och onsdagar efter klockan 17. Hör gärna av er om ni vill träffa mig.\n\nMed vänliga hälsningar\nRahel Tesfaye"
+     }
+    },
+    {
+     "id": "T3-S3",
+     "kind": "berättande text",
+     "prompt_sv": "Berätta om en tradition eller en högtid från ditt hemland eller från Sverige. Hur firar man? Vad äter man? Vad betyder högtiden för dig?",
+     "prompt_en": "Describe a tradition or holiday from your home country or Sweden: how it is celebrated, what people eat and what it means to you.",
+     "word_range": [
+      110,
+      170
+     ],
+     "models": {
+      "godkand": "I mitt hemland Etiopien firar vi nyår den 11 september. Högtiden heter Enkutatash. Då har regnperioden tagit slut och det blommar överallt. På morgonen går många till kyrkan. Sedan äter familjen en stor måltid tillsammans. Vi äter injera, ett mjukt bröd, med kyckling och kryddig sås. Barnen sjunger sånger och får små presenter eller pengar. Flickorna har vackra vita klänningar. För mig betyder nyåret att man börjar om. Man glömmer det dåliga och hoppas på ett bättre år. Här i Sverige firar vi fortfarande, men det är inte samma sak eftersom vi är så få. Vi bjuder alltid våra grannar på kaffe och bröd den dagen, och de tycker att det är roligt.",
+      "stark": "Den högtid som betyder mest för mig är Enkutatash, det etiopiska nyåret, som infaller den 11 september. Namnet brukar översättas med ”gåvan av juveler”. Vid den tiden är den långa regnperioden över, och landet täcks av små gula blommor som också har blivit högtidens symbol. Dagen börjar ofta med en gudstjänst, och därefter samlas släkt och vänner kring en riklig måltid. På bordet står injera, ett tunt surdegsbröd, tillsammans med doro wot, en kycklinggryta med starka kryddor. Barnen går runt i grannskapet, sjunger traditionella sånger och får småpengar eller bröd. För mig symboliserar nyåret en möjlighet att börja om och lägga gamla konflikter bakom sig. Sedan vi flyttade till Sverige firar vi i mindre skala, men vi har gjort det till en tradition att bjuda in våra svenska grannar. På så sätt har högtiden fått en ny betydelse: den har blivit en bro mellan mitt gamla och mitt nya hem."
+     }
+    },
+    {
+     "id": "T3-S4",
+     "kind": "argumenterande text",
+     "prompt_sv": "I ditt bostadsområde diskuterar man om det ska vara tillåtet att ha hund eller katt i lägenheterna. Skriv ett inlägg till föreningens tidning där du tar ställning. Ge minst två argument och bemöt ett motargument.",
+     "prompt_en": "Your housing area is discussing whether dogs and cats should be allowed in the flats. Write a post for the association's newsletter: take a position, give two arguments and answer a counter-argument.",
+     "word_range": [
+      130,
+      220
+     ],
+     "models": {
+      "godkand": "Låt oss få ha husdjur!\n\nJag tycker att det ska vara tillåtet att ha hund eller katt i våra lägenheter.\n\nFör det första är djur bra för hälsan. Den som har hund går ut och promenerar flera gånger om dagen. Många äldre som bor ensamma känner sig mindre ensamma med en katt.\n\nFör det andra lär sig barn ta ansvar när de har ett husdjur. De måste ge djuret mat och vatten varje dag.\n\nVissa grannar är rädda för hundar eller har allergi. Det förstår jag. Men vi kan ha regler, till exempel att hundar alltid ska ha koppel i trapphuset och att djur inte får vara i tvättstugan.\n\nMed tydliga regler kan alla trivas i huset, både de som har djur och de som inte har det. Därför röstar jag ja.\n\nGrace, hus C",
+      "stark": "Husdjur gör vårt område bättre\n\nI diskussionen om husdjur i lägenheterna vill jag tydligt ta ställning för ett ja.\n\nMitt första argument handlar om hälsa och gemenskap. En hund tvingar sin ägare ut på promenader i alla väder, och på gården blir hunden ofta en anledning för grannar att stanna och prata. För äldre som bor ensamma kan en katt dessutom vara ett viktigt sällskap.\n\nMitt andra argument gäller barnen. Att ta hand om ett djur lär dem ansvar, omtanke och respekt för andra levande varelser.\n\nJag tar samtidigt oron hos allergiker och hundrädda grannar på allvar. Lösningen är dock inte ett förbud, utan tydliga regler: koppel i trapphus och på gården, inga djur i tvättstugan och skyldighet att plocka upp efter sin hund. Den som inte följer reglerna kan få en varning.\n\nMed sådana regler tror jag att både djurägare och övriga grannar kan trivas. Jag hoppas att årsmötet säger ja.\n\nGrace, hus C"
+     }
+    }
+   ],
+   "tala": [
+    {
+     "id": "T3-T1",
+     "kind": "berätta",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Berätta om din utbildning. Vad har du studerat tidigare? Vad vill du studera i framtiden och varför?",
+     "prompt_en": "Talk about your education: what you have studied and what you want to study in the future, and why.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "I mitt hemland Irak gick jag i skolan i tolv år. Sedan studerade jag kemi på universitetet i Bagdad i fyra år. Efter examen arbetade jag på ett laboratorium som kontrollerade vatten. Jag tyckte mycket om mitt arbete, eftersom jag visste att det var viktigt för människors hälsa. När jag kom till Sverige började jag på sfi. Nu går jag på kurs D, och efter den vill jag läsa svenska på gymnasienivå på komvux. Jag har också skickat mina betyg från universitetet för att få dem bedömda, så att jag vet vad de motsvarar i Sverige. I framtiden vill jag arbeta som laboratorieingenjör igen. Kanske behöver jag läsa några kurser på högskolan först, men det gör inget. Jag tycker om att studera, och jag vet att utbildning är nyckeln till ett bra jobb här. Det tar tid, men jag har tålamod."
+      }
+     ]
+    },
+    {
+     "id": "T3-T2",
+     "kind": "beskriva",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Beskriv en plats där du tycker om att vara. Var ligger den? Hur ser den ut? Varför tycker du om den?",
+     "prompt_en": "Describe a place where you like to be: where it is, what it looks like and why you like it.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Min favoritplats är en liten badplats vid en sjö strax utanför staden där jag bor. Man kan cykla dit på tjugo minuter genom skogen. Vid sjön finns en liten sandstrand, en brygga och några stora stenar där man kan sitta och titta ut över vattnet. På andra sidan sjön ser man bara skog, inga hus alls. På sommaren är det ganska mycket folk där, särskilt barnfamiljer som badar och grillar. Men jag tycker allra bäst om att åka dit tidigt på morgonen på hösten. Då är det helt tyst, och ibland ligger det dimma över vattnet. Jag tar med en termos med te och sitter på bryggan en stund. Det är där jag tänker bäst. Under veckan har jag mycket att göra med jobbet och barnen, så det är skönt att ha en plats där jag kan vara ensam och lugn. Den påminner mig också lite om sjön i byn där jag växte upp."
+      }
+     ]
+    },
+    {
+     "id": "T3-T3",
+     "kind": "samtal i par",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Er klass ska göra ett studiebesök. Ni kan välja mellan en fabrik, ett museum eller riksdagen. Diskutera för- och nackdelar och kom överens om ett förslag.",
+     "prompt_en": "Your class will make a study visit: a factory, a museum or the Riksdag. Discuss pros and cons and agree on a proposal.",
+     "model": [
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Vi ska välja ett studiebesök. Jag tycker att riksdagen låter mest intressant. Vi har ju pratat så mycket om demokrati i samhällskunskapen."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Ja, det vore spännande att se var besluten fattas. Men det kan vara svårt att förstå allt språk där. Politikerna pratar ganska snabbt."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det är sant. Men de har ofta guidade visningar som är anpassade för grupper. Vad tycker du om fabriken då?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Fabriken är bra för dem som vill veta mer om jobb i industrin. Flera i klassen söker ju sådana jobb."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Visst, men alla är inte intresserade av industri. Museet passar kanske fler."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Fast vi har redan varit på stadsmuseet i höstas. Jag tror att något nytt är roligare."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Då är det mellan fabriken och riksdagen. Riksdagen ligger i Stockholm, så resan kostar mer."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Men den är en gång i livet för många. Vi kunde fråga om skolan betalar tåget."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Okej, jag håller med. Vi föreslår riksdagen, med en guidad visning, och fabriken som reserv om resan blir för dyr."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Bra, då är vi överens."
+      }
+     ]
+    },
+    {
+     "id": "T3-T4",
+     "kind": "argumentera",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Vissa skolor använder mest datorer och läsplattor, andra mest tryckta böcker. Vad är bäst för elevernas lärande? Argumentera för din åsikt.",
+     "prompt_en": "Some schools mostly use computers and tablets, others mostly printed books. What is best for learning? Argue your view.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag tycker att tryckta böcker är bättre för lärandet, men att datorer också behövs. Mitt första argument är koncentrationen. När man läser i en bok finns det inga notiser eller spel som stör. Jag märker själv att jag kommer ihåg mer när jag har läst på papper. Mitt andra argument är att många barn redan sitter för mycket framför skärmar på fritiden. Då är det bra om skolan ger en paus. Å andra sidan måste eleverna lära sig att använda datorer, eftersom nästan alla jobb kräver det i dag. Man måste också kunna söka information och vara källkritisk på nätet. Därför tycker jag att skolan ska använda tryckta böcker när eleverna ska läsa och lära sig nya saker, och datorer när de ska skriva texter, söka information eller arbeta med projekt. Det viktigaste är att läraren tänker efter och väljer rätt verktyg för rätt uppgift."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "SFID-T4",
+   "title": "Övningsprov 4",
+   "lasa": [
+    {
+     "id": "T4-L1",
+     "title": "Lappar på arbetsplatsen",
+     "genre": "korta meddelanden",
+     "text": "A. FIKARUMMET\nKära kolleger! Diskmaskinen töms varje morgon av den som har köksveckan – se listan på kylskåpet. Ställ inte smutsiga koppar i diskhon, utan direkt i maskinen. Tack!\n\nB. PARKERING\nPå grund av asfaltering är personalparkeringen stängd tisdag–torsdag nästa vecka. Ni som kommer med bil kan parkera på kundparkeringen vid lastkajen, men endast på de platser som är märkta med gult.\n\nC. BRANDÖVNING\nPå onsdag klockan 10.15 har vi brandövning. När larmet går lämnar alla byggnaden via närmaste nödutgång och samlas vid flaggstången. Använd inte hissen. Övningen beräknas ta 20 minuter.\n\nD. LUNCHFÖRELÄSNING\nTorsdag kl. 12.00 i konferensrummet: företagshälsovården föreläser om hur man undviker ont i ryggen på jobbet. Smörgås och dryck serveras till de första 30 som anmäler sig till Anders.",
+     "items": [
+      {
+       "id": "T4-L1-Q1",
+       "type": "mcq3",
+       "stem": "Vem tömmer diskmaskinen på morgonen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Den kollega som har köksveckan"
+        },
+        {
+         "key": "B",
+         "text": "Den som kommer först till jobbet"
+        },
+        {
+         "key": "C",
+         "text": "Städpersonalen som kommer klockan sex"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The person on kitchen duty that week empties it.",
+       "evidence": "Diskmaskinen töms varje morgon av den som har köksveckan",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L1-Q2",
+       "type": "mcq3",
+       "stem": "Var får bilisterna parkera nästa vecka?",
+       "options": [
+        {
+         "key": "A",
+         "text": "På gulmärkta platser vid lastkajen"
+        },
+        {
+         "key": "B",
+         "text": "På personalparkeringen på måndag och fredag"
+        },
+        {
+         "key": "C",
+         "text": "På gatan utanför huvudentrén"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "They may use the customer car park by the loading dock, only in yellow-marked spaces.",
+       "evidence": "endast på de platser som är märkta med gult",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L1-Q3",
+       "type": "mcq3",
+       "stem": "Vad ska man göra när brandlarmet går?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Gå ut och samlas vid flaggstången"
+        },
+        {
+         "key": "B",
+         "text": "Ta hissen ner till entrén"
+        },
+        {
+         "key": "C",
+         "text": "Stanna kvar vid sin arbetsplats"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Everyone leaves via the nearest exit and gathers at the flagpole.",
+       "evidence": "samlas vid flaggstången",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L1-Q4",
+       "type": "mcq3",
+       "stem": "Vilka får smörgås på lunchföreläsningen?",
+       "options": [
+        {
+         "key": "A",
+         "text": "De som arbetar på lagret"
+        },
+        {
+         "key": "B",
+         "text": "Alla som kommer till konferensrummet"
+        },
+        {
+         "key": "C",
+         "text": "De första 30 som anmäler sig"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Sandwiches go to the first 30 who sign up.",
+       "evidence": "Smörgås och dryck serveras till de första 30 som anmäler sig till Anders.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T4-L2",
+     "title": "Information om renovering",
+     "genre": "brev från hyresvärden",
+     "text": "Till hyresgästerna på Lärkgatan 5\n\nStambyte under hösten\n\nNu är det dags att byta vatten- och avloppsrör i ert hus. Arbetet börjar den 15 september och pågår i cirka sex veckor per lägenhet. Samtidigt renoverar vi badrummen med nytt kakel, ny toalett och nytt handfat.\n\nUnder den tid som badrummet inte går att använda ställer vi upp duschvagnar och toaletter på gården. Hyresgäster som har särskilda behov, till exempel på grund av funktionsnedsättning eller hög ålder, kan få bo i en evakueringslägenhet. Kontakta i så fall vår kundservice före den 1 augusti.\n\nDu kan själv välja färg på kaklet bland tre alternativ. Fyll i den bifogade blanketten och lägg den i brevlådan vid entrén senast den 15 juni. Om vi inte får någon blankett väljer vi vitt kakel.\n\nEfter renoveringen höjs hyran med 450 kronor i månaden. Hyreshöjningen har förhandlats med Hyresgästföreningen.\n\nVi bjuder in till ett informationsmöte i föreningslokalen den 20 maj klockan 18.00. Där kan ni ställa frågor till projektledaren.\n\nMed vänlig hälsning\nFastighets AB Lärkan",
+     "items": [
+      {
+       "id": "T4-L2-Q1",
+       "type": "mcq3",
+       "stem": "Vad kan hyresgäster med särskilda behov få?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Välja kakel bland fler färger"
+        },
+        {
+         "key": "B",
+         "text": "Bo i en annan lägenhet under arbetet"
+        },
+        {
+         "key": "C",
+         "text": "Slippa hyreshöjningen helt"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "They can move to a temporary (evacuation) flat.",
+       "evidence": "kan få bo i en evakueringslägenhet",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L2-Q2",
+       "type": "mcq3",
+       "stem": "Vad händer om man inte lämnar in blanketten?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Renoveringen skjuts upp"
+        },
+        {
+         "key": "B",
+         "text": "Man får inget nytt badrum"
+        },
+        {
+         "key": "C",
+         "text": "Man får vitt kakel"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Without the form, white tiles are chosen.",
+       "evidence": "Om vi inte får någon blankett väljer vi vitt kakel.",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L2-Q3",
+       "type": "mcq3",
+       "stem": "Vem har hyresvärden förhandlat hyreshöjningen med?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hyresgästföreningen"
+        },
+        {
+         "key": "B",
+         "text": "Projektledaren"
+        },
+        {
+         "key": "C",
+         "text": "Kommunens bostadsnämnd"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The rent rise was negotiated with the tenants' union.",
+       "evidence": "Hyreshöjningen har förhandlats med Hyresgästföreningen.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T4-L3",
+     "title": "Grönsaker mitt i stan",
+     "genre": "tidningsartikel",
+     "text": "Grönsaker mitt i stan\n\nMellan höga hyreshus i Rosengård växer squash, bönor och koriander. Det som för tre år sedan var en gräsmatta som ingen använde är i dag en odlingsträdgård med fyrtio pallkragar.\n\n– Allt började med att några av oss saknade att odla, berättar Fatma Demir, som är ordförande i odlingsföreningen. Många här kommer från länder där man alltid hade en trädgård. Att bo i lägenhet utan en enda bit jord kändes konstigt.\n\nFatma och några grannar kontaktade bostadsbolaget, som gick med på att låta dem använda marken. Bolaget betalade virket till pallkragarna, och kommunen bidrog med jord och vatten.\n\nI dag har föreningen över sjuttio medlemmar från femton olika länder. Varje hushåll har en egen pallkrage, men arbetet med att vattna sker gemensamt enligt ett schema.\n\n– Det bästa är inte grönsakerna, utan att vi lär känna varandra, säger Fatma Demir. Förut hälsade man knappt på varandra i trappan. Nu byter vi frön, recept och ibland också hemligheter.\n\nBostadsbolaget är också nöjt. Sedan trädgården kom har klotter och skadegörelse på gården minskat.\n\nIntresset är så stort att det i dag finns en kö på tjugo hushåll. Föreningen hoppas därför kunna utöka odlingen till gården bredvid nästa år.",
+     "items": [
+      {
+       "id": "T4-L3-Q1",
+       "type": "mcq3",
+       "stem": "Varför ville Fatma och grannarna börja odla?",
+       "options": [
+        {
+         "key": "A",
+         "text": "De ville tjäna pengar på grönsaker"
+        },
+        {
+         "key": "B",
+         "text": "De saknade att odla som de gjort förut"
+        },
+        {
+         "key": "C",
+         "text": "Kommunen bad dem göra gården finare"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Several residents missed gardening, as they had in their home countries.",
+       "evidence": "Allt började med att några av oss saknade att odla",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L3-Q2",
+       "type": "mcq3",
+       "stem": "Vad bidrog bostadsbolaget med?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Jord och vatten"
+        },
+        {
+         "key": "B",
+         "text": "Frön och växter"
+        },
+        {
+         "key": "C",
+         "text": "Virke till pallkragarna"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "The housing company paid for the timber; the municipality gave soil and water.",
+       "evidence": "Bolaget betalade virket till pallkragarna",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L3-Q3",
+       "type": "mcq3",
+       "stem": "Vad tycker Fatma är det bästa med trädgården?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att gården har blivit renare"
+        },
+        {
+         "key": "B",
+         "text": "Att familjerna får billiga grönsaker"
+        },
+        {
+         "key": "C",
+         "text": "Att grannarna lär känna varandra"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Getting to know each other is the best part.",
+       "evidence": "Det bästa är inte grönsakerna, utan att vi lär känna varandra",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L3-Q4",
+       "type": "mcq3",
+       "stem": "Vad hoppas föreningen på?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att bostadsbolaget ska bygga ett växthus"
+        },
+        {
+         "key": "B",
+         "text": "Att få utöka odlingen till gården bredvid"
+        },
+        {
+         "key": "C",
+         "text": "Att få fler medlemmar från andra länder"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "They hope to expand to the neighbouring courtyard.",
+       "evidence": "Föreningen hoppas därför kunna utöka odlingen till gården bredvid nästa år.",
+       "evidence_in": "text"
+      }
+     ]
+    },
+    {
+     "id": "T4-L4",
+     "title": "Låt de äldre stanna kvar",
+     "genre": "debattartikel",
+     "text": "Låt de äldre stanna kvar på jobbet\n\nVarje år lämnar tusentals erfarna medarbetare arbetslivet, inte för att de vill, utan för att de känner sig utknuffade. Det är ett slöseri som vårt samhälle inte har råd med.\n\nJag har arbetat som rekryterare i tjugo år och ser samma mönster gång på gång. En sökande över sextio år med lång erfarenhet blir sällan kallad till intervju. Arbetsgivarna säger att de vill ha ”nya idéer” och ”någon som passar in i teamet”. Men vad de egentligen menar är ofta att de vill ha någon yngre.\n\nDet är märkligt, eftersom det råder brist på personal i många branscher. Äldre medarbetare har kunskap som inte står i någon manual. De vet hur man löser problem som har uppstått förut, och de kan lära upp nya kolleger.\n\nSjälvklart orkar inte alla arbeta lika mycket när de blir äldre. Därför måste arbetsgivarna bli bättre på att erbjuda deltid, mindre tunga arbetsuppgifter eller rollen som handledare. Det kostar lite men ger mycket.\n\nMitt förslag är enkelt: varje arbetsplats borde ha en plan för hur äldre medarbetare kan stanna kvar längre. Då vinner både företagen, de anställda och samhället.\n\nEva Lindgren, rekryterare",
+     "items": [
+      {
+       "id": "T4-L4-Q1",
+       "type": "mcq3",
+       "stem": "Vad menar arbetsgivarna ofta, enligt Eva Lindgren, när de vill ha \"nya idéer\"?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att de vill ha någon med högre utbildning"
+        },
+        {
+         "key": "B",
+         "text": "Att de vill anställa någon yngre"
+        },
+        {
+         "key": "C",
+         "text": "Att de vill ändra hela företaget"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "She says it often means they want someone younger.",
+       "evidence": "vad de egentligen menar är ofta att de vill ha någon yngre",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L4-Q2",
+       "type": "mcq3",
+       "stem": "Varför tycker skribenten att det är märkligt att äldre väljs bort?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Äldre har ofta lägre lön än unga"
+        },
+        {
+         "key": "B",
+         "text": "Många branscher saknar personal"
+        },
+        {
+         "key": "C",
+         "text": "Lagen förbjuder att man väljer bort äldre"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "There is a staff shortage in many sectors.",
+       "evidence": "det råder brist på personal i många branscher",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L4-Q3",
+       "type": "mcq3",
+       "stem": "Vilken fördel med äldre medarbetare tar skribenten upp?",
+       "options": [
+        {
+         "key": "A",
+         "text": "De vill sällan arbeta deltid"
+        },
+        {
+         "key": "B",
+         "text": "De är snabbare på nya tekniska system"
+        },
+        {
+         "key": "C",
+         "text": "De kan lära upp nya kolleger"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "They have practical knowledge and can train new colleagues.",
+       "evidence": "de kan lära upp nya kolleger",
+       "evidence_in": "text"
+      },
+      {
+       "id": "T4-L4-Q4",
+       "type": "mcq3",
+       "stem": "Vad föreslår Eva Lindgren?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att staten betalar äldres löner"
+        },
+        {
+         "key": "B",
+         "text": "Att pensionsåldern sänks för alla yrken"
+        },
+        {
+         "key": "C",
+         "text": "En plan för äldre på varje arbetsplats"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Every workplace should plan how older staff can stay longer.",
+       "evidence": "varje arbetsplats borde ha en plan för hur äldre medarbetare kan stanna kvar längre",
+       "evidence_in": "text"
+      }
+     ]
+    }
+   ],
+   "hora": [
+    {
+     "id": "T4-H1",
+     "title": "Meddelande från en vän",
+     "setting": "Röstmeddelande",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Marcus",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Tjena, det är Marcus! Du, jag har äntligen fått min nya lägenhet, och jag flyttar redan nästa lördag. Skulle du kunna hjälpa mig att bära? Jag har hyrt en flyttbil från klockan nio, och det är tredje våningen utan hiss, så jag behöver alla starka armar jag kan få. Jag bjuder på pizza efteråt, självklart. Ring mig när du hör det här!"
+      }
+     ],
+     "transcript": "Marcus: Tjena, det är Marcus! Du, jag har äntligen fått min nya lägenhet, och jag flyttar redan nästa lördag. Skulle du kunna hjälpa mig att bära? Jag har hyrt en flyttbil från klockan nio, och det är tredje våningen utan hiss, så jag behöver alla starka armar jag kan få. Jag bjuder på pizza efteråt, självklart. Ring mig när du hör det här!",
+     "items": [
+      {
+       "id": "T4-H1-Q1",
+       "type": "mcq3",
+       "stem": "Vad vill Marcus att vännen ska hjälpa till med?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att måla den nya lägenheten"
+        },
+        {
+         "key": "B",
+         "text": "Att köra flyttbilen åt honom"
+        },
+        {
+         "key": "C",
+         "text": "Att bära saker när han flyttar"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "He asks for help carrying things on moving day.",
+       "evidence": "Skulle du kunna hjälpa mig att bära?",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H1-Q2",
+       "type": "mcq3",
+       "stem": "Varför behöver Marcus många som hjälper till?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Flyttbilen måste lämnas tillbaka tidigt"
+        },
+        {
+         "key": "B",
+         "text": "Det finns ingen hiss i huset"
+        },
+        {
+         "key": "C",
+         "text": "Han har väldigt många möbler"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "It is the third floor without a lift.",
+       "evidence": "det är tredje våningen utan hiss",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T4-H2",
+     "title": "Anställningsintervju",
+     "setting": "Intervju på en restaurang",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Chef",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Välkommen, Hamid. Berätta lite om dig själv och din erfarenhet."
+      },
+      {
+       "speaker": "Hamid",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Tack. Jag har arbetat som kock i Afghanistan och i Iran i sammanlagt åtta år. Här i Sverige har jag jobbat extra på en pizzeria i ett år, och jag har gått en kurs i hygien och livsmedelssäkerhet."
+      },
+      {
+       "speaker": "Chef",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Bra. Hos oss lagar vi mycket mat från grunden. Hur fungerar du när det är stressigt?"
+      },
+      {
+       "speaker": "Hamid",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag tycker faktiskt om när det är mycket att göra. Jag försöker planera och förbereda så mycket som möjligt innan gästerna kommer. Då blir det lugnare sedan."
+      },
+      {
+       "speaker": "Chef",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Tjänsten är på 75 procent, och man arbetar varannan helg. Passar det dig?"
+      },
+      {
+       "speaker": "Hamid",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, det passar bra. På vardagarna läser jag svenska på förmiddagen, så kvällar fungerar bäst för mig."
+      },
+      {
+       "speaker": "Chef",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det kan vi lösa. Har du några frågor till mig?"
+      },
+      {
+       "speaker": "Hamid",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, finns det möjlighet att lära sig mer om bakning? Det är något jag gärna vill utvecklas inom."
+      },
+      {
+       "speaker": "Chef",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Absolut. Vår konditor behöver hjälp på morgnarna ibland. Vi hör av oss inom en vecka."
+      }
+     ],
+     "transcript": "Chef: Välkommen, Hamid. Berätta lite om dig själv och din erfarenhet.\nHamid: Tack. Jag har arbetat som kock i Afghanistan och i Iran i sammanlagt åtta år. Här i Sverige har jag jobbat extra på en pizzeria i ett år, och jag har gått en kurs i hygien och livsmedelssäkerhet.\nChef: Bra. Hos oss lagar vi mycket mat från grunden. Hur fungerar du när det är stressigt?\nHamid: Jag tycker faktiskt om när det är mycket att göra. Jag försöker planera och förbereda så mycket som möjligt innan gästerna kommer. Då blir det lugnare sedan.\nChef: Tjänsten är på 75 procent, och man arbetar varannan helg. Passar det dig?\nHamid: Ja, det passar bra. På vardagarna läser jag svenska på förmiddagen, så kvällar fungerar bäst för mig.\nChef: Det kan vi lösa. Har du några frågor till mig?\nHamid: Ja, finns det möjlighet att lära sig mer om bakning? Det är något jag gärna vill utvecklas inom.\nChef: Absolut. Vår konditor behöver hjälp på morgnarna ibland. Vi hör av oss inom en vecka.",
+     "items": [
+      {
+       "id": "T4-H2-Q1",
+       "type": "mcq3",
+       "stem": "Vad har Hamid gjort i Sverige för att förbereda sig för jobbet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Arbetat som kock på en restaurang i åtta år"
+        },
+        {
+         "key": "B",
+         "text": "Gått en kurs i hygien och livsmedelssäkerhet"
+        },
+        {
+         "key": "C",
+         "text": "Gått en kockutbildning på gymnasiet"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "He has worked at a pizzeria and taken a hygiene and food-safety course.",
+       "evidence": "jag har gått en kurs i hygien och livsmedelssäkerhet",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H2-Q2",
+       "type": "mcq3",
+       "stem": "Varför fungerar kvällar bäst för Hamid?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Han har ett annat jobb på dagarna"
+        },
+        {
+         "key": "B",
+         "text": "Han hämtar sina barn på eftermiddagen"
+        },
+        {
+         "key": "C",
+         "text": "Han studerar svenska på förmiddagarna"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "He studies Swedish in the mornings.",
+       "evidence": "På vardagarna läser jag svenska på förmiddagen",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H2-Q3",
+       "type": "mcq3",
+       "stem": "Vad vill Hamid utvecklas inom?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Bakning"
+        },
+        {
+         "key": "B",
+         "text": "Ekonomi"
+        },
+        {
+         "key": "C",
+         "text": "Ledarskap"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "He asks about learning more baking.",
+       "evidence": "finns det möjlighet att lära sig mer om bakning?",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T4-H3",
+     "title": "Välkommen till museet",
+     "setting": "Guide informerar en grupp",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Guide",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Välkomna till Stadsmuseet! Jag heter Birgitta och ska guida er i dag. Visningen tar ungefär en timme. Vi börjar på bottenvåningen, där vi får se hur människor levde här på 1800-talet. Sedan går vi upp till andra våningen och utställningen om industrin. Fotografera gärna, men använd inte blixt, eftersom ljuset kan skada de gamla tygerna. Jackor och väskor kan ni lämna i skåpen bredvid kassan. Det kostar en tiokrona, men ni får tillbaka den när ni tömmer skåpet. Efter visningen är ni välkomna till kaféet, där ni som har biljett får tio procents rabatt."
+      }
+     ],
+     "transcript": "Guide: Välkomna till Stadsmuseet! Jag heter Birgitta och ska guida er i dag. Visningen tar ungefär en timme. Vi börjar på bottenvåningen, där vi får se hur människor levde här på 1800-talet. Sedan går vi upp till andra våningen och utställningen om industrin. Fotografera gärna, men använd inte blixt, eftersom ljuset kan skada de gamla tygerna. Jackor och väskor kan ni lämna i skåpen bredvid kassan. Det kostar en tiokrona, men ni får tillbaka den när ni tömmer skåpet. Efter visningen är ni välkomna till kaféet, där ni som har biljett får tio procents rabatt.",
+     "items": [
+      {
+       "id": "T4-H3-Q1",
+       "type": "mcq3",
+       "stem": "Varför får man inte använda blixt när man fotograferar?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Ljuset kan skada gamla tyger"
+        },
+        {
+         "key": "B",
+         "text": "Andra besökare blir störda"
+        },
+        {
+         "key": "C",
+         "text": "Museet säljer egna bilder i kassan"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "Flash light can damage the old textiles.",
+       "evidence": "eftersom ljuset kan skada de gamla tygerna",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H3-Q2",
+       "type": "mcq3",
+       "stem": "Vad kostar det att använda ett skåp?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Ingenting i slutändan, man får tillbaka myntet"
+        },
+        {
+         "key": "B",
+         "text": "Tio procent av priset för museibiljetten"
+        },
+        {
+         "key": "C",
+         "text": "Tio kronor som man inte får tillbaka efter besöket"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "You put in a ten-krona coin and get it back.",
+       "evidence": "ni får tillbaka den när ni tömmer skåpet",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H3-Q3",
+       "type": "mcq3",
+       "stem": "Vad får besökare med biljett på kaféet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "En guidebok om museet"
+        },
+        {
+         "key": "B",
+         "text": "Tio procents rabatt"
+        },
+        {
+         "key": "C",
+         "text": "En gratis kopp kaffe"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Ticket holders get 10% off at the café.",
+       "evidence": "ni som har biljett får tio procents rabatt",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T4-H4",
+     "title": "Digital hjälp på biblioteket",
+     "setting": "Radioreportage",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Varje tisdag förmiddag fylls biblioteket i Nässjö av seniorer med mobiler och läsplattor. Här får de hjälp av unga volontärer. Ebba, du är sjutton år. Varför är du här?"
+      },
+      {
+       "speaker": "Ebba",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Min mormor ringde mig hela tiden och frågade hur hon skulle göra med sin telefon. Då tänkte jag att det säkert finns många andra som behöver hjälp."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Vad brukar de vilja ha hjälp med?"
+      },
+      {
+       "speaker": "Ebba",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det vanligaste är att betala räkningar och boka tid i vården via appar. Men också att videoringa med barnbarnen. Det är det roligaste, för de blir så glada."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Vi pratar med en av deltagarna. Gunnar, vad har du lärt dig här?"
+      },
+      {
+       "speaker": "Gunnar",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag kan nu skicka bilder till min dotter i Australien. Förut fick jag vänta på brev i flera veckor."
+      },
+      {
+       "speaker": "Reporter",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Ebba, är det något som är svårt?"
+      },
+      {
+       "speaker": "Ebba",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Ja, att inte göra det åt dem. Det går snabbare om jag trycker själv, men då lär de sig ingenting. Jag har lärt mig att ha tålamod."
+      }
+     ],
+     "transcript": "Reporter: Varje tisdag förmiddag fylls biblioteket i Nässjö av seniorer med mobiler och läsplattor. Här får de hjälp av unga volontärer. Ebba, du är sjutton år. Varför är du här?\nEbba: Min mormor ringde mig hela tiden och frågade hur hon skulle göra med sin telefon. Då tänkte jag att det säkert finns många andra som behöver hjälp.\nReporter: Vad brukar de vilja ha hjälp med?\nEbba: Det vanligaste är att betala räkningar och boka tid i vården via appar. Men också att videoringa med barnbarnen. Det är det roligaste, för de blir så glada.\nReporter: Vi pratar med en av deltagarna. Gunnar, vad har du lärt dig här?\nGunnar: Jag kan nu skicka bilder till min dotter i Australien. Förut fick jag vänta på brev i flera veckor.\nReporter: Ebba, är det något som är svårt?\nEbba: Ja, att inte göra det åt dem. Det går snabbare om jag trycker själv, men då lär de sig ingenting. Jag har lärt mig att ha tålamod.",
+     "items": [
+      {
+       "id": "T4-H4-Q1",
+       "type": "mcq3",
+       "stem": "Varför började Ebba som volontär?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hennes skola krävde att hon gjorde praktik på biblioteket"
+        },
+        {
+         "key": "B",
+         "text": "Hennes mormor behövde ofta hjälp med telefonen"
+        },
+        {
+         "key": "C",
+         "text": "Hon fick betalt av biblioteket"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "Her grandmother kept calling for phone help, so she thought others needed help too.",
+       "evidence": "Min mormor ringde mig hela tiden och frågade hur hon skulle göra med sin telefon.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H4-Q2",
+       "type": "mcq3",
+       "stem": "Vad tycker Ebba är roligast att hjälpa till med?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att betala räkningar"
+        },
+        {
+         "key": "B",
+         "text": "Att boka tid i vården"
+        },
+        {
+         "key": "C",
+         "text": "Videosamtal med barnbarnen"
+        }
+       ],
+       "answer": "C",
+       "reason_en": "Helping with video calls to grandchildren is the most fun.",
+       "evidence": "Det är det roligaste, för de blir så glada.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H4-Q3",
+       "type": "mcq3",
+       "stem": "Vad har Gunnar lärt sig?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att skriva brev på datorn"
+        },
+        {
+         "key": "B",
+         "text": "Att skicka bilder till sin dotter"
+        },
+        {
+         "key": "C",
+         "text": "Att boka resor till Australien"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "He can now send photos to his daughter in Australia.",
+       "evidence": "Jag kan nu skicka bilder till min dotter i Australien.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H4-Q4",
+       "type": "mcq3",
+       "stem": "Vad har Ebba lärt sig av arbetet?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Att undervisa i en stor grupp"
+        },
+        {
+         "key": "B",
+         "text": "Att ha tålamod"
+        },
+        {
+         "key": "C",
+         "text": "Att laga trasiga telefoner"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "She has learned patience by not doing it for them.",
+       "evidence": "Jag har lärt mig att ha tålamod.",
+       "evidence_in": "transcript"
+      }
+     ]
+    },
+    {
+     "id": "T4-H5",
+     "title": "Problem i cykelrummet",
+     "setting": "Två grannar pratar",
+     "plays": 2,
+     "turns": [
+      {
+       "speaker": "Sara",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Hej Kenneth! Har du också sett hur fullt det är i cykelrummet?"
+      },
+      {
+       "speaker": "Kenneth",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Ja, jag fick inte ens in min cykel i går. Jag var tvungen att ställa den i hallen."
+      },
+      {
+       "speaker": "Sara",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Jag tror att hälften av cyklarna är gamla och övergivna. Vissa har inte rört sig på flera år."
+      },
+      {
+       "speaker": "Kenneth",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det kan nog stämma. Vad kan vi göra åt det?"
+      },
+      {
+       "speaker": "Sara",
+       "voice": "sv-SE-SofieNeural",
+       "text": "I mitt förra hus satte styrelsen en lapp på alla cyklar. Om ingen hade tagit bort lappen inom en månad, flyttades cykeln till ett förråd."
+      },
+      {
+       "speaker": "Kenneth",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Smart. Men vad händer med cyklarna sedan?"
+      },
+      {
+       "speaker": "Sara",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Om ingen hämtade dem efter tre månader skänktes de till en förening som lagar cyklar."
+      },
+      {
+       "speaker": "Kenneth",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det låter rättvist. Ska vi skriva till styrelsen tillsammans?"
+      },
+      {
+       "speaker": "Sara",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Gärna. Jag skriver ett förslag i kväll och skickar det till dig först."
+      }
+     ],
+     "transcript": "Sara: Hej Kenneth! Har du också sett hur fullt det är i cykelrummet?\nKenneth: Ja, jag fick inte ens in min cykel i går. Jag var tvungen att ställa den i hallen.\nSara: Jag tror att hälften av cyklarna är gamla och övergivna. Vissa har inte rört sig på flera år.\nKenneth: Det kan nog stämma. Vad kan vi göra åt det?\nSara: I mitt förra hus satte styrelsen en lapp på alla cyklar. Om ingen hade tagit bort lappen inom en månad, flyttades cykeln till ett förråd.\nKenneth: Smart. Men vad händer med cyklarna sedan?\nSara: Om ingen hämtade dem efter tre månader skänktes de till en förening som lagar cyklar.\nKenneth: Det låter rättvist. Ska vi skriva till styrelsen tillsammans?\nSara: Gärna. Jag skriver ett förslag i kväll och skickar det till dig först.",
+     "items": [
+      {
+       "id": "T4-H5-Q1",
+       "type": "mcq3",
+       "stem": "Var fick Kenneth ställa sin cykel i går?",
+       "options": [
+        {
+         "key": "A",
+         "text": "I hallen"
+        },
+        {
+         "key": "B",
+         "text": "I förrådet"
+        },
+        {
+         "key": "C",
+         "text": "På gården"
+        }
+       ],
+       "answer": "A",
+       "reason_en": "The bike room was full, so he put it in the hall.",
+       "evidence": "Jag var tvungen att ställa den i hallen.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H5-Q2",
+       "type": "mcq3",
+       "stem": "Vad gjorde styrelsen i Saras förra hus?",
+       "options": [
+        {
+         "key": "A",
+         "text": "Sålde cyklarna på loppis"
+        },
+        {
+         "key": "B",
+         "text": "Satte lappar på cyklarna"
+        },
+        {
+         "key": "C",
+         "text": "Byggde ett nytt cykelrum"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "The board tagged all bikes; untagged ones were moved.",
+       "evidence": "I mitt förra hus satte styrelsen en lapp på alla cyklar.",
+       "evidence_in": "transcript"
+      },
+      {
+       "id": "T4-H5-Q3",
+       "type": "mcq3",
+       "stem": "Vad händer med cyklar som ingen hämtar efter tre månader, enligt Sara?",
+       "options": [
+        {
+         "key": "A",
+         "text": "De säljs till grannarna"
+        },
+        {
+         "key": "B",
+         "text": "De skänks till en förening"
+        },
+        {
+         "key": "C",
+         "text": "De slängs på tippen"
+        }
+       ],
+       "answer": "B",
+       "reason_en": "They were donated to an association that repairs bikes.",
+       "evidence": "skänktes de till en förening som lagar cyklar",
+       "evidence_in": "transcript"
+      }
+     ]
+    }
+   ],
+   "skriva": [
+    {
+     "id": "T4-S1",
+     "kind": "kort meddelande",
+     "prompt_sv": "Du kan inte komma till sfi-lektionen i morgon. Skriv ett meddelande till din lärare. Förklara varför, fråga om läxan och berätta när du kommer tillbaka.",
+     "prompt_en": "You cannot come to your sfi lesson tomorrow. Write to your teacher: explain why, ask about homework and say when you will be back.",
+     "word_range": [
+      40,
+      70
+     ],
+     "models": {
+      "godkand": "Hej Anna!\nJag kan inte komma till lektionen i morgon, för min dotter är sjuk och jag måste vara hemma med henne. Vilken läxa har vi till nästa gång? Kan du skicka den till mig? Jag kommer tillbaka på torsdag.\nHälsningar\nOmid",
+      "stark": "Hej Anna!\nTyvärr kan jag inte komma till lektionen i morgon, eftersom min dotter har feber och jag behöver stanna hemma med henne. Skulle du kunna mejla mig läxan, så att jag inte hamnar efter? Om hon blir frisk räknar jag med att vara tillbaka på torsdag.\nTack på förhand!\nOmid"
+     }
+    },
+    {
+     "id": "T4-S2",
+     "kind": "formellt mejl",
+     "prompt_sv": "Du har sett en annons om en kvällskurs i bokföring för små företag. Skriv ett mejl till kursanordnaren. Presentera dig kort och ställ frågor om pris, tider och vad du behöver kunna innan.",
+     "prompt_en": "You have seen an ad for an evening course in bookkeeping for small businesses. E-mail the organiser: introduce yourself and ask about price, times and prerequisites.",
+     "word_range": [
+      70,
+      120
+     ],
+     "models": {
+      "godkand": "Ämne: Frågor om kursen i bokföring\n\nHej!\nJag heter Mariam Osman. Jag vill starta en liten frisersalong och såg er annons om en kurs i bokföring. Jag har några frågor. Vad kostar kursen? Vilka dagar och tider är lektionerna? Behöver jag kunna något innan, till exempel Excel? Jag läser sfi kurs D nu och har lite erfarenhet av Excel sedan tidigare. Räcker min svenska för kursen?\n\nTack för svaret!\nMariam Osman",
+      "stark": "Ämne: Förfrågan om kvällskursen i bokföring för små företag\n\nHej!\nMitt namn är Mariam Osman, och jag planerar att starta en egen frisersalong under nästa år. Därför blev jag mycket intresserad av er annons om en kvällskurs i bokföring.\n\nJag skulle vilja veta vad kursen kostar och om det går att betala i omgångar. Jag undrar också vilka veckodagar lektionerna äger rum och hur många veckor kursen pågår. Slutligen vill jag fråga om man behöver några förkunskaper. Jag studerar just nu på sfi kurs D och kan grunderna i Excel. Räcker det, eller rekommenderar ni något mer innan kursstart?\n\nTack på förhand för ert svar!\nMed vänliga hälsningar\nMariam Osman"
+     }
+    },
+    {
+     "id": "T4-S3",
+     "kind": "berättande text",
+     "prompt_sv": "Berätta om din första vinter i Sverige eller om en annan stor förändring i ditt liv. Vad var svårt? Vad var roligt eller överraskande? Hur känner du i dag?",
+     "prompt_en": "Tell about your first winter in Sweden or another big change in your life: what was hard, what was fun or surprising, and how you feel today.",
+     "word_range": [
+      110,
+      170
+     ],
+     "models": {
+      "godkand": "Min första vinter i Sverige var mycket svår. Jag kom till Luleå i november, och det var mörkt nästan hela dagen. Solen gick upp sent och ner tidigt. Jag var trött hela tiden och ville bara sova. Det var också väldigt kallt, ibland minus tjugofem grader. Jag hade inga bra kläder i början, men en granne gav mig en tjock jacka och varma stövlar. Det roligaste var snön. Jag hade aldrig sett snö förut. Min son och jag byggde en snögubbe utanför huset, och vi åkte pulka i backen. I dag tycker jag fortfarande att vintern är lång, men jag har lärt mig att klä mig rätt och att gå ut varje dag.",
+      "stark": "Min första vinter i Sverige kommer jag aldrig att glömma. Jag flyttade till Luleå i november, precis när mörkret började ta över. Solen visade sig bara några timmar mitt på dagen, och jag blev både trött och nedstämd. Kylan var också en chock: en morgon i januari visade termometern minus tjugofem grader, och jag fick nästan inte upp ytterdörren. Det som räddade mig var människorna runt omkring. Min granne Britt såg att jag frös i min tunna jacka och kom över med en täckjacka och ett par fodrade stövlar. Hon lärde mig också att man ska klä sig i flera lager. Det mest överraskande var hur vackert allt var. När snön glittrade i månskenet och norrskenet dansade på himlen kändes det som en saga. I dag, fem vintrar senare, längtar jag faktiskt efter den första snön. Jag har lärt mig att vintern inte är något man ska överleva, utan något man kan njuta av."
+     }
+    },
+    {
+     "id": "T4-S4",
+     "kind": "argumenterande text",
+     "prompt_sv": "Vissa tycker att privatpersoner inte borde få använda fyrverkerier på nyårsafton. Skriv en insändare där du tar ställning. Ge minst två argument och bemöt ett motargument.",
+     "prompt_en": "Some think private individuals should not be allowed to use fireworks on New Year's Eve. Write a letter taking a position, with two arguments and a response to a counter-argument.",
+     "word_range": [
+      130,
+      220
+     ],
+     "models": {
+      "godkand": "Förbjud fyrverkerier för privatpersoner\n\nJag tycker att privatpersoner inte ska få skjuta fyrverkerier.\n\nMitt första argument handlar om djuren. Varje nyår blir min hund jätterädd. Han skakar och gömmer sig under sängen i flera timmar. Många vilda djur och hästar blir också stressade.\n\nMitt andra argument är att det är farligt. Varje år skadar sig människor i ögonen och händerna. Det blir också mycket skräp på gatorna dagen efter.\n\nMånga säger att fyrverkerier är en tradition och att det är vackert. Det håller jag med om. Men kommunen kan ordna ett gemensamt fyrverkeri på ett säkert ställe, så att alla kan titta tillsammans.\n\nDet blir både vackrare och säkrare för alla som vill titta. Därför tycker jag att ett förbud är det bästa för både människor och djur.\n\nLinda, Västerås",
+      "stark": "Dags att lämna över fyrverkerierna till proffsen\n\nVarje nyårsnatt upprepas samma scen: smällarna börjar tidigt på kvällen och slutar först framåt morgonen. Jag anser att det är hög tid att förbjuda privatpersoner att skjuta fyrverkerier.\n\nFör det första lider djuren. Min hund skakar och gömmer sig i timmar, och hästägare vittnar om djur som skadar sig i panik. Vilda djur kan inte ens söka skydd.\n\nFör det andra är fyrverkerier i händerna på amatörer en säkerhetsrisk. Varje år skadas människor i ögon och händer, och räddningstjänsten får rycka ut till bränder. Dessutom lämnas gatorna fulla av skräp.\n\nDe som försvarar fyrverkerierna menar att de är en kär tradition. Det förstår jag, och jag vill inte heller avskaffa glädjen. Men ett gemensamt, professionellt fyrverkeri som kommunen arrangerar ger samma upplevelse, med betydligt mindre risker.\n\nLåt oss därför fira det nya året tillsammans – och säkert.\n\nLinda, Västerås"
+     }
+    }
+   ],
+   "tala": [
+    {
+     "id": "T4-T1",
+     "kind": "berätta",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Berätta om en person som har varit viktig i ditt liv. Vem är personen? Vad har hen betytt för dig?",
+     "prompt_en": "Talk about a person who has been important in your life: who they are and what they have meant to you.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-HilleviNeural",
+       "text": "Den person som har betytt mest för mig är min farmor. När jag var liten arbetade båda mina föräldrar mycket, så jag var hos farmor varje dag efter skolan. Hon kunde inte läsa själv, eftersom hon aldrig fick gå i skolan, men hon tyckte att utbildning var det viktigaste av allt. Varje kväll frågade hon vad jag hade lärt mig, och jag fick läsa högt för henne. Hon lärde mig också att laga mat och att alltid hjälpa grannarna om de behövde något. Farmor var en stark kvinna. Hon blev änka tidigt och fick ta hand om fem barn ensam. Ändå var hon nästan alltid glad. När jag flyttade till Sverige var det hon som sa: ”Gå, och kom ihåg att lära dig språket.” Hon dog för två år sedan, och jag kunde tyvärr inte resa hem till begravningen. Men jag tänker på henne varje dag, särskilt när jag sitter med mina läxor."
+      }
+     ]
+    },
+    {
+     "id": "T4-T2",
+     "kind": "jämföra",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Jämför att handla på nätet med att handla i en vanlig butik. Vilka fördelar och nackdelar finns? Hur handlar du helst?",
+     "prompt_en": "Compare shopping online with shopping in a physical store: pros, cons and your own preference.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Att handla på nätet har blivit väldigt vanligt. Den största fördelen är att det är bekvämt. Man kan handla när som helst, även mitt i natten, och man behöver inte åka någonstans. Det är också lätt att jämföra priser mellan olika butiker. Nackdelen är att man inte kan känna på varorna eller prova kläderna. Ibland passar inte storleken, och då måste man skicka tillbaka paketet, vilket tar tid. I en vanlig butik kan man få hjälp av personalen och ta med sig varan direkt. Man stöttar också de lokala affärerna, som är viktiga för att centrum ska leva. Men butikerna har ofta begränsade öppettider och ibland högre priser. Själv köper jag elektronik och böcker på nätet, eftersom jag vet exakt vad jag vill ha. Men kläder och skor köper jag helst i butik, för jag vill prova dem först."
+      }
+     ]
+    },
+    {
+     "id": "T4-T3",
+     "kind": "samtal i par",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Er bostadsförening har fått 20 000 kronor att använda för att göra området trevligare. Diskutera olika förslag och kom överens om hur pengarna ska användas.",
+     "prompt_en": "Your housing association has 20,000 kronor to make the area nicer. Discuss options and agree how to spend it.",
+     "model": [
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Tjugo tusen kronor är ganska mycket pengar. Vad tycker du är viktigast?"
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Jag tänker på barnen. Lekplatsen är gammal och gungorna är trasiga. Vi borde använda pengarna till nya lekredskap."
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det förstår jag. Men nya lekredskap är väldigt dyra. Jag tror att tjugo tusen bara räcker till en gungställning."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Hm, det kan stämma. Har du något annat förslag?"
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Jag tänkte på en grillplats med bänkar och bord. Då kan alla i området mötas på sommaren, både barn och vuxna."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Det låter trevligt. Men tänk om det blir mycket ljud sent på kvällarna?"
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Vi kan ha regler, till exempel att man ska vara klar senast klockan tio."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Okej. Kan vi kanske dela pengarna? Tolv tusen till grillplatsen och åtta tusen till att laga gungorna?"
+      },
+      {
+       "speaker": "Kandidat A",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Det är en bra kompromiss. Och vi kan be grannarna hjälpa till att bygga, så sparar vi pengar."
+      },
+      {
+       "speaker": "Kandidat B",
+       "voice": "sv-SE-MattiasNeural",
+       "text": "Perfekt. Då föreslår vi det på nästa möte."
+      }
+     ]
+    },
+    {
+     "id": "T4-T4",
+     "kind": "argumentera",
+     "prep_sec": 60,
+     "speak_sec": 120,
+     "prompt_sv": "Vissa vill förbjuda biltrafik i stadens centrum. Vad tycker du? Ge argument för din åsikt och visa att du förstår den andra sidan.",
+     "prompt_en": "Some want to ban cars in the city centre. What do you think? Argue your view and show you understand the other side.",
+     "model": [
+      {
+       "speaker": "Kandidat",
+       "voice": "sv-SE-SofieNeural",
+       "text": "Jag tycker att det är en bra idé att göra centrum bilfritt, men det måste göras på rätt sätt. Mitt första argument är miljön och hälsan. Bilarna orsakar avgaser och buller, och utan dem blir luften renare och det blir tystare. Mitt andra argument är säkerheten. När det inte finns bilar kan barn och äldre röra sig fritt utan att vara rädda. Dessutom blir det mer plats för träd, bänkar och uteserveringar, och då blir centrum en trevligare plats att vara på. Men jag förstår också dem som är emot. Butiksägare är rädda att kunderna ska försvinna, och människor med funktionsnedsättning kan behöva köra nära. Därför tycker jag att det måste finnas bra kollektivtrafik, parkeringar precis utanför centrum och undantag för färdtjänst och leveranser. Om man löser de problemen tror jag att alla kommer att vinna på ett bilfritt centrum."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

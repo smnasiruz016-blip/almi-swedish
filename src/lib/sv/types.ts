@@ -7,9 +7,9 @@
 // language or knowledge test for permanent residence, and we do not invent one.
 export type SwedishTrack =
   | "CITIZENSHIP" // → Medborgarskapsprovet (society component only — see registry)
-  | "UNIVERSITY" // → Tisus (≈C1)
+  | "UNIVERSITY" // → Tisus
   | "GETTING_STARTED" // → SFI Courses A–B
-  | "PROFICIENCY"; // → SFI Courses C–D → Swedish B1–B2
+  | "PROFICIENCY"; // → SFI Courses C–D → general practice (B1–B2)
 
 // The Swedish language ladder. SFI is municipal adult education (courses A–D over
 // three study paths) rather than a single national exam; we model the A–B and C–D
@@ -17,7 +17,7 @@ export type SwedishTrack =
 // real single exam, run by Stockholms universitet.
 //
 // There is deliberately NO exam here for the citizenship LANGUAGE component: UHR
-// plans it by October 2027 (RR-444; was "autumn 2028") and has set no level. Adding one would mean
+// has been asked to hold it by 1 October 2027, may postpone it, and has set no level. Adding one would mean
 // inventing a spec. Don't.
 export type LanguageExam =
   | "SFI_AB"

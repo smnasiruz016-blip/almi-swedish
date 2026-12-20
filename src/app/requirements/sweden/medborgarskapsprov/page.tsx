@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CHECKED_ON, DECIDES, FEE, LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, OUR_MOCK_FORMAT, PASS_MARK, SOCIETY_PROOFS, SRC, SWEDEX, SWEDISH_PROOFS } from "@/lib/sv/exam-facts";
+import { PACK_COUNTS, packGroup } from "@/lib/sv/pack-2026";
+import { PackMockList } from "@/components/sv/PackMockList";
 
 // Honest requirements explainer for Sweden's NEW citizenship test. This page's
-// whole job is to be the one place that does not overclaim: the society test is
-// real but provisional, the language test does not exist yet, and no pass mark has
-// been published. Framed as honest preparation, never as beating or getting around
+// whole job is to be the one place that does not overclaim: official facts come from lib/sv/exam-facts.ts, media
+// figures are called media figures. Framed as honest preparation, never as beating or getting around
 // Migrationsverket.
 //
 // Cost rule: cache indefinitely; the facts only change on redeploy.
@@ -15,7 +17,7 @@ const PATH = "/requirements/sweden/medborgarskapsprov";
 export const metadata: Metadata = {
   title: { absolute: "Sweden's Citizenship Test (Medborgarskapsprovet): What Is Actually Known" },
   description:
-    "Sweden's new citizenship test: the society component starts with a pilot on 15 August 2026, a Swedish language test is planned by October 2027, and UHR has published no pass mark. An honest guide — plus original practice.",
+    "Sweden's citizenship test: what happened at the first sitting in August 2026, the next test in spring 2027, the fee, and which other proofs count. Official sources, plus original practice.",
   alternates: { canonical: PATH },
   openGraph: {
     title: "Medborgarskapsprovet — an honest guide to Sweden's new citizenship test",
@@ -27,19 +29,19 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: "What is Medborgarskapsprovet?",
-    a: "It is Sweden's new citizenship test. Under rules in force since 6 June 2026, applicants for Swedish citizenship aged 16–66 must demonstrate knowledge of Swedish society and of Swedish. UHR (Universitets- och högskolerådet) develops, administers and marks the test; Migrationsverket assesses citizenship applications and instructs applicants to register. So far only the society component exists.",
+    a: "It is Sweden's new citizenship test. Under rules in force since 6 June 2026, applicants for Swedish citizenship aged 16–66 must demonstrate knowledge of Swedish society and of Swedish. UHR (Universitets- och högskolerådet) develops, administers and marks the test; Migrationsverket assesses citizenship applications and instructs applicants to register. So far only the civics test exists, and you take it only if you have no other accepted proof.",
   },
   {
     q: "What score do I need to pass?",
-    a: "UHR has not published a pass mark. Nobody can honestly tell you what it is, and anyone who quotes you a number is guessing. The test is new: the first sitting, on 15 August 2026, is an utprövningsprov — a pilot — and it is free of charge. Check UHR for the current details rather than trusting a third party's figure.",
+    a: `${PASS_MARK} ${NEXT_TEST}`,
   },
   {
     q: "Is there a Swedish language test for citizenship?",
-    a: "Not yet. A Swedish language test is planned by October 2027 (by law, reading and listening by 1 October 2027 at the latest), and no CEFR level has been set for it. We do not sell practice for it, because there is nothing published to practise against. Building your Swedish on the SFI/CEFR ladder helps you either way — but it is not the citizenship language test, and we will not pretend otherwise.",
+    a: `Not yet. ${LANGUAGE_TEST} ${LANGUAGE_NOW} ${SWEDEX}`,
   },
   {
     q: "What does the society test cover, and what format is it?",
-    a: "UHR describes the test provisionally as around 60 multiple-choice questions with four options each, in about 90 minutes, in Swedish and on paper. The content comes from UHR's own free study material, Sverige i fokus, which covers 13 areas of Swedish society — from how Sweden is governed and how elections work to law and rights, the labour market, welfare, modern history, media, religion and traditions. The format is provisional and may change before the test is established.",
+    a: `It is a paper test in Swedish, with four options per question. The content comes from UHR's own free study book, Sverige i fokus, which has 13 chapters: from how Sweden is governed and how elections work to law and rights, the labour market, welfare, modern history, media, religion and traditions. ${OUR_MOCK_FORMAT} ${NEXT_TEST}`,
   },
   {
     q: "Is passing the test enough for citizenship?",
@@ -47,7 +49,7 @@ const FAQ = [
   },
   {
     q: "How does AlmiSwedish help — and is it official?",
-    a: "It is not official. AlmiSwedish is not affiliated with UHR, and UHR has said plainly that it does not stand behind unofficial practice tests found online and that their quality is not checked by UHR. That includes ours. Our questions are original practice written against the same 13 society areas Sverige i fokus covers; they are not UHR's question bank, and no score here is an official result. Use UHR's free material as your source of truth and use us to find your gaps.",
+    a: "It is not official. AlmiSwedish is not affiliated with UHR, and UHR has said plainly that it does not stand behind unofficial practice tests found online and that their quality is not checked by UHR. That includes ours. Our questions are original practice on the 13 chapters of Sverige i fokus, each with its page; they are not UHR's question bank, and no score here is an official result. Use UHR's free material as your source of truth and use us to find your gaps.",
   },
 ] as const;
 
@@ -60,17 +62,20 @@ const faqJsonLd = {
 // The honest core of this page: separating published fact from open question.
 const KNOWN = [
   { k: "Who runs it", v: "UHR develops, administers and marks the test. Migrationsverket assesses citizenship applications and instructs applicants to register." },
-  { k: "Who must take it", v: "Applicants for Swedish citizenship aged 16–66." },
-  { k: "First sitting", v: "15 August 2026, at Stockholmsmässan — an utprövningsprov (pilot), free of charge." },
-  { k: "Provisional format", v: "Around 60 multiple-choice questions, four options each, about 90 minutes, in Swedish, on paper." },
-  { k: "Source material", v: "UHR's own study material Sverige i fokus — free as a PDF and as audio — covering 13 areas of Swedish society." },
+  { k: "Who takes it", v: `Applicants for Swedish citizenship aged 16–66 who have no other accepted proof. ${SOCIETY_PROOFS}` },
+  { k: "First sitting", v: "15 August 2026, in Stockholm: a try-out (utprövningsprov), free of charge." },
+  { k: "Format", v: "On paper, in Swedish, multiple-choice questions with four options and one right answer." },
+  { k: "Result of the try-out", v: PASS_MARK },
+  { k: "Next test", v: NEXT_TEST },
+  { k: "Fee", v: FEE },
+  { k: "Source material", v: "UHR's own study material Sverige i fokus — free as a PDF and as audio — in 13 chapters after a short introduction. Corrected edition of 10 August 2026." },
   { k: "Residence rule", v: "Eight years' habitual residence as the main rule, since 6 June 2026, with no transitional arrangements." },
 ];
 
 const UNKNOWN = [
-  { k: "The pass mark", v: "Not published by UHR. We do not show one, and we do not guess." },
-  { k: "The language test", v: "Planned by October 2027 (reading and listening first). No CEFR level has been set." },
-  { k: "The settled format", v: "The 60-question / 90-minute shape is provisional and may change before the test is established." },
+  { k: "The official pass mark", v: "UHR shows it only in each candidate's results account. The 28 of 40 figure comes from the media, so we call our own 70 % line a practice guide line." },
+  { k: "The language test", v: LANGUAGE_TEST },
+  { k: "The next format", v: "UHR has not announced the number of questions or the time for the next test." },
 ];
 
 function Fact({ k, v }: { k: string; v: string }) {
@@ -104,7 +109,7 @@ export default function Page() {
           <p className="mt-3 text-base text-almi-text">
             Since <strong>6 June 2026</strong>, Swedish citizenship has required <strong>eight years&apos; habitual
             residence</strong> as the main rule, <strong>self-sufficiency</strong>, and — for applicants aged{" "}
-            <strong>16–66</strong> — <strong>Medborgarskapsprovet</strong>. The test is developed, administered and marked
+            <strong>16–66</strong> — knowledge of Swedish and of Swedish society. The civics test, <strong>Medborgarskapsprovet</strong>, is developed, administered and marked
             by <strong>UHR</strong> (Universitets- och högskolerådet); applications are assessed by{" "}
             <strong>Migrationsverket</strong>.
           </p>
@@ -133,14 +138,19 @@ export default function Page() {
 
         <section className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
           <h2 className="text-xl font-semibold text-almi-ink">There is no language test yet</h2>
+          <p className="mt-3 text-base text-almi-text">{LANGUAGE_TEST} {LANGUAGE_NOW}</p>
+          <p className="mt-3 text-base text-almi-text">Proofs of Swedish that count until further notice:</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5 text-base text-almi-text">{SWEDISH_PROOFS.map((p) => <li key={p}>{p}</li>)}</ul>
           <p className="mt-3 text-base text-almi-text">
-            The citizenship requirement covers knowledge of Swedish society <em>and</em> Swedish. Only the{" "}
-            <strong>society component</strong> exists. A Swedish language test is{" "}
-            <strong>planned by October 2027</strong> (reading and listening first), and <strong>no level has been set</strong>{" "}
-            for it. We do not sell practice for a test with no published specification. Building your Swedish on the{" "}
-            <Link href="/exams" className="font-semibold text-almi-coral-deep hover:underline">SFI / CEFR ladder</Link>{" "}
-            helps you in daily life, at work and in study whatever happens — but it is not the citizenship language test.
-            A Swedish language test is planned by October 2027; this practice covers the society test.
+            {DECIDES}{" "}
+            <Link href="/requirements/sweden/citizenship-checker" className="font-semibold text-almi-coral-deep underline">Check what you still need</Link>
+          </p>
+          <p className="mt-3 text-sm text-almi-text">
+            Sources: <a href={SRC.moved} target="_blank" rel="noopener noreferrer" className="underline">Migrationsverket</a> ·{" "}
+            <a href={SRC.uhrTest} target="_blank" rel="noopener noreferrer" className="underline">UHR</a> ·{" "}
+            <a href={SRC.uhrFaq} target="_blank" rel="noopener noreferrer" className="underline">UHR questions and answers</a> ·{" "}
+            <a href={SRC.regulation} target="_blank" rel="noopener noreferrer" className="underline">SFS 2026:451</a> · media:{" "}
+            <a href={SRC.radio} target="_blank" rel="noopener noreferrer" className="underline">Sveriges Radio</a>. Checked {CHECKED_ON}.
           </p>
         </section>
 
@@ -160,8 +170,8 @@ export default function Page() {
           <p className="mt-3 text-base text-almi-text">
             Start with UHR&apos;s own material: <strong>Sverige i fokus</strong> is free, comes from UHR, and is the source
             the test is drawn from. Then use practice to find your gaps. AlmiSwedish gives you original questions written
-            against the same 13 areas, auto-marked so you can see where you actually stand. Because UHR has published no
-            pass mark, <strong>we do not show one</strong> — we show what you got right and what you missed.
+            on the same 13 chapters, marked at once, with the reason and the page in the book. The complete mocks also show our practice
+            guide line of 70 %, which is <strong>not an official pass mark</strong>.
           </p>
           <p className="mt-3 text-base text-almi-text">
             We help you prepare fairly. We don&apos;t claim to shortcut the process, and we couldn&apos;t if we wanted to.
@@ -179,9 +189,15 @@ export default function Page() {
           <p className="mt-3 text-xs text-almi-text-muted">Society practice is free · no card needed</p>
         </section>
 
+        <section className="mt-10">
+          <h2 className="text-xl font-semibold text-almi-ink">{PACK_COUNTS.civics} complete society mocks</h2>
+          <p className="mt-2 text-base text-almi-text">{OUR_MOCK_FORMAT} No question comes back in another mock. Part of the $12/month plan.</p>
+          <PackMockList mocks={packGroup("civics")} />
+        </section>
+
         <section className="mt-10 rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-5">
           <p className="text-sm text-almi-ink">
-            <strong>AlmiSwedish is not affiliated with UHR, and UHR does not endorse this site.</strong> UHR has stated
+            <strong>AlmiSwedish is not affiliated with UHR, and UHR does not endorse this site.</strong>{" "}UHR has stated
             that it does not stand behind unofficial practice tests found online and that their quality is not checked by
             UHR — that includes ours. Use UHR&apos;s free material as your source of truth, and confirm your own
             requirement with UHR and Migrationsverket. Only the official authorities can tell you which conditions apply
@@ -205,7 +221,7 @@ export default function Page() {
           <h2 className="text-lg font-semibold text-almi-ink">Related</h2>
           <ul className="mt-3 flex flex-wrap gap-2">
             <li><Link href="/exams/medborgarskapsprov" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">Medborgarskapsprovet guide</Link></li>
-            <li><Link href="/exams/tisus" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">Tisus (≈C1) — university admission</Link></li>
+            <li><Link href="/exams/tisus" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">Tisus — university admission</Link></li>
             <li><Link href="/exams/sfi-cd" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">SFI Courses C–D guide</Link></li>
             <li><Link href="/exams" className="inline-block rounded-full border border-almi-bg-peach bg-almi-paper px-3 py-1.5 text-sm text-almi-ink hover:border-almi-coral">All Swedish exams</Link></li>
           </ul>

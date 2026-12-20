@@ -94,7 +94,7 @@ export const MOCK_FORMS: MockFormMeta[] = [
   civics("B"),
   lang("SFI_AB", "sfi-ab", "SFI A–B", [R(20), L(15), W(30), S(10)]),
   lang("SFI_CD", "sfi-cd", "SFI C–D", [R(25), L(20), W(40), S(10)]),
-  lang("SVENSKA_B1B2", "svenska-b1b2", "Swedish B1–B2", [R(30), L(20), W(45), S(12)]),
+  lang("SVENSKA_B1B2", "svenska-b1b2", "General Swedish B1–B2", [R(30), L(20), W(45), S(12)]),
   lang("TISUS", "tisus", "Tisus-style", [R(40), W(60), S(15)]),
 ];
 /** Tasks per language-mock section (the same numbers the old untimed mock served). */

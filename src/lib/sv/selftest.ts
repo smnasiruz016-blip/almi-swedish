@@ -174,9 +174,9 @@ eq(skillReadout("READING", 8, 10).readiness, "CLEAR", "reading 80% clear");
   // ...and the C1 label must stay ours, so nothing bands a learner against C1.
   eq(tisus?.resultBasis?.includes("no CEFR level"), true, "tisus: SU publishes no CEFR level");
 
-  // Medborgarskapsprovet's absence IS sourced: UHR has published no pass mark.
+  // Medborgarskapsprovet: UHR shows the pass mark only to the candidate; 28 of 40 is a media figure (RR-488).
   const med = examBySlug("medborgarskapsprov");
-  eq(med?.resultBasis?.includes("has not published a pass mark"), true, "medborgarskapsprov: no pass mark, sourced");
+  eq(/own results account/.test(med?.resultBasis ?? "") && /not an official pass mark/.test(med?.resultBasis ?? ""), true, "medborgarskapsprov: the media figure is never called official");
 
   // No exam may be handed Tisus's sentence by copy-paste.
   const bases = ALL_EXAMS.map((e) => e.resultBasis).filter(Boolean);

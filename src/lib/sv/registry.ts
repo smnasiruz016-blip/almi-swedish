@@ -13,30 +13,15 @@
 //   • SOCIETY component only. First sitting 15 Aug 2026 at Stockholmsmässan is an
 //     *utprövningsprov* (pilot), free of charge. Provisional format per UHR: ~60
 //     four-option MCQ, 90 minutes, Swedish, on paper, from UHR's "Sverige i fokus".
-//     PASS MARK NOT PUBLISHED.
-//   • LANGUAGE component: the requirement applies from 6 June 2026, but the TEST
-//     does not exist. The law stages it: reading and listening from 1 Oct 2027 at
-//     the LATEST, writing and speaking on a date not yet set. UHR says only "vid
-//     senare tillfälle" and has published no date; 2028 is commentary, NOT an
-//     announcement. No CEFR level set for any part — the law says "functional"
-//     and "basic", not B1/A2. We ship NO practice for it. Do not add one until UHR
-//     publishes a spec. (This bullet said "autumn 2028 at the earliest" until
-//     #6 sourced it; the drift is why LANGUAGE_TEST_HEDGE below is the authority.)
-//   • Tisus: Stockholms universitet, ≈C1, for Swedish-taught university admission.
-//     It IS a real pass/fail examination — the one exam here that awards a verdict.
-//     VERIFIED 2026-07-19 against su.se's own Tisus pages (läsförståelse, muntlig
-//     färdighet, FAQ): run by Stockholms universitet, THREE parts — reading,
-//     writing and oral — graded pass/fail (godkänd), taken for admission to
-//     Swedish-taught university study. This was carried as a founder-supplied
-//     assumption in the first pass; it is now sourced, and the flag is gone.
-//     STILL OURS, AND STILL NOT SU'S: the ≈C1. SU publishes no official CEFR level
-//     for Tisus, so that label is our approximation and nothing may band a learner
-//     against C1. Verifying the pass/fail did NOT verify a CEFR level — two
-//     different claims, and only one of them now has a source.
-//   • SFI: courses A–D over 3 study paths. Skolverket maps A/B ≈ A1–A2, C/D ≈
-//     B1/B1+. The SFI scale is NOT CEFR — always say "approximately".
+//     RR-488: UHR shows the pass mark only in each candidate's results account; 28 of 40 is a MEDIA figure.
+//   • LANGUAGE component: the requirement applies from 6 June 2026, the TEST does not exist. 1 October 2027 is the deadline in
+//     a government assignment, NOT a date in law, and Migrationsverket says it may move. Accepted proofs today: SFI course D,
+//     Tisus, school and komvux grades. Every sentence the pages use is in exam-facts.ts.
+//   • Tisus: Stockholms universitet, pass/fail, three parts. SU states no CEFR level.
+//   • SFI: courses A–D over 3 study paths; national tests in B, C and D. No CEFR level is stated on the pages read.
 //   • Swedex is excluded: it cannot be taken after 31 Dec 2026.
 
+import { LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, PASS_MARK } from "./exam-facts";
 import type {
   SwedishTrack,
   SwedishExam,
@@ -97,17 +82,14 @@ export const AUTHORITY = {
 
 // Citizenship framing — hedged on purpose, because the test is genuinely new and
 // still moving. Everything asserted below is published by UHR or Migrationsverket.
-export const CITIZENSHIP_HEDGE =
-  "Under rules in force since 6 June 2026, Swedish citizenship requires habitual residence of eight years (the main rule), self-sufficiency, and — for applicants aged 16–66 — Medborgarskapsprovet. Only the society component exists so far: UHR's first sitting, on 15 August 2026, is a pilot. A Swedish language test is planned by October 2027 (by law, reading and listening by 1 October 2027 at the latest) and no level has been set. The rules are new and still changing — confirm the current requirements with UHR and Migrationsverket before you plan.";
+export const CITIZENSHIP_HEDGE = `Under rules in force since 6 June 2026, Swedish citizenship requires eight years in Sweden (the main rule), self-sufficiency, and, for applicants aged 16–66, knowledge of Swedish and of Swedish society. A pass in SFI course D is accepted for both; otherwise the society part is the civics test (Medborgarskapsprovet). Confirm the current requirements with Migrationsverket before you plan.`;
 
 // The single sentence that governs every claim about the society test's shape.
-export const SOCIETY_FORMAT_HEDGE =
-  "UHR describes the test provisionally as around 60 multiple-choice questions with four options, in about 90 minutes, in Swedish and on paper, drawn from its own study material Sverige i fokus. UHR has not published a pass mark, and the format may change before the test is established — confirm the current details with UHR.";
+export const SOCIETY_FORMAT_HEDGE = `It is a paper test in Swedish with four options per question, drawn from UHR's own study book Sverige i fokus. ${PASS_MARK} ${NEXT_TEST}`;
 
 // The language component. Stated plainly rather than implied, so nobody buys a
 // subscription expecting practice for a test that does not exist yet.
-export const LANGUAGE_TEST_HEDGE =
-  "The language test for citizenship does not exist yet — but the language requirement itself already applies, since 6 June 2026, for applicants aged 16 to 66. Until the test exists, Migrationsverket accepts other evidence instead, such as school grades, SFI course D, komvux or folk high school, so this is not something you have to wait for. The law brings the test in stages: reading and listening from 1 October 2027 at the latest (earlier if the government decides), and writing and speaking on a date the government has not yet set. UHR says only that the Swedish test comes \"vid senare tillfälle\" and has published no date of its own; some commentary expects it to slip to 2028, but that is an expectation, not an announcement. No CEFR level has been set for any part — the law says reading and listening at a \"functional\" level and writing and speaking at a \"basic\" level, not B1 or A2. We do not offer practice for the citizenship language test, because there is nothing published to practise against. The general Swedish ladder below builds the language you will need either way — but it is not the citizenship language test, and we will not pretend otherwise. Confirm your own case with Migrationsverket.";
+export const LANGUAGE_TEST_HEDGE = `There is no Swedish-language test for citizenship yet. ${LANGUAGE_TEST} ${LANGUAGE_NOW}`;
 
 // Per-skill readiness thresholds (honest). We show a per-skill readiness band as
 // an estimate, clearly labelled — never an official UHR result.
@@ -137,26 +119,26 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
   },
   {
     exam: "SFI_CD", track: "PROFICIENCY", slug: "sfi-cd", name: "SFI Courses C–D", cefr: "≈A2–B1+",
-    blurb: "The SFI exit courses — Skolverket places Course D at roughly B1/B1+, the level most people aim to finish on.",
+    blurb: "The SFI exit courses. A pass in course D, the highest one, is an accepted proof of Swedish and of Swedish society for citizenship.",
     resultBasis:
-      "SFI is a course, not a single exam — the result that counts comes from your school's assessment of the course, and Skolverket's SFI scale is not CEFR.",
+      "Your teacher sets the course grade from the national test and your other course work. The level shown here is our estimate: SFI does not use the CEFR scale.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 180,
   },
   {
-    exam: "SVENSKA_B1B2", track: "PROFICIENCY", slug: "svenska-b1b2", name: "Swedish B1–B2", cefr: "B1–B2",
-    blurb: "General Swedish beyond SFI — the level that makes work, study and daily life in Sweden genuinely comfortable.",
+    exam: "SVENSKA_B1B2", track: "PROFICIENCY", slug: "svenska-b1b2", name: "General Swedish practice (B1–B2)", cefr: "B1–B2",
+    blurb: "General Swedish beyond SFI, referenced to the CEFR levels B1–B2. There is no official exam with this name, and it does not lead to a certificate.",
     resultBasis:
       "This ladder is not an exam and no body awards a result for it — the level shown is only what these tasks evidence.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 240,
   },
   {
-    exam: "TISUS", track: "UNIVERSITY", slug: "tisus", name: "Tisus", cefr: "≈C1",
+    exam: "TISUS", track: "UNIVERSITY", slug: "tisus", name: "Tisus", cefr: "University entry",
     blurb: "Test i svenska för universitets- och högskolestudier — the established route into Swedish-taught degree programmes, run by Stockholms universitet.",
     // The one exam here with a real verdict. Say so — denying it would be as
-    // dishonest as inventing a standard elsewhere. But the ≈C1 is ours, not SU's,
-    // so nothing may band a learner against C1.
+    // dishonest as inventing a standard elsewhere. SU states no CEFR level, so
+    // nothing may band a learner against one.
     resultBasis:
-      "Tisus is a real examination, judged pass/fail by Stockholms universitet against its own criteria. Stockholms universitet publishes no CEFR level for it — the ≈C1 label is our approximation, not a mark you are measured against.",
+      "Tisus is a real examination, judged pass/fail by Stockholms universitet against its own criteria. Stockholms universitet publishes no CEFR level for it.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 300,
   },
 ];
@@ -167,9 +149,9 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
 export const KNOWLEDGE_EXAMS: ExamMeta[] = [
   {
     exam: "MEDBORGARSKAPSPROV", track: "CITIZENSHIP", slug: "medborgarskapsprov", name: "Medborgarskapsprovet", cefr: "Knowledge test",
-    blurb: "Sweden's new citizenship test — knowledge of Swedish society, in multiple-choice form, developed and marked by UHR. Mandatory for applicants aged 16–66. The first sitting, on 15 August 2026, is a pilot.",
+    blurb: "Sweden's new citizenship test — knowledge of Swedish society, in multiple-choice form, developed and marked by UHR. Applicants aged 16–66 take it if they have no other accepted proof, such as a pass in SFI course D. The first sitting, on 15 August 2026, was a try-out.",
     resultBasis:
-      "UHR has not published a pass mark for Medborgarskapsprovet, so there is no threshold to measure a score against yet.",
+      "UHR shows the pass mark only in each candidate's own results account. Media reported 28 of 40 counted questions (70 %) for the August 2026 try-out; our practice guide line of 70 % is not an official pass mark.",
     skills: ["KNOWLEDGE"], knowledge: true, lead: true, isNew: true, mockMinutes: 90,
   },
 ];
@@ -194,11 +176,11 @@ export const TRACKS: TrackMeta[] = [
     requires: "Medborgarskapsprovet — the society component",
     examSlugs: ["medborgarskapsprov"], lead: true,
     caveat:
-      "The society component is the only part that exists; a Swedish language test is planned by October 2027. Citizenship also requires eight years' habitual residence (the main rule) and self-sufficiency — confirm with Migrationsverket.",
+      "SFI course D, Tisus and school or komvux grades are accepted proofs of Swedish; a language test may come later. Citizenship also requires eight years in Sweden (the main rule) and self-sufficiency. Confirm with Migrationsverket.",
   },
   {
     track: "UNIVERSITY", label: "University admission", goal: "Applying to a Swedish-taught degree",
-    requires: "Tisus (≈C1)",
+    requires: "Tisus",
     examSlugs: ["tisus"],
   },
   {
@@ -208,7 +190,7 @@ export const TRACKS: TrackMeta[] = [
   },
   {
     track: "PROFICIENCY", label: "Building proficiency", goal: "Getting to a working level of Swedish",
-    requires: "SFI Courses C–D (≈A2–B1+) → Swedish B1–B2",
+    requires: "SFI Courses C–D → general Swedish (B1–B2)",
     examSlugs: ["sfi-cd", "svenska-b1b2"],
   },
 ];

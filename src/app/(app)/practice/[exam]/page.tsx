@@ -11,6 +11,8 @@ import { isTasteActive } from "@/lib/billing/taste";
 import { aiBadge } from "@/lib/billing/ai-badge";
 import { countAiScored } from "@/lib/sv/free-ai-used";
 import { examBySlug, SKILL_LABELS, TRACKS } from "@/lib/sv/registry";
+import { PackMockList } from "@/components/sv/PackMockList";
+import { packForExam } from "@/lib/sv/pack-2026";
 import { MOCK_FORMS } from "@/lib/sv/mocks";
 import { isFreeSkill } from "@/lib/sv/types";
 import type { SwedishSkill, SwedishTrack } from "@/lib/sv/types";
@@ -101,6 +103,14 @@ export default async function ExamPage({
           })}
         </div>
       </section>
+
+      {packForExam(exam.slug).length ? (
+        <section>
+          <h2 className="text-lg font-semibold text-almi-ink">Complete timed mocks</h2>
+          <p className="mt-1 text-sm text-almi-text">With reasons, transcripts and model answers after you finish. Part of the $12/month plan.</p>
+          <PackMockList mocks={packForExam(exam.slug)} />
+        </section>
+      ) : null}
 
       {MOCK_FORMS.filter((f) => f.examSlug === exam.slug).map((f) => (
         <Link
