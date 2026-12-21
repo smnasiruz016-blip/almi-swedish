@@ -4,6 +4,7 @@ import { TRACKS, examsByTrack } from "@/lib/sv/registry";
 import { FEE, GENERAL_SWEDISH, LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, PASS_MARK, SOCIETY_PROOFS, SWEDEX, SWEDISH_PROOFS, TISUS_IS } from "@/lib/sv/exam-facts";
 import { PACK_COUNTS, PACK_LINE, packGroup } from "@/lib/sv/pack-2026";
 import { HeroAccountLink } from "@/components/sv/HeroAccountLink";
+import { BySignIn } from "@/components/BySignIn";
 import { PackMockList } from "@/components/sv/PackMockList";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
 
@@ -54,6 +55,16 @@ const PRICING_LINES = [
   "Flat $12/month with one-click cancellation inside your account",
 ] as const;
 
+// RR-495 · what a signed-in learner sees instead of the "Try free for 48 hours" offer (their 48 hours started at sign-up).
+const COST_Q = "How much does AlmiSwedish cost?";
+const PRICE_SIGNED_IN = "$12/month unlocks unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks. Cancel anytime.";
+const COST_SIGNED_IN =
+  "$12/month. Cancel anytime. Reading, Listening and civic practice are free; unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks are part of the subscription.";
+const GO = { href: "/practice", label: "Go to your practice" };
+const CTA_BTN =
+  "inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep";
+const HERO_BTN = `${CTA_BTN} focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30`;
+
 const FAQ = [
   {
     q: "Which Swedish exams does AlmiSwedish cover?",
@@ -80,7 +91,7 @@ const FAQ = [
     a: "No. Every text, audio transcript, writing task, speaking prompt and civic question is original, written from scratch to mirror the real task types. Our civic questions follow the 13 chapters of UHR's free study book, Sverige i fokus, and name the page. They are not UHR's question bank.",
   },
   {
-    q: "How much does AlmiSwedish cost?",
+    q: COST_Q,
     a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Reading, Listening and civic practice are free. In your free 48 hours you can also practise Writing and Speaking, with 1 AI-scored Writing and 1 AI-scored Speaking (speaking answers are typed and graded as text); unlimited AI feedback and the timed mocks are part of the subscription.",
   },
 ] as const;
@@ -164,16 +175,17 @@ export default function Home() {
               each exam&apos;s real criteria, so you know exactly where you stand.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/signup"
-                className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-almi-coral/30"
-              >
-                Try free for 48 hours
-              </Link>
+              <BySignIn
+                signedOut={<Link href="/signup" className={HERO_BTN}>Try free for 48 hours</Link>}
+                signedIn={<Link href={GO.href} className={HERO_BTN}>Continue practising</Link>}
+              />
               <HeroAccountLink />
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied
+              <BySignIn
+                signedOut={<>Try free for 48 hours, no card. Then $12/month · Cancel anytime · Reading &amp; Listening free · Original material, never copied</>}
+                signedIn={<>{PRICE_SIGNED_IN} · Reading &amp; Listening free · Original material, never copied</>}
+              />
             </p>
           </div>
           <ReadinessMockup />
@@ -211,7 +223,7 @@ export default function Home() {
           </span>
           <h2 className="mt-4 text-3xl font-semibold text-almi-ink">Getting ready for SFI or the new Medborgarskapsprov? Start here.</h2>
           <p className="mt-4 text-base text-almi-text">
-            Sweden&apos;s citizenship rules changed on <strong>6 June 2026</strong> — eight years&apos; habitual
+            Sweden&apos;s citizenship rules changed on <strong>6 June 2026</strong>{" "}— eight years&apos; habitual
             residence as the main rule, a self-sufficiency requirement, and, for applicants aged{" "}
             <strong>16–66</strong>, knowledge of Swedish and of Swedish society. A pass in{" "}
             <strong>SFI course D</strong> is accepted for both. Otherwise you take the civics test.
@@ -226,12 +238,10 @@ export default function Home() {
             fairly — never to shortcut the process.
           </p>
           <div className="mt-8">
-            <Link
-              href="/signup"
-              className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-            >
-              Practise the Swedish tracks — try free for 48 hours, no card
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className={CTA_BTN}>Practise the Swedish tracks — try free for 48 hours, no card</Link>}
+              signedIn={<Link href={GO.href} className={CTA_BTN}>Practise the Swedish tracks</Link>}
+            />
           </div>
         </div>
       </section>
@@ -309,7 +319,9 @@ export default function Home() {
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
-          <p className="mt-3 text-xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month. Cancel anytime.</p>
+          <p className="mt-3 text-xl font-semibold text-almi-ink">
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} />
+          </p>
           <ul className="mx-auto mt-6 max-w-xl space-y-2 text-left text-sm text-almi-text">
             {PRICING_LINES.map((line) => (
               <li key={line} className="flex items-start gap-2">
@@ -322,9 +334,10 @@ export default function Home() {
             25% of AlmiSwedish proceeds fund the Shamool Foundation&apos;s social mission — free primary-school education and daily hot meals for underprivileged children in Lahore, Pakistan.
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
-              Try free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className={CTA_BTN}>Try free for 48 hours</Link>}
+              signedIn={<Link href={GO.href} className={CTA_BTN}>{GO.label}</Link>}
+            />
           </div>
           <p className="mt-4 text-sm text-almi-text-muted">
             <Link href="/pricing" className="underline hover:text-almi-ink">See full pricing</Link>
@@ -340,7 +353,9 @@ export default function Home() {
             {FAQ.map((f) => (
               <div key={f.q} className="rounded-2xl border border-almi-bg-peach bg-almi-bg p-6">
                 <dt className="text-lg font-semibold text-almi-ink">{f.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{f.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text">
+                  {f.q === COST_Q ? <BySignIn signedOut={f.a} signedIn={COST_SIGNED_IN} /> : f.a}
+                </dd>
               </div>
             ))}
           </dl>
@@ -354,13 +369,14 @@ export default function Home() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-semibold text-almi-ink">Practise honestly. Walk in ready.</h2>
           <p className="mt-3 text-base text-almi-text">
-            Every Swedish exam at your level, honest readiness estimates, 100% original material. Try
-            free for 48 hours, no card. Then $12/month. Cancel anytime.
+            Every Swedish exam at your level, honest readiness estimates, 100% original material.{" "}
+            <BySignIn signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime." signedIn={PRICE_SIGNED_IN} />
           </p>
           <div className="mt-8">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
-              Try free for 48 hours
-            </Link>
+            <BySignIn
+              signedOut={<Link href="/signup" className={CTA_BTN}>Try free for 48 hours</Link>}
+              signedIn={<Link href={GO.href} className={CTA_BTN}>{GO.label}</Link>}
+            />
           </div>
         </div>
       </section>
