@@ -84,12 +84,12 @@ const CITIZENSHIP_HEDGE =
   "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — knowledge of Swedish and of Swedish society. A pass in SFI course D is an accepted proof of both; otherwise the society part is the civics test. A Swedish-language test has been assigned to UHR but may be postponed. The rules are new, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
 const MISSION_LINE =
   "25% of AlmiSwedish proceeds fund the Shamool Foundation's social mission.";
-const CTA_LINE =
+export const CTA_LINE =
   "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking practice with 1 AI-scored Writing and 1 AI-scored Speaking (speaking answers are typed and graded as text). Then $12/month for unlimited AI feedback and the timed mocks. Cancel anytime.";
 // Medborgarskapsprovet has no Writing/Speaking — it is a single KNOWLEDGE module.
 // Offering "AI feedback on Writing and Speaking" on that page would be selling
 // something the exam does not contain.
-const CTA_LINE_KNOWLEDGE =
+export const CTA_LINE_KNOWLEDGE =
   "The civic practice questions are free and unlimited — no card needed. The Swedish language ladder is free to try for 48 hours, no card. Then $12/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.";
 
 // Swedish-taught degree programmes require Svenska 3 / Svenska som andraspråk 3 as
@@ -97,6 +97,12 @@ const CTA_LINE_KNOWLEDGE =
 // This holds regardless of subject — so, unlike the Norwegian ancestor of this file, hygiene-allow
 // we do NOT vary the admission level by whether the field is regulated. Regulation
 // changes what you need to PRACTISE the profession, not to be admitted.
+/** RR-495 · the CTA lines for a signed-in learner: their 48 hours started at sign-up, so it is not offered again. */
+export const CTA_SIGNED_IN: Record<string, string> = {
+  [CTA_LINE]: "Reading and Listening practice is free; unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks are $12/month. Cancel anytime.",
+  [CTA_LINE_KNOWLEDGE]: "The civic practice questions are free and unlimited. $12/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.",
+};
+
 function levelForStudy(): ExamMeta {
   return TISUS;
 }
