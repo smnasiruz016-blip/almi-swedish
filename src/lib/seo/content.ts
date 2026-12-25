@@ -85,12 +85,12 @@ const CITIZENSHIP_HEDGE =
 const MISSION_LINE =
   "25% of AlmiSwedish proceeds fund the Shamool Foundation's social mission.";
 export const CTA_LINE =
-  "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking practice with 1 AI-scored Writing and 1 AI-scored Speaking (speaking answers are typed and graded as text). Then $12/month for unlimited AI feedback and the timed mocks. Cancel anytime.";
+  "Reading and Listening practice is free. Try free for 48 hours, no card: Writing and Speaking practice with 1 AI-scored Writing and 1 AI-scored Speaking (speaking answers are typed and graded as text). Then $15/month for unlimited AI feedback and the timed mocks. Cancel anytime.";
 // Medborgarskapsprovet has no Writing/Speaking — it is a single KNOWLEDGE module.
 // Offering "AI feedback on Writing and Speaking" on that page would be selling
 // something the exam does not contain.
 export const CTA_LINE_KNOWLEDGE =
-  "The civic practice questions are free and unlimited — no card needed. The Swedish language ladder is free to try for 48 hours, no card. Then $12/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.";
+  "The civic practice questions are free and unlimited — no card needed. The Swedish language ladder is free to try for 48 hours, no card. Then $15/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.";
 
 // Swedish-taught degree programmes require Svenska 3 / Svenska som andraspråk 3 as
 // a GENERAL entry requirement, and Tisus is accepted as equivalent to Svenska 3.
@@ -99,8 +99,8 @@ export const CTA_LINE_KNOWLEDGE =
 // changes what you need to PRACTISE the profession, not to be admitted.
 /** RR-495 · the CTA lines for a signed-in learner: their 48 hours started at sign-up, so it is not offered again. */
 export const CTA_SIGNED_IN: Record<string, string> = {
-  [CTA_LINE]: "Reading and Listening practice is free; unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks are $12/month. Cancel anytime.",
-  [CTA_LINE_KNOWLEDGE]: "The civic practice questions are free and unlimited. $12/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.",
+  [CTA_LINE]: "Reading and Listening practice is free; unlimited AI feedback on Writing and Speaking (speaking answers are typed and graded as text) and the timed mocks are $15/month. Cancel anytime.",
+  [CTA_LINE_KNOWLEDGE]: "The civic practice questions are free and unlimited. $15/month covers AI feedback on Writing and Speaking (speaking answers are typed and graded as text), and the timed mocks.",
 };
 
 function levelForStudy(): ExamMeta {

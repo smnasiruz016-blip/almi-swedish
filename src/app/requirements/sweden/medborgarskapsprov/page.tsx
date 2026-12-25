@@ -191,7 +191,7 @@ export default function Page() {
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">{PACK_COUNTS.civics} complete society mocks</h2>
-          <p className="mt-2 text-base text-almi-text">{OUR_MOCK_FORMAT} No question comes back in another mock. Part of the $12/month plan.</p>
+          <p className="mt-2 text-base text-almi-text">{OUR_MOCK_FORMAT} No question comes back in another mock. Part of the $15/month plan.</p>
           <PackMockList mocks={packGroup("civics")} />
         </section>
 

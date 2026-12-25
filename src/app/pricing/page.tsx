@@ -11,7 +11,7 @@ import { PACK_COUNTS, PACK_LINE } from "@/lib/sv/pack-2026";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiSwedish Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on writing and speaking (speaking answers are typed and graded as text), timed mocks, and honest readiness estimates across the Swedish ladder — SFI Courses A–B and C–D, general Swedish and Tisus — and Medborgarskapsprovet.",
+    "AlmiSwedish Pro — try free for 48 hours, no card. Then $15/month. Cancel anytime. Honest AI feedback on writing and speaking (speaking answers are typed and graded as text), timed mocks, and honest readiness estimates across the Swedish ladder — SFI Courses A–B and C–D, general Swedish and Tisus — and Medborgarskapsprovet.",
 };
 
 const FEATURES = [
@@ -39,7 +39,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">
             {/* RR-495: a signed-in learner's 48 hours started at sign-up, so the offer is not theirs to take */}
-            {user ? "$12/month unlocks unlimited AI feedback and the timed mocks." : "Try free for 48 hours, no card. Then $12/month."}
+            {user ? "$15/month unlocks unlimited AI feedback and the timed mocks." : "Try free for 48 hours, no card. Then $15/month."}
           </h1>
           <p className="mt-3 text-base text-almi-text-muted">
             One subscription. Honest AI feedback and timed mocks. Cancel anytime.
@@ -61,7 +61,7 @@ export default async function PricingPage({
         <div className="mx-auto mt-10 grid max-w-md gap-6">
           <PlanCard
             name="Pro"
-            price="$12"
+            price="$15"
             period="/month"
             blurb="One subscription. Cancel anytime."
             features={FEATURES}
@@ -73,7 +73,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          {user ? "" : "No card for the free 48 hours. "}When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+          {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
         </p>
       </main>
     </div>
