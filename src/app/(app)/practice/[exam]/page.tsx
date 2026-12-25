@@ -107,7 +107,7 @@ export default async function ExamPage({
       {packForExam(exam.slug).length ? (
         <section>
           <h2 className="text-lg font-semibold text-almi-ink">Complete timed mocks</h2>
-          <p className="mt-1 text-sm text-almi-text">With reasons, transcripts and model answers after you finish. Part of the $12/month plan.</p>
+          <p className="mt-1 text-sm text-almi-text">With reasons, transcripts and model answers after you finish. Part of the $15/month plan.</p>
           <PackMockList mocks={packForExam(exam.slug)} />
         </section>
       ) : null}

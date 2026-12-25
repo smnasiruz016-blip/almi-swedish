@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s · AlmiSwedish",
   },
   description:
-    "Practise SFI course D, Tisus and the Swedish citizenship test with complete timed mocks, model answers and honest AI estimates. Try free for 48 hours, no card. Then $12/month. Original material, never copied from official exam papers. Not affiliated with UHR — confirm current requirements with UHR and Migrationsverket. Part of the AlmiWorld family.",
+    "Practise SFI course D, Tisus and the Swedish citizenship test with complete timed mocks, model answers and honest AI estimates. Try free for 48 hours, no card. Then $15/month. Original material, never copied from official exam papers. Not affiliated with UHR — confirm current requirements with UHR and Migrationsverket. Part of the AlmiWorld family.",
   applicationName: "AlmiSwedish",
   authors: [{ name: "AlmiWorld" }],
   keywords: ["SFI practice test online", "SFI course D national test practice", "Tisus mock test", "Medborgarskapsprov Sweden preparation", "Svenska B1 B2 evaluation", "Medborgarskapsprovet", "SFI", "Tisus", "learn Swedish", "Swedish exam practice", "AlmiSwedish", "AlmiWorld"],
