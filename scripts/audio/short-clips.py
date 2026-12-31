@@ -46,6 +46,14 @@ def trim(x):
     return x[loud[0]:loud[-1]]
 
 
+def spoken(x):
+    """seconds from the first to the last 20 ms that are louder than -50 dB (the renderer's own threshold). One loud sample does not count:
+    the voice service leaves a tiny click about 0.25 s after some words, and measured to that click a whole clip looked cut off."""
+    w = SR // 50
+    e = [i for i in range(0, max(len(x) - w, 0) + 1, w // 4) if np.sqrt(np.mean(x[i:i + w] ** 2)) > 10 ** (-50 / 20)]
+    return (e[-1] - e[0] + w) / SR if e else 0.0
+
+
 class NoVoice(Exception):
     pass
 
@@ -218,9 +226,9 @@ def main():
             ok, e = against(z, of)
             ev += e
             good = good and ok
-        again = len(speak(line.get("say", line["text"]) if want == line["text"] else as_said(want), line)) / SR
-        long = len(x) / SR >= 0.85 * again
-        return good and long, f"{ev}; {len(x) / SR:.2f} s, rendered again {again:.2f} s{'' if long else ' CUT SHORT'}", rivals
+        again = spoken(speak(line.get("say", line["text"]) if want == line["text"] else as_said(want), line))
+        long = spoken(x) >= 0.85 * again
+        return good and long, f"{ev}; {spoken(x):.2f} s, rendered again {again:.2f} s{'' if long else ' CUT SHORT'}", rivals
 
     def first_look(j):
         line, i = j["lines"][0], j["id"]
@@ -231,8 +239,22 @@ def main():
             return j, x, heard, e
 
     crew = concurrent.futures.ThreadPoolExecutor(1 if a.red else a.judges)
-    for look in concurrent.futures.as_completed([crew.submit(first_look, j) for j in todo]):
-        j, x, heard, said = look.result()
+
+    def looks():  # the voice service is sometimes away for minutes: a skipped clip gets two more rounds
+        left = todo
+        for turn in range(3):
+            if turn and left:
+                print(f"{len(left)} skipped clips once more, in a minute", flush=True)
+                time.sleep(60)
+            skipped = []
+            for look in concurrent.futures.as_completed([crew.submit(first_look, j) for j in left]):
+                if isinstance(look.result()[3], NoVoice) and turn < 2:
+                    skipped.append(look.result()[0])
+                else:
+                    yield look.result()
+            left = skipped
+
+    for j, x, heard, said in looks():
         line, i = j["lines"][0], j["id"]
         if isinstance(said, NoVoice):
             print(f"SKIP {i} {line['text']}: {said}", flush=True)
@@ -241,9 +263,13 @@ def main():
         if a.red:
             if not ok:
                 continue
+            try:
+                wrong, w_ev, _ = judge(x, line, rivals[0], heard, bare(line["text"]))
+                cut, c_ev, _ = judge(x[: int(len(x) * 0.6)], line, line["text"], heard)
+            except NoVoice as e:  # not planted, so not counted as caught
+                print(f"NOT PLANTED {i} {line['text']}: {e}", flush=True)
+                continue
             faults += 2
-            wrong, w_ev, _ = judge(x, line, rivals[0], heard, bare(line["text"]))
-            cut, c_ev, _ = judge(x[: int(len(x) * 0.6)], line, line["text"], heard)
             for bad, name, e in ((wrong, f"{line['text']} taken for {rivals[0]}", w_ev), (cut, f"{line['text']} cut to 60%", c_ev)):
                 if bad:
                     blind += 1
