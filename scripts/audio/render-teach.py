@@ -46,14 +46,14 @@ def duration(path):
 
 async def synth(text, voice, path, rate="+0%", pitch="+0Hz"):
     last = None
-    for n in range(12):
+    for n in range(25):
         try:
             await asyncio.wait_for(edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(str(path)), timeout=60)
             if path.stat().st_size > 0:
                 return
         except Exception as e:  # edge-tts drops connections now and then; short retries get through
             last = e
-        await asyncio.sleep(min(30, 2 * (n + 1)))  # the free service is shared: when it is busy, wait longer each time
+        await asyncio.sleep(min(8, 1 + n))  # the free service is shared: when it is busy, wait longer each time
     raise RuntimeError(f"edge-tts failed for {voice}: {last}")
 
 

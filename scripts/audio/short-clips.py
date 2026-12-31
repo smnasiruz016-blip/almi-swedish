@@ -21,6 +21,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 
 import numpy as np
@@ -55,8 +56,8 @@ def speak(text, line):
         time.sleep(5 * n)  # a short outage of the service must not stop a run of hours
         try:
             p = pathlib.Path(tempfile.mkstemp(suffix=".mp3")[1])
-            # the service sometimes leaves a connection open and silent: 30 s, then the next try
-            asyncio.run(asyncio.wait_for(edge_tts.Communicate(text, line["voice"], rate=line.get("rate", "+0%"), pitch=line.get("pitch", "+0Hz")).save(str(p)), 30))
+            # the service sometimes leaves a connection open and silent: 15 s, then the next try
+            asyncio.run(asyncio.wait_for(edge_tts.Communicate(text, line["voice"], rate=line.get("rate", "+0%"), pitch=line.get("pitch", "+0Hz")).save(str(p)), 15))
             x = load(p)
             if len(x):
                 return trim(x)
@@ -101,18 +102,19 @@ class Ear:
         self.two = concurrent.futures.ThreadPoolExecutor(2)
         self.tk = Tokenizer(self.m.hf_tokenizer, True, task="transcribe", language=E.LANG)
         self.lead = speak(LEAD, {"voice": LEAD_VOICE})
-        self.known = {}
+        self.known, self.lock = {}, threading.Lock()
 
     def scores(self, x, texts):
         from faster_whisper.audio import pad_or_trim
         g = np.zeros(int(SR * 0.45), dtype=np.float32)
         y = np.concatenate([self.lead, g, x, g, x, g, x])
         k = y.tobytes()
-        if k not in self.known:  # listening costs 14 s, comparing one text 1 s: a clip is listened to once
-            while len(self.known) > 6:
-                self.known.pop(next(iter(self.known)))
-            self.known[k] = self.m.encode(pad_or_trim(self.m.feature_extractor(y)))
-        enc = self.known[k]
+        with self.lock:
+            if k not in self.known:  # listening costs 14 s, comparing one text 1 s: a clip is listened to once
+                while len(self.known) > 30:
+                    self.known.pop(next(iter(self.known)))
+                self.known[k] = self.m.encode(pad_or_trim(self.m.feature_extractor(y)))
+            enc = self.known[k]
 
         def one(w):
             r = self.m.model.align(enc, self.tk.sot_sequence, [self.tk.encode(f" {LEAD} {w}. {w}. {w}.")], int(len(y) / 160))[0]
@@ -130,8 +132,10 @@ def main():
     ap.add_argument("--scout", default="base", help="the small ear that picks the nearest texts; empty = the model scores all of them")
     ap.add_argument("--part", default="1/1")
     ap.add_argument("--threads", type=int, default=5)
+    ap.add_argument("--judges", type=int, default=1, help="clips judged at the same time by the one model: the voice service is slow, the graphics card waits")
     ap.add_argument("--only", default="", help="clip ids")
     ap.add_argument("--rivals", default="", help="with --only: one longer clip (a row of letters) is scored against these texts, separated by |")
+    ap.add_argument("--rivals-file", default="", help="the same for many clips: a file {clip id: [texts]}")
     ap.add_argument("--merge", action="store_true")
     ap.add_argument("--red", action="store_true")
     a = ap.parse_args()
@@ -150,13 +154,14 @@ def main():
 
     jobs, renders = read(a.jobs)["jobs"], read(a.renders)
     texts = sorted({bare(j["lines"][0]["text"]) for j in jobs if len(E.words(j["lines"][0]["text"])) <= 4})  # as long as the longest clip judged here: with 3, a 4-word clip never met its own neighbours
-    only = set(filter(None, a.only.split(",")))
-    todo = [j for j in jobs if (j["id"] in only if only else not report["clips"][j["id"]]["pass"]) and (a.rivals or len(E.words(j["lines"][0]["text"])) <= 4) and j["id"] in renders][k - 1:: n]
+    many = read(a.rivals_file) if a.rivals_file else {}
+    only = set(filter(None, a.only.split(","))) | set(many)
+    todo = [j for j in jobs if (j["id"] in only and not (many and report["clips"][j["id"]]["pass"]) if only else not report["clips"][j["id"]]["pass"]) and (a.rivals or many or len(E.words(j["lines"][0]["text"])) <= 4) and j["id"] in renders][k - 1:: n]
     # judged clips are kept as they come (by file), so a stopped run carries on; --red never reads or writes them
     log = pathlib.Path(a.report).with_name(f"short-clips.heard{k}of{n}.jsonl")
     done = {} if a.red or not log.exists() else {(r[0], r[1], r[2]): r[3] for r in map(json.loads, log.read_text(encoding="utf-8").splitlines())}
     key = lambda j: (j["id"], report["clips"][j["id"]]["sha"], a.model)
-    out = {j["id"]: done[key(j)] for j in todo if key(j) in done}
+    out = {} if many else {j["id"]: done[key(j)] for j in todo if key(j) in done}  # a clip with its own rivals is judged anew
     todo = [j for j in todo if j["id"] not in out]
     ear, blind, faults = Ear(a.model, a.threads) if todo else None, 0, 0
     # every text of the course is a possible rival. A small ear goes through all of them and hands over the NEAR nearest; the model above decides.
@@ -164,7 +169,7 @@ def main():
 
     given = [bare(r) for r in a.rivals.split("|") if r]
 
-    def judge(x, line, want, heard, rival=None):
+    def judge(x, line, want, heard, rival=None, given=given):
         t = bare(want)
         pool = given or texts
         h = bare(heard or "")
@@ -217,14 +222,22 @@ def main():
         long = len(x) / SR >= 0.85 * again
         return good and long, f"{ev}; {len(x) / SR:.2f} s, rendered again {again:.2f} s{'' if long else ' CUT SHORT'}", rivals
 
-    for j in todo:
+    def first_look(j):
         line, i = j["lines"][0], j["id"]
         x, heard = trim(load(ROOT / renders[i]["pieces"][0])), report["clips"][i]["lines"][0].get("heard", "")
         try:
-            ok, ev, rivals = judge(x, line, line["text"], heard)
+            return j, x, heard, judge(x, line, line["text"], heard, given=[bare(r) for r in many[i]] if i in many else given)
         except NoVoice as e:  # not judged, so it stays open; the next run tries it again
-            print(f"SKIP {i} {line['text']}: {e}", flush=True)
+            return j, x, heard, e
+
+    crew = concurrent.futures.ThreadPoolExecutor(1 if a.red else a.judges)
+    for look in concurrent.futures.as_completed([crew.submit(first_look, j) for j in todo]):
+        j, x, heard, said = look.result()
+        line, i = j["lines"][0], j["id"]
+        if isinstance(said, NoVoice):
+            print(f"SKIP {i} {line['text']}: {said}", flush=True)
             continue
+        ok, ev, rivals = said
         if a.red:
             if not ok:
                 continue
