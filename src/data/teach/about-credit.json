@@ -1,0 +1,17 @@
+{
+ "text": {
+  "en": "Word check: the Swedish words of this course were compared with SALDO's morphology, an open lexicon of Språkbanken Text, University of Gothenburg (CC BY 4.0).",
+  "ur-Latn": "Alfaaz ki jaanch: is course ke Swedish alfaaz ka muqabla SALDO se kiya gaya, jo Språkbanken Text, University of Gothenburg ka open lexicon hai (CC BY 4.0).",
+  "ar": "مراجعة الكلمات: قورنت الكلمات السويدية في هذه الدورة بمعجم «SALDO» المفتوح من «Språkbanken Text» بجامعة غوتنبرغ («CC BY 4.0»)."
+ },
+ "links": [
+  {
+   "name": "SALDO",
+   "url": "https://doi.org/10.23695/agcm-ny22"
+  },
+  {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ]
+}
