@@ -91,7 +91,8 @@ const PACE: Record<string, string> = {};
 /** Another take of the same text, because no listening check could confirm the first one (found and proved by the same checks): another approved
  *  reader for a word of the word list, another speed, or other marks. The words stay the same (checked below). */
 const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
-const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+// "Jusuf" is the Swedish way to write the name Yusuf: the voice gets it, the learner sees Yusuf
+const onlyWords = (s: string) => s.toLowerCase().replace(/\bjusuf\b/g, "yusuf").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.filter((c) => ![...replaced].some((r) => c.where.startsWith(r))).concat(newClips).map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
   const c = list.get(where), voice = TEACH_VOICES[role];

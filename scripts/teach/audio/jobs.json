@@ -1,0 +1,10412 @@
+{
+ "packVersion": "2026-12-29.2",
+ "jobs": [
+  {
+   "id": "w0001",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0002",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0003",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0004",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0005",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0006",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0007",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0008",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0009",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0010",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0011",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0012",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0013",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0014",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0015",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0016",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0017",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0018",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0019",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0020",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0021",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0022",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0023",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0024",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0025",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0026",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0027",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Å",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0028",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ä",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0029",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ö",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0030",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hej",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0031",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "god morgon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0032",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "god dag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0033",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "god kväll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0034",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hej då",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0035",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vi ses",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0036",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tack",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0037",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "varsågod",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0038",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "förlåt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0039",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ursäkta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0040",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "välkommen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0041",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0042",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nej",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0043",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "lyssna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0044",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "noll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0045",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0046",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "två",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0047",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0048",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fyra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0049",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0050",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sex",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0051",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sju",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0052",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "åtta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0053",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0054",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0055",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! H, E, J."
+    }
+   ]
+  },
+  {
+   "id": "w0056",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina: hå, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "w0057",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ett, två, tre."
+    }
+   ]
+  },
+  {
+   "id": "w0058",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Fem, sex, sju."
+    }
+   ]
+  },
+  {
+   "id": "w0059",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Glas. Glass."
+    }
+   ]
+  },
+  {
+   "id": "w0060",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "God kväll!"
+    }
+   ]
+  },
+  {
+   "id": "w0061",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Sju. Sked. Kyrka."
+    }
+   ]
+  },
+  {
+   "id": "w0062",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Mars, kort, bord, barn."
+    }
+   ]
+  },
+  {
+   "id": "w0063",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hjälp, djur, ljus, gjort."
+    }
+   ]
+  },
+  {
+   "id": "w0064",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack. — Varsågod."
+    }
+   ]
+  },
+  {
+   "id": "w0065",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Anden. Tomten."
+    }
+   ]
+  },
+  {
+   "id": "w0066",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack. Vi ses."
+    }
+   ]
+  },
+  {
+   "id": "w0067",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "God kväll!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0068",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "God kväll.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0069",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid Mansour?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0070",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0071",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Välkommen!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0072",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0073",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Lyssna: ett, två, tre.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0074",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ett, två, tre.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0075",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja! Varsågod.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0076",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0077",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0078",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej. Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "-10%",
+     "say": "Hej. Hina Qureshi!"
+    }
+   ]
+  },
+  {
+   "id": "w0079",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Förlåt?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0080",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina: hå, i, enn, a.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0081",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack. Välkommen!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0082",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack. Hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0083",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej då!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0084",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "E, Ä, Ö, Å."
+    }
+   ]
+  },
+  {
+   "id": "w0085",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "A, Y, I, U, O, Å."
+    }
+   ]
+  },
+  {
+   "id": "w0086",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "B, P, D, T, G, K."
+    }
+   ]
+  },
+  {
+   "id": "w0087",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "F, V, W, L, M, R."
+    }
+   ]
+  },
+  {
+   "id": "w0088",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "C, J, Q, S, X, Z."
+    }
+   ]
+  },
+  {
+   "id": "w0089",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Erik: e, ärr, i, kå."
+    }
+   ]
+  },
+  {
+   "id": "w0090",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Lyssna: fyra, fem, sex, sju."
+    }
+   ]
+  },
+  {
+   "id": "w0091",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej, god morgon! Välkommen!"
+    }
+   ]
+  },
+  {
+   "id": "w0092",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "God kväll!"
+    }
+   ]
+  },
+  {
+   "id": "w0093",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina: hå, i, enn, a."
+    }
+   ]
+  },
+  {
+   "id": "w0094",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Varsågod. — Tack."
+    }
+   ]
+  },
+  {
+   "id": "w0095",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Förlåt! Hej då!"
+    }
+   ]
+  },
+  {
+   "id": "w0096",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "God kväll! Lyssna: A, B, C.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0097",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "jag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0098",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "du",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0099",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "han",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0100",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0101",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0102",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0103",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0104",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vara",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0105",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "heta",
+     "rate": "-20%",
+     "say": "heta?"
+    }
+   ]
+  },
+  {
+   "id": "w0106",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "komma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0107",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tala",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0108",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "prata",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0109",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "från",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0110",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "var",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0111",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0112",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0113",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "och",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0114",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "också",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0115",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0116",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "namn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0117",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "språk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0118",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "land",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0119",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "svenska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0120",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "engelska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0121",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "urdu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0122",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "arabiska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0123",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "pakistansk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0124",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "egyptisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0125",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "lite",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0126",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "förstå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0127",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är Hina. Han är Khalid."
+    }
+   ]
+  },
+  {
+   "id": "w0128",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi är från Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "w0129",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "De är från Egypten."
+    }
+   ]
+  },
+  {
+   "id": "w0130",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad heter du? — Jag heter Imran Qureshi."
+    }
+   ]
+  },
+  {
+   "id": "w0131",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Var kommer du från? — Jag kommer från Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "w0132",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Talar du svenska? — Ja, lite."
+    }
+   ]
+  },
+  {
+   "id": "w0133",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Var kommer du från?"
+    }
+   ]
+  },
+  {
+   "id": "w0134",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag kommer från Egypten."
+    }
+   ]
+  },
+  {
+   "id": "w0135",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Khalid! Hur mår du?"
+    }
+   ]
+  },
+  {
+   "id": "w0136",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid och Hina, talar ni svenska?"
+    }
+   ]
+  },
+  {
+   "id": "w0137",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid talar arabiska och engelska."
+    }
+   ]
+  },
+  {
+   "id": "w0138",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina är pakistansk. Hon kommer från Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "w0139",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Jag heter Karin. Vad heter du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0140",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej. Jag heter Khalid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0141",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Var kommer du från, Khalid?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0142",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag kommer från Egypten, från Alexandria.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0143",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag talar arabiska och engelska.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0144",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Talar du också svenska?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0145",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Lite.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0146",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra! Och hur mår du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0147",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra, tack.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0148",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Välkommen, Khalid!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0149",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej, jag heter Khalid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0150",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej, jag heter Hina. Jag kommer från Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0151",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Från Lahore?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0152",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, från Faisalabad. Och du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0153",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag kommer från Egypten. Talar du arabiska?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0154",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej. Jag talar urdu och engelska.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0155",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hur mår du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0156",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra, tack. Och du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0157",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra, tack. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0158",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0159",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag heter Hina. Jag kommer från Pakistan, från Faisalabad.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0160",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Han talar arabiska och lite svenska."
+    }
+   ]
+  },
+  {
+   "id": "w0161",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Talar ni engelska?"
+    }
+   ]
+  },
+  {
+   "id": "w0162",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag kommer från Egypten. Jag förstår lite svenska.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0163",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag heter Hina. Jag kommer från Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "w0164",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag talar urdu och engelska."
+    }
+   ]
+  },
+  {
+   "id": "w0165",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Talar du svenska? — Lite."
+    }
+   ]
+  },
+  {
+   "id": "w0166",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Förlåt, jag förstår inte."
+    }
+   ]
+  },
+  {
+   "id": "w0167",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Jag heter Karin. Vad heter du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0168",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ha",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0169",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "familj",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0170",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "pappa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0171",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mamma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0172",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bror",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0173",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "syster",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0174",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "son",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0175",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "dotter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0176",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "barn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0177",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "man",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0178",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fru",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0179",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "föräldrar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0180",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "gammal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0181",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0182",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "en",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0183",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "det",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0184",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "min",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0185",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "din",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0186",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0187",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hennes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0188",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "inte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0189",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ingen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0190",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "år",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0191",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "elva",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0192",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tolv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0193",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tretton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0194",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fjorton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0195",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "femton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0196",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sexton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0197",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sjutton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0198",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "arton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0199",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nitton",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0200",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tjugo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0201",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Yusuf är fem år."
+    }
+   ]
+  },
+  {
+   "id": "w0202",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid har en son."
+    }
+   ]
+  },
+  {
+   "id": "w0203",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hur gammal är du?"
+    }
+   ]
+  },
+  {
+   "id": "w0204",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "En son, ett barn."
+    }
+   ]
+  },
+  {
+   "id": "w0205",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "En man och en fru."
+    }
+   ]
+  },
+  {
+   "id": "w0206",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Mannen heter Imran."
+    }
+   ]
+  },
+  {
+   "id": "w0207",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Barnet heter Yusuf.",
+     "rate": "-10%",
+     "say": "Barnet heter Jusuf."
+    }
+   ]
+  },
+  {
+   "id": "w0208",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Två söner och en dotter."
+    }
+   ]
+  },
+  {
+   "id": "w0209",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tre barn."
+    }
+   ]
+  },
+  {
+   "id": "w0210",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Min man heter Imran."
+    }
+   ]
+  },
+  {
+   "id": "w0211",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hennes son heter Yusuf."
+    }
+   ]
+  },
+  {
+   "id": "w0212",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det är mitt barn."
+    }
+   ]
+  },
+  {
+   "id": "w0213",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, jag har ingen bror."
+    }
+   ]
+  },
+  {
+   "id": "w0214",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är inte gammal."
+    }
+   ]
+  },
+  {
+   "id": "w0215",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vem är det, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0216",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det är min familj. Det är min mamma, och det är min pappa.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0217",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och vem är det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0218",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Min bror och min syster.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0219",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hur gammal är din syster?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0220",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hon är sjutton år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0221",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och din bror?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0222",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Han är nitton. Mina föräldrar har tre barn.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0223",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid, har du barn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0224",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, jag har en son.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0225",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad heter han?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0226",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Han heter Yusuf. Han är fem år. Och du? Har du barn?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0227",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, inte än.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0228",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad heter din man?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0229",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Han heter Imran. Och din fru?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0230",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Min fru heter Rania.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0231",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Elva, tolv, tretton, fjorton."
+    }
+   ]
+  },
+  {
+   "id": "w0232",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Femton, sexton, sjutton, arton."
+    }
+   ]
+  },
+  {
+   "id": "w0233",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid har en fru och ett barn. Hans son heter Yusuf."
+    }
+   ]
+  },
+  {
+   "id": "w0234",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag har en son. Han är fem år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0235",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det är min familj."
+    }
+   ]
+  },
+  {
+   "id": "w0236",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har en bror och en syster."
+    }
+   ]
+  },
+  {
+   "id": "w0237",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hur gammal är du? — Jag är tjugo."
+    }
+   ]
+  },
+  {
+   "id": "w0238",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, jag har inga barn."
+    }
+   ]
+  },
+  {
+   "id": "w0239",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Har du barn?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0240",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "jobba",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0241",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "studera",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0242",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0243",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "göra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0244",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "i",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0245",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "på",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0246",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "elektriker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0247",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sjuksköterska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0248",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "lärare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0249",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "student",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0250",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "programmerare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0251",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sjukhus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0252",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "företag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0253",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "telefon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0254",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0255",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "gata",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0256",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "skola",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0257",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "utbildning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0258",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "trettio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0259",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "fyrtio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0260",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "femtio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0261",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "sextio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0262",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sjuttio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0263",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "åttio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0264",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "nittio",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0265",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hundra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0266",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Imran jobbar på ett företag."
+    }
+   ]
+  },
+  {
+   "id": "w0267",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad gör du?"
+    }
+   ]
+  },
+  {
+   "id": "w0268",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi bor i Stockholm."
+    }
+   ]
+  },
+  {
+   "id": "w0269",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid är programmerare."
+    }
+   ]
+  },
+  {
+   "id": "w0270",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är elektriker."
+    }
+   ]
+  },
+  {
+   "id": "w0271",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag bor i Liljeholmen, i Stockholm."
+    }
+   ]
+  },
+  {
+   "id": "w0272",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hon jobbar på ett sjukhus."
+    }
+   ]
+  },
+  {
+   "id": "w0273",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Imran är trettiotre."
+    }
+   ]
+  },
+  {
+   "id": "w0274",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Trettio, fyrtio, femtio, hundra."
+    }
+   ]
+  },
+  {
+   "id": "w1050",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad gör din man, Hina?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1051",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Min man är elektriker. Och du, Khalid?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1052",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag är programmerare, på ett företag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1053",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Var bor du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1054",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag bor i Stockholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1055",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi bor också i Stockholm, i Liljeholmen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1056",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Var jobbar din man?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1057",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Han jobbar på ett företag i Stockholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0285",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej! Vad heter du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0286",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag heter Hina Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0287",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hur gammal är du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0288",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är tjugosju år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0289",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jobbar du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0290",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, jag jobbar inte. Jag lär mig svenska.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0291",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Var bor du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0292",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag bor i Liljeholmen, i Stockholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0293",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack. Välkommen, Hina!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0294",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack! Hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0295",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag är elektriker. Jag jobbar på ett företag."
+    }
+   ]
+  },
+  {
+   "id": "w0296",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Trettio, fyrtio, femtio, sextio."
+    }
+   ]
+  },
+  {
+   "id": "w0297",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag är programmerare. Jag bor i Stockholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0298",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Sjuttio, åttio, nittio, hundra."
+    }
+   ]
+  },
+  {
+   "id": "w0299",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är elektriker. Jag jobbar på ett företag."
+    }
+   ]
+  },
+  {
+   "id": "w0300",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag bor i Stockholm."
+    }
+   ]
+  },
+  {
+   "id": "w0301",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad gör du? — Jag är student."
+    }
+   ]
+  },
+  {
+   "id": "w0302",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag lär mig svenska."
+    }
+   ]
+  },
+  {
+   "id": "w0303",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej! Vad heter du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0304",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "klockan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0305",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "halv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0306",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kvart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0307",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "över",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0308",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "morgon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0309",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "förmiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0310",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "eftermiddag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0311",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kväll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0312",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "natt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0313",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0314",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "gå upp",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0315",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "äta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0316",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "börja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0317",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sova",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0318",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "gå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0319",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "alltid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0320",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tidigt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0321",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "frukost",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0322",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "timme",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0323",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "till",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0324",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sedan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0325",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hem",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0326",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sent",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0327",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "först",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0328",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad är klockan? — Den är halv nio."
+    }
+   ]
+  },
+  {
+   "id": "w0329",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan är kvart över åtta."
+    }
+   ]
+  },
+  {
+   "id": "w0330",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kursen börjar klockan halv sex."
+    }
+   ]
+  },
+  {
+   "id": "w0331",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan sex går Imran upp."
+    }
+   ]
+  },
+  {
+   "id": "w0332",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I dag jobbar jag inte."
+    }
+   ]
+  },
+  {
+   "id": "w0333",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Först äter jag frukost. Sedan går jag."
+    }
+   ]
+  },
+  {
+   "id": "w0334",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina går upp klockan sju."
+    }
+   ]
+  },
+  {
+   "id": "w0335",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Går du upp tidigt?"
+    }
+   ]
+  },
+  {
+   "id": "w0336",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan åtta går Karin hem."
+    }
+   ]
+  },
+  {
+   "id": "w0337",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På kvällen går jag på kursen."
+    }
+   ]
+  },
+  {
+   "id": "w0338",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "God morgon! Vad är klockan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0339",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "God morgon! Den är kvart över sex."
+    }
+   ]
+  },
+  {
+   "id": "w0340",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du går alltid upp tidigt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0341",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, jag går alltid upp klockan sex. Jag börjar klockan sju."
+    }
+   ]
+  },
+  {
+   "id": "w0342",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I dag går jag också upp tidigt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0343",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra! Nu äter vi frukost."
+    }
+   ]
+  },
+  {
+   "id": "w0344",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och i kväll går jag på kursen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0345",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra! Vi ses i kväll."
+    }
+   ]
+  },
+  {
+   "id": "w0346",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, vi ses! Hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0347",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid, går du upp tidigt?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0348",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, jag går upp klockan sex.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0349",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och sedan?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0350",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Sedan äter jag frukost. Jag börjar klockan åtta.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0351",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och på kvällen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0352",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "På kvällen går jag på kursen. Sedan går jag hem.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0353",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra! Vad är klockan nu?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0354",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Den är halv åtta.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0355",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan är halv nio."
+    }
+   ]
+  },
+  {
+   "id": "w0356",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nu är klockan kvart i nio."
+    }
+   ]
+  },
+  {
+   "id": "w0357",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan halv sex börjar kursen."
+    }
+   ]
+  },
+  {
+   "id": "w0358",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag går upp klockan sex. Sedan äter jag frukost.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0359",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad är klockan? — Den är halv nio."
+    }
+   ]
+  },
+  {
+   "id": "w0360",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag går upp klockan sju."
+    }
+   ]
+  },
+  {
+   "id": "w0361",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Först äter jag frukost. Sedan går jag."
+    }
+   ]
+  },
+  {
+   "id": "w0362",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På kvällen går jag på kursen."
+    }
+   ]
+  },
+  {
+   "id": "w0363",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Vad är klockan nu?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0364",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "måndag",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "w0365",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tisdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0366",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "onsdag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0367",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "torsdag",
+     "rate": "-20%",
+     "say": "torsdag!"
+    }
+   ]
+  },
+  {
+   "id": "w0368",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fredag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0369",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "lördag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0370",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "söndag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0371",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "januari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0372",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "februari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0373",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mars",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0374",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "april",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0375",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "maj",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0376",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "juni",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0377",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "juli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0378",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "augusti",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0379",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "september",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0380",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "oktober",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0381",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "november",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0382",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "december",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0383",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vecka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0384",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "dag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0385",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "födelsedag",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0386",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "när",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0387",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "väder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0388",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kall",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0389",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "varm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0390",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "regna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0391",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vinter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0392",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sommar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0393",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0394",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina fyller år den fjärde februari."
+    }
+   ]
+  },
+  {
+   "id": "w0395",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I dag är det tisdag den första september."
+    }
+   ]
+  },
+  {
+   "id": "w0396",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "När fyller du år?"
+    }
+   ]
+  },
+  {
+   "id": "w0397",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På söndagar jobbar Imran inte."
+    }
+   ]
+  },
+  {
+   "id": "w0398",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Måndag, tisdag, onsdag."
+    }
+   ]
+  },
+  {
+   "id": "w0399",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På vintern är det kallt."
+    }
+   ]
+  },
+  {
+   "id": "w0400",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det regnar i dag."
+    }
+   ]
+  },
+  {
+   "id": "w0401",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hur är vädret? — Det är varmt."
+    }
+   ]
+  },
+  {
+   "id": "w0402",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hina, när fyller du år?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0403",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den fjärde februari. Och du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0404",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "I juni.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0405",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I juni är det varmt!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0406",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja! Och i februari är det kallt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0407",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, i februari är det kallt i Stockholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0408",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "I dag är det tisdag. På torsdag går vi på kursen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0409",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja. Vi ses på torsdag!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1058",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hina, är det varmt på söndag?"
+    }
+   ]
+  },
+  {
+   "id": "w1059",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, det regnar på söndag.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1060",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och på lördag?"
+    }
+   ]
+  },
+  {
+   "id": "w1061",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På lördag regnar det inte. Det är kallt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1062",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, på vintern är det kallt i Sverige."
+    }
+   ]
+  },
+  {
+   "id": "w1063",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och på sommaren är det varmt.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1064",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Inte alltid!"
+    }
+   ]
+  },
+  {
+   "id": "w1065",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, inte alltid. Vi ses!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0420",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Måndag, tisdag, onsdag, torsdag."
+    }
+   ]
+  },
+  {
+   "id": "w0421",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Fredag, lördag, söndag."
+    }
+   ]
+  },
+  {
+   "id": "w0422",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag fyller år den fjärde februari.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0423",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På sommaren är det varmt. På vintern är det kallt."
+    }
+   ]
+  },
+  {
+   "id": "w0424",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag fyller år den fjärde februari."
+    }
+   ]
+  },
+  {
+   "id": "w0425",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I dag är det tisdag."
+    }
+   ]
+  },
+  {
+   "id": "w0426",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det regnar, och det är kallt."
+    }
+   ]
+  },
+  {
+   "id": "w0427",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På sommaren är det varmt."
+    }
+   ]
+  },
+  {
+   "id": "w0428",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! När fyller du år?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0429",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stad",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0430",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "torg",
+     "rate": "-20%",
+     "say": "Torg."
+    }
+   ]
+  },
+  {
+   "id": "w0431",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "station",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0432",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "apotek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0433",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bank",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0434",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "park",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0435",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "moské",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0436",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "där",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0437",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "här",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0438",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nära",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0439",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "långt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0440",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vänster",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0441",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "höger",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0442",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "rakt fram",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0443",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bredvid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0444",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mitt emot",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0445",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "hörn",
+     "rate": "-20%",
+     "say": "Hörn."
+    }
+   ]
+  },
+  {
+   "id": "w0446",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "svänga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0447",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bibliotek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0448",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "väg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0449",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "finnas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0450",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det finns ett apotek på hörnet."
+    }
+   ]
+  },
+  {
+   "id": "w0451",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det finns två parker i stan."
+    }
+   ]
+  },
+  {
+   "id": "w0452",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Finns det en bank här?"
+    }
+   ]
+  },
+  {
+   "id": "w0453",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Apoteket ligger mitt emot banken."
+    }
+   ]
+  },
+  {
+   "id": "w0454",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Biblioteket ligger bredvid parken."
+    }
+   ]
+  },
+  {
+   "id": "w0455",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Var ligger stationen?"
+    }
+   ]
+  },
+  {
+   "id": "w0456",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Gå rakt fram och sväng till vänster."
+    }
+   ]
+  },
+  {
+   "id": "w0457",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Sväng till höger vid banken."
+    }
+   ]
+  },
+  {
+   "id": "w0458",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Gå till stationen och sväng till höger."
+    }
+   ]
+  },
+  {
+   "id": "w0459",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ursäkta, var ligger apoteket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0460",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Apoteket? Gå rakt fram och sväng till vänster vid hörnet.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0461",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Till vänster vid hörnet?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0462",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja. Apoteket ligger mitt emot banken.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0463",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Är det långt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0464",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Nej, det är inte långt. Det är nära.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0465",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och finns det ett bibliotek här?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0466",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, biblioteket ligger bredvid stationen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0467",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack så mycket!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0468",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Varsågod! Hej då!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w1066",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Välkommen till Liljeholmen, Khalid!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1067",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack! Bor ni här?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1068",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, vi bor här, nära stationen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1069",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Finns det en bank i närheten?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1070",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, det finns en bank på torget.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1071",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och ett apotek?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1072",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, apoteket ligger mitt emot banken.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1073",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra! Finns det en moské här?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1074",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det finns en moské i närheten, och en park.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1075",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ligger parken långt bort?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1076",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, parken ligger där, bredvid biblioteket.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1077",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad bra!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0481",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Gå rakt fram och sväng till vänster."
+    }
+   ]
+  },
+  {
+   "id": "w0482",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det finns en bank och ett apotek på torget."
+    }
+   ]
+  },
+  {
+   "id": "w0483",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Biblioteket ligger bredvid parken, mitt emot stationen."
+    }
+   ]
+  },
+  {
+   "id": "w0484",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag bor nära stationen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0485",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ursäkta, var ligger apoteket?"
+    }
+   ]
+  },
+  {
+   "id": "w0486",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Gå rakt fram och sväng till vänster."
+    }
+   ]
+  },
+  {
+   "id": "w0487",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det finns en park i närheten."
+    }
+   ]
+  },
+  {
+   "id": "w0488",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag bor nära stationen."
+    }
+   ]
+  },
+  {
+   "id": "w0489",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ursäkta, var ligger stationen?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0490",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tunnelbana",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0491",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "buss",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0492",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "pendeltåg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0493",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tåg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0494",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "cykel",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0495",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "cykla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0496",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bil",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0497",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "biljett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0498",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hållplats",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0499",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "perrong",
+     "rate": "-30%",
+     "say": "perrong…"
+    }
+   ]
+  },
+  {
+   "id": "w0500",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "spår",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0501",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "köra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0502",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "åka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0503",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stiga på",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0504",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stiga av",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0505",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "minut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0506",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vilken",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0507",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "med",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0508",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "byta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0509",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "app",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0510",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0511",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "giltig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0512",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid åker tunnelbana till kursen."
+    }
+   ]
+  },
+  {
+   "id": "w0513",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar bussen till stationen."
+    }
+   ]
+  },
+  {
+   "id": "w0514",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tåget går från spår två."
+    }
+   ]
+  },
+  {
+   "id": "w0515",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag stiger på bussen vid hållplatsen."
+    }
+   ]
+  },
+  {
+   "id": "w0516",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina stiger av vid stationen."
+    }
+   ]
+  },
+  {
+   "id": "w0517",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vilket tåg går till Södertälje?"
+    }
+   ]
+  },
+  {
+   "id": "w0518",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vilken buss går till stationen?"
+    }
+   ]
+  },
+  {
+   "id": "w0519",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vilka bussar går till torget?"
+    }
+   ]
+  },
+  {
+   "id": "w0520",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Går bussen till stationen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0521",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja. Har du biljett?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0522",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, i SL-appen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0523",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra, tack.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0524",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och biblioteket? Var stiger jag av?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0525",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Du stiger av vid stationen. Biblioteket ligger bredvid stationen.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0526",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack! Är det långt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0527",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Nej, det är inte långt.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0528",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ursäkta, vilket tåg går till Södertälje?"
+    }
+   ]
+  },
+  {
+   "id": "w0529",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Pendeltåget på spår två."
+    }
+   ]
+  },
+  {
+   "id": "w0530",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack. Var ligger spår två?"
+    }
+   ]
+  },
+  {
+   "id": "w0531",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Där, till vänster."
+    }
+   ]
+  },
+  {
+   "id": "w0532",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och byter jag tåg?"
+    }
+   ]
+  },
+  {
+   "id": "w0533",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, du byter inte. Tåget går till Södertälje."
+    }
+   ]
+  },
+  {
+   "id": "w0534",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra. Tack så mycket!"
+    }
+   ]
+  },
+  {
+   "id": "w0535",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Har du giltig biljett?"
+    }
+   ]
+  },
+  {
+   "id": "w0536",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, jag har biljett i appen."
+    }
+   ]
+  },
+  {
+   "id": "w0537",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra! Hej då!"
+    }
+   ]
+  },
+  {
+   "id": "w0538",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tåget till Södertälje går från spår två."
+    }
+   ]
+  },
+  {
+   "id": "w0539",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag åker tunnelbana till kursen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0540",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina stiger av vid stationen."
+    }
+   ]
+  },
+  {
+   "id": "w0541",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bussen går klockan halv nio."
+    }
+   ]
+  },
+  {
+   "id": "w0542",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag åker buss till kursen."
+    }
+   ]
+  },
+  {
+   "id": "w0543",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vilket tåg går till Södertälje?"
+    }
+   ]
+  },
+  {
+   "id": "w0544",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag stiger av vid stationen."
+    }
+   ]
+  },
+  {
+   "id": "w0545",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har biljett i appen."
+    }
+   ]
+  },
+  {
+   "id": "w0546",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Har du biljett?"
+    }
+   ]
+  },
+  {
+   "id": "w0547",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vilja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0548",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "köpa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0549",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kosta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0550",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "många",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0551",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "gärna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0552",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bröd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0553",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ris",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0554",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kött",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0555",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kyckling",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0556",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fisk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0557",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "grönsak",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0558",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "frukt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0559",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tomat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0560",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "lök",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0561",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mjölk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0562",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vatten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0563",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ägg",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0564",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0565",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0566",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "krona",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0567",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "pengar",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0568",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "påse",
+     "rate": "-20%",
+     "say": "påse?"
+    }
+   ]
+  },
+  {
+   "id": "w0569",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mycket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0570",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "affär",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0571",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha ett kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "w0572",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vill du ha en påse?"
+    }
+   ]
+  },
+  {
+   "id": "w0573",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar kycklingen."
+    }
+   ]
+  },
+  {
+   "id": "w0574",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad kostar en påse ris?"
+    }
+   ]
+  },
+  {
+   "id": "w0575",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kycklingen kostar fyrtio kronor."
+    }
+   ]
+  },
+  {
+   "id": "w0576",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha sex ägg."
+    }
+   ]
+  },
+  {
+   "id": "w0577",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hur många tomater vill du ha?"
+    }
+   ]
+  },
+  {
+   "id": "w0578",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Yusuf äter mycket frukt."
+    }
+   ]
+  },
+  {
+   "id": "w0579",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "God dag! Varsågod.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0580",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "God dag. Är kycklingen halal?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0581",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, kycklingen är halal.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0582",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra. Vad kostar kycklingen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0583",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Fyrtio kronor.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0584",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar kycklingen. Och jag vill gärna ha ett kilo tomater.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0585",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ett kilo tomater, tjugo kronor. Vill du ha lök också?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0586",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, gärna. En påse lök, tack.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0587",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "En påse lök, tio kronor.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0588",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad kostar det?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0589",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Sjuttio kronor.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0590",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Varsågod. Tack!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0591",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej Hina! Vad köper du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0592",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Khalid! Bröd, mjölk och sex ägg. Och du?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0593",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Fisk och grönsaker. Och frukt till Yusuf.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0594",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Äter Yusuf mycket frukt?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0595",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, mycket!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0596",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad kostar en påse ris?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0597",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Fyrtio kronor.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0598",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och fisken? Hur mycket kostar fisken?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0599",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Femtio kronor.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0600",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra. Jag vill gärna ha fisk också.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0601",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kycklingen kostar fyrtio kronor."
+    }
+   ]
+  },
+  {
+   "id": "w0602",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha ett kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "w0603",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tomaterna kostar tjugotre kronor."
+    }
+   ]
+  },
+  {
+   "id": "w0604",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag köper bröd och mjölk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0605",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha ett kilo tomater."
+    }
+   ]
+  },
+  {
+   "id": "w0606",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad kostar en påse ris?"
+    }
+   ]
+  },
+  {
+   "id": "w0607",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Är kycklingen halal?"
+    }
+   ]
+  },
+  {
+   "id": "w0608",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag köper bröd och mjölk."
+    }
+   ]
+  },
+  {
+   "id": "w0609",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "God dag! Vad vill du ha?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0610",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kaffe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0611",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "te",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0612",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "socker",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0613",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "juice",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0614",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "smörgås",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0615",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "soppa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0616",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "dricka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0617",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kunna",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0618",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "få",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0619",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "smaka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0620",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "betala",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0621",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0622",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nota",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0623",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "servitör",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0624",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fläskkött",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0625",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "alkohol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0626",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "utan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0627",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "meny",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0628",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "god",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0629",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "beställa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0630",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "glas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0631",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fika",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0632",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag betala med kort?"
+    }
+   ]
+  },
+  {
+   "id": "w0633",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag få notan?"
+    }
+   ]
+  },
+  {
+   "id": "w0634",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Får jag betala med kort?"
+    }
+   ]
+  },
+  {
+   "id": "w0635",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag äter inte fläskkött."
+    }
+   ]
+  },
+  {
+   "id": "w0636",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ett te utan socker, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0637",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag dricker inte alkohol."
+    }
+   ]
+  },
+  {
+   "id": "w0638",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar ett te, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0639",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ska vi fika?"
+    }
+   ]
+  },
+  {
+   "id": "w0640",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack för maten!"
+    }
+   ]
+  },
+  {
+   "id": "w0641",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Khalid! Ska vi fika?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0642",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, gärna! Vad är klockan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0643",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan är fem. Kursen börjar halv sex.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0644",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra. Vad vill du dricka?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0645",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar ett te. Och du?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0646",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag vill gärna ha ett kaffe utan socker.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0647",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vill du ha en smörgås också?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0648",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, gärna.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0649",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag betalar i dag.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0650",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack, Karin!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0651",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Här är menyn."
+    }
+   ]
+  },
+  {
+   "id": "w0652",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack. Finns det fläskkött i soppan?"
+    }
+   ]
+  },
+  {
+   "id": "w0653",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, soppan är med kyckling."
+    }
+   ]
+  },
+  {
+   "id": "w0654",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra, jag äter inte fläskkött. Jag tar soppan."
+    }
+   ]
+  },
+  {
+   "id": "w0655",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Och vad vill du dricka?"
+    }
+   ]
+  },
+  {
+   "id": "w0656",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ett glas vatten, tack. Jag dricker inte alkohol."
+    }
+   ]
+  },
+  {
+   "id": "w0657",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Varsågod, soppan och vattnet."
+    }
+   ]
+  },
+  {
+   "id": "w0658",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack! Soppan smakar gott."
+    }
+   ]
+  },
+  {
+   "id": "w0659",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad bra!",
+     "rate": "-35%",
+     "say": "Vad bra!"
+    }
+   ]
+  },
+  {
+   "id": "w0660",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Kan jag få notan?"
+    }
+   ]
+  },
+  {
+   "id": "w0661",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja. Vill du betala med kort?"
+    }
+   ]
+  },
+  {
+   "id": "w0662",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0663",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag betala med kort?"
+    }
+   ]
+  },
+  {
+   "id": "w0664",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag äter inte fläskkött."
+    }
+   ]
+  },
+  {
+   "id": "w0665",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ett te utan socker, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0666",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag få notan?"
+    }
+   ]
+  },
+  {
+   "id": "w0667",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag betala med kort?"
+    }
+   ]
+  },
+  {
+   "id": "w0668",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar ett te, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0669",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag äter inte fläskkött."
+    }
+   ]
+  },
+  {
+   "id": "w0670",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag få notan?"
+    }
+   ]
+  },
+  {
+   "id": "w0671",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Vad vill du beställa?"
+    }
+   ]
+  },
+  {
+   "id": "w0672",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "jacka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0673",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "byxor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0674",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "skjorta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0675",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tröja",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0676",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "sko",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0677",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "klänning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0678",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "halsduk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0679",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "storlek",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0680",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0681",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "svart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0682",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "röd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0683",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "blå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0684",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "grön",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0685",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "dyr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0686",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "billig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0687",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "för",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0688",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "men",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0689",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "den",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0690",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0691",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "den här",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0692",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "väldigt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0693",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "butik",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0694",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "prova",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0695",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "passa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0696",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha en röd jacka."
+    }
+   ]
+  },
+  {
+   "id": "w0697",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Skorna är röda."
+    }
+   ]
+  },
+  {
+   "id": "w0698",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tar den svarta jackan."
+    }
+   ]
+  },
+  {
+   "id": "w0699",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den här jackan är fin."
+    }
+   ]
+  },
+  {
+   "id": "w0700",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "De här skorna är billiga."
+    }
+   ]
+  },
+  {
+   "id": "w0701",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jackan? Den är för dyr."
+    }
+   ]
+  },
+  {
+   "id": "w0702",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den gröna jackan är fin, men den är för dyr."
+    }
+   ]
+  },
+  {
+   "id": "w0703",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klänningen är väldigt fin."
+    }
+   ]
+  },
+  {
+   "id": "w0704",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej! Vad vill du ha?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0705",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Jag vill gärna ha en jacka till vintern.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0706",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vilken storlek?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0707",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Trettioåtta.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0708",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Den här jackan är fin. Den är väldigt varm.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0709",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag prova den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0710",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, varsågod.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0711",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den passar bra. Vad kostar den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0712",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Sexhundra kronor.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0713",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det är för dyrt. Har ni en billig jacka?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0714",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, den svarta jackan kostar trehundra kronor.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0715",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra, jag tar den svarta jackan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1078",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Imran! Jag vill gärna ha en tröja.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1079",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Den här blå tröjan är fin."
+    }
+   ]
+  },
+  {
+   "id": "w1080",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, men den passar inte.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1081",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Prova den svarta tröjan!"
+    }
+   ]
+  },
+  {
+   "id": "w1082",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den svarta tröjan passar bra. Vad kostar den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1083",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tvåhundra kronor. Den är billig."
+    }
+   ]
+  },
+  {
+   "id": "w1084",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bra, jag tar den. Och du, Imran?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1085",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag vill gärna ha en jacka. Den gröna jackan är fin, men den är för dyr."
+    }
+   ]
+  },
+  {
+   "id": "w1086",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad kostar den?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1087",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Åttahundra kronor!"
+    }
+   ]
+  },
+  {
+   "id": "w1088",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, den är väldigt dyr.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1089",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag tar inte jackan i dag."
+    }
+   ]
+  },
+  {
+   "id": "w0728",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jackan är röd och skorna är svarta."
+    }
+   ]
+  },
+  {
+   "id": "w0729",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den här tröjan är för dyr."
+    }
+   ]
+  },
+  {
+   "id": "w0730",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha storlek trettioåtta.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0731",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Skjortan är vit, men byxorna är gröna."
+    }
+   ]
+  },
+  {
+   "id": "w0732",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna ha en röd jacka."
+    }
+   ]
+  },
+  {
+   "id": "w0733",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag prova den?"
+    }
+   ]
+  },
+  {
+   "id": "w0734",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Den här tröjan är för dyr."
+    }
+   ]
+  },
+  {
+   "id": "w0735",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Har ni den i storlek trettioåtta?"
+    }
+   ]
+  },
+  {
+   "id": "w0736",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej! Vilken storlek har du?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0737",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "lägenhet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0738",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "rum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0739",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sovrum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0740",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vardagsrum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0741",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kök",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0742",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "badrum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0743",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "toalett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0744",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "säng",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0745",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bord",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0746",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stol",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0747",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fönster",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0748",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "dörr",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0749",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "hyra",
+     "rate": "-20%",
+     "say": "hyra,"
+    }
+   ]
+  },
+  {
+   "id": "w0750",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vicevärd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0751",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "våning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0752",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0753",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stor",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0754",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "liten",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0755",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "under",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0756",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ligga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0757",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stå",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0758",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "första",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0759",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "andra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0760",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tredje",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0761",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bordet står i köket."
+    }
+   ]
+  },
+  {
+   "id": "w0762",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Telefonen ligger på bordet."
+    }
+   ]
+  },
+  {
+   "id": "w0763",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det står en säng i sovrummet."
+    }
+   ]
+  },
+  {
+   "id": "w0764",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Toaletten är i badrummet."
+    }
+   ]
+  },
+  {
+   "id": "w0765",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Skorna står under sängen."
+    }
+   ]
+  },
+  {
+   "id": "w0766",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi bor på tredje våningen."
+    }
+   ]
+  },
+  {
+   "id": "w0767",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Erik bor på första våningen."
+    }
+   ]
+  },
+  {
+   "id": "w0768",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi har ett litet kök."
+    }
+   ]
+  },
+  {
+   "id": "w0769",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Rummen är små."
+    }
+   ]
+  },
+  {
+   "id": "w0770",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Huset är stort."
+    }
+   ]
+  },
+  {
+   "id": "w0771",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej, det är Erik.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0772",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Erik, det är Hina på tredje våningen. Det är ett problem i badrummet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0773",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "I badrummet? Vad är det?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0774",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det är toaletten.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0775",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag förstår. Jag kommer klockan fyra.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0776",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan fyra? Bra, tack!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0777",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Varsågod. Hej då!",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0778",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0779",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Khalid! Det här är vardagsrummet.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0780",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad fint! Är lägenheten stor?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0781",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, den är liten. Vi har två rum och kök.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0782",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och sovrummet?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0783",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Sovrummet ligger bredvid vardagsrummet. Sängen står under fönstret.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0784",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och köket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0785",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Köket är litet, men det är fint.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0786",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Står bordet i köket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0787",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, bordet och två stolar står i köket.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0788",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bor ni på första våningen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0789",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, vi bor på tredje våningen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0790",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad bra! Hej då, Hina!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0791",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bordet står i köket."
+    }
+   ]
+  },
+  {
+   "id": "w0792",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Telefonen ligger på bordet."
+    }
+   ]
+  },
+  {
+   "id": "w0793",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi bor på tredje våningen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0794",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Lägenheten har ett litet kök och ett stort badrum."
+    }
+   ]
+  },
+  {
+   "id": "w0795",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi bor på tredje våningen."
+    }
+   ]
+  },
+  {
+   "id": "w0796",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Lägenheten har två rum och kök."
+    }
+   ]
+  },
+  {
+   "id": "w0797",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Sängen står i sovrummet."
+    }
+   ]
+  },
+  {
+   "id": "w0798",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det är ett problem i badrummet."
+    }
+   ]
+  },
+  {
+   "id": "w0799",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej, det är Erik. Vad är problemet?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0800",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "läkare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0801",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vårdcentral",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0802",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "sjuk",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0803",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "huvud",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0804",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0805",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hals",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0806",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "rygg",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "w0807",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "arm",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0808",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ben",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0809",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0810",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "öga",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0811",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "feber",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0812",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ont",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0813",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "medicin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0814",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "recept",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0815",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "måste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0816",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "eftersom",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0817",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "varför",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0818",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "trött",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0819",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0820",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "hos",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0821",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har ont i halsen."
+    }
+   ]
+  },
+  {
+   "id": "w0822",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har feber, och jag är trött."
+    }
+   ]
+  },
+  {
+   "id": "w0823",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Imran är hos läkaren."
+    }
+   ]
+  },
+  {
+   "id": "w0824",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du måste dricka mycket vatten."
+    }
+   ]
+  },
+  {
+   "id": "w0825",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du får inte jobba i dag."
+    }
+   ]
+  },
+  {
+   "id": "w0826",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du behöver inte komma."
+    }
+   ]
+  },
+  {
+   "id": "w0827",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag kommer inte, eftersom jag är sjuk."
+    }
+   ]
+  },
+  {
+   "id": "w0828",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag kommer inte, eftersom jag inte har tid."
+    }
+   ]
+  },
+  {
+   "id": "w0829",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Varför är du trött?"
+    }
+   ]
+  },
+  {
+   "id": "w0830",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej, vårdcentralen, det är Johan.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0831",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej, det är Hina Qureshi. Jag vill gärna boka en tid.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0832",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad gäller det?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0833",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har ont i huvudet, och jag har feber.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0834",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag förstår. Kan du komma i dag klockan tre?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0835",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan tre? Ja, det går bra.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0836",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra. Läkaren heter Maria Sandberg.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0837",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack så mycket. Hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0838",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej, Imran. Hur mår du?"
+    }
+   ]
+  },
+  {
+   "id": "w0839",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag mår inte bra. Jag har ont i halsen."
+    }
+   ]
+  },
+  {
+   "id": "w0840",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Har du feber?"
+    }
+   ]
+  },
+  {
+   "id": "w0841",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, lite. Och jag är trött."
+    }
+   ]
+  },
+  {
+   "id": "w0842",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du måste dricka mycket te och sova."
+    }
+   ]
+  },
+  {
+   "id": "w0843",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Måste jag ta medicin?"
+    }
+   ]
+  },
+  {
+   "id": "w0844",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, du behöver inte ta medicin."
+    }
+   ]
+  },
+  {
+   "id": "w0845",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Men du får inte jobba i dag, eftersom du är sjuk."
+    }
+   ]
+  },
+  {
+   "id": "w0846",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag förstår. Tack!"
+    }
+   ]
+  },
+  {
+   "id": "w0847",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Varsågod. Hej då, Imran!"
+    }
+   ]
+  },
+  {
+   "id": "w0848",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har ont i magen."
+    }
+   ]
+  },
+  {
+   "id": "w0849",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag kommer inte i dag, eftersom jag är sjuk.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0850",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du måste dricka mycket vatten."
+    }
+   ]
+  },
+  {
+   "id": "w0851",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag har ont i ryggen och i armen."
+    }
+   ]
+  },
+  {
+   "id": "w0852",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har ont i huvudet."
+    }
+   ]
+  },
+  {
+   "id": "w0853",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag vill gärna boka en tid."
+    }
+   ]
+  },
+  {
+   "id": "w0854",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har feber, och jag är trött."
+    }
+   ]
+  },
+  {
+   "id": "w0855",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag kommer inte, eftersom jag är sjuk."
+    }
+   ]
+  },
+  {
+   "id": "w0856",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej, vårdcentralen, det är Johan. Vad gäller det?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0857",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "kommun",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0858",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "blankett",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0859",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "förnamn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0860",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "efternamn",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0861",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "födelsedatum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0862",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "född",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0863",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "gift",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0864",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "adress",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0865",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "pass",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0866",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "uppehållstillstånd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0867",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "datum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0868",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fylla i",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0869",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "namnteckning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0870",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vänta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0871",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "skriva",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0872",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "brev",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0873",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "öppen",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0874",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "stängd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0875",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "personnummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0876",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "samordningsnummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0877",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "postnummer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0878",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "skicka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0879",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är född den fjärde februari i Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "w0880",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Mitt förnamn är Hina."
+    }
+   ]
+  },
+  {
+   "id": "w0881",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad är ditt efternamn?"
+    }
+   ]
+  },
+  {
+   "id": "w0882",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan du stava ditt efternamn?"
+    }
+   ]
+  },
+  {
+   "id": "w0883",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ursäkta, kan du säga det igen?"
+    }
+   ]
+  },
+  {
+   "id": "w0884",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vänta här, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0885",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag fyller i blanketten."
+    }
+   ]
+  },
+  {
+   "id": "w0886",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Fyll i blanketten, tack."
+    }
+   ]
+  },
+  {
+   "id": "w0887",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du måste fylla i den här blanketten."
+    }
+   ]
+  },
+  {
+   "id": "w0888",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej! Vad är ditt förnamn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0889",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hina.",
+     "pitch": "+12Hz",
+     "rate": "-10%",
+     "say": "Hina!"
+    }
+   ]
+  },
+  {
+   "id": "w0890",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och vad är ditt efternamn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0891",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Qureshi.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0892",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Kan du stava ditt efternamn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0893",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ku, u, ärr, e, ess, hå, i.",
+     "pitch": "+12Hz",
+     "rate": "-25%"
+    }
+   ]
+  },
+  {
+   "id": "w0894",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack. Och var är du född?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0895",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är född i Faisalabad, i Pakistan.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0896",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra. Vänta här, tack.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0897",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag förstår. Tack!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0898",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Du måste fylla i den här blanketten."
+    }
+   ]
+  },
+  {
+   "id": "w0899",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Skriver jag min adress här?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0900",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, och ditt födelsedatum."
+    }
+   ]
+  },
+  {
+   "id": "w0901",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Och sedan?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0902",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Sedan skriver du under här."
+    }
+   ]
+  },
+  {
+   "id": "w0903",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ursäkta, kan du säga det igen?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0904",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Skriv under här, under ditt namn."
+    }
+   ]
+  },
+  {
+   "id": "w0905",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra. Är ni öppna på lördag?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0906",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nej, på lördag är det stängt."
+    }
+   ]
+  },
+  {
+   "id": "w0907",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag förstår. Tack, hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0908",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Du måste fylla i blanketten."
+    }
+   ]
+  },
+  {
+   "id": "w0909",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är född den fjärde februari i Faisalabad.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0910",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag är gift, och min fru heter Rania.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0911",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vänta här, tack. Det tar tio minuter."
+    }
+   ]
+  },
+  {
+   "id": "w0912",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Mitt förnamn är Hina."
+    }
+   ]
+  },
+  {
+   "id": "w0913",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är född i Faisalabad."
+    }
+   ]
+  },
+  {
+   "id": "w0914",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan du säga det igen?"
+    }
+   ]
+  },
+  {
+   "id": "w0915",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag fyller i blanketten."
+    }
+   ]
+  },
+  {
+   "id": "w0916",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej! Vad är ditt förnamn?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0917",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tycka om",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0918",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "gilla",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0919",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "älska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0920",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "spela",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0921",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "cricket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0922",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fotboll",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0923",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "läsa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0924",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bok",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0925",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "musik",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0926",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "mat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0927",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "titta",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0928",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tv",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0929",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "vän",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0930",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tillsammans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0931",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "helg",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "w0932",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "nästa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0933",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bjuda in",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0934",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "fest",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0935",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "present",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0936",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ska",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0937",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Imran tycker om att spela cricket."
+    }
+   ]
+  },
+  {
+   "id": "w0938",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tycker inte om fisk."
+    }
+   ]
+  },
+  {
+   "id": "w0939",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Khalid gillar fotboll."
+    }
+   ]
+  },
+  {
+   "id": "w0940",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I morgon ska jag spela cricket."
+    }
+   ]
+  },
+  {
+   "id": "w0941",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På lördag ska vi åka till Vaxholm."
+    }
+   ]
+  },
+  {
+   "id": "w0942",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På lördag har vi fest hemma hos oss. Vill du komma?"
+    }
+   ]
+  },
+  {
+   "id": "w0943",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, gärna! Tack för inbjudan!"
+    }
+   ]
+  },
+  {
+   "id": "w0944",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tyvärr kan jag inte."
+    }
+   ]
+  },
+  {
+   "id": "w1090",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Khalid! Tycker du om cricket?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1091",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, jag älskar cricket!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1092",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På söndag ska Imran spela cricket i parken. Vill du komma?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1093",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, gärna! Vilken tid?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1094",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan tio.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1095",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra. Kan Yusuf komma också?",
+     "pitch": "+12Hz",
+     "rate": "-10%",
+     "say": "Bra. Kan Jusuf komma också?"
+    }
+   ]
+  },
+  {
+   "id": "w1096",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, gärna! Han kan titta på.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1097",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Tack för inbjudan! Hej då!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0953",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Karin, torsdag den fjärde februari fyller jag år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0954",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad trevligt!",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0955",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Lördag den sjätte februari har vi fest hemma hos oss. Vill du komma?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0956",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, gärna! Vilken tid?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0957",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Klockan ett.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0958",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack för inbjudan! Vad gillar du, Hina?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0959",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tycker om musik och böcker.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0960",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad bra! Vi ses på lördag.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0961",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tycker om att läsa."
+    }
+   ]
+  },
+  {
+   "id": "w0962",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "På söndag ska jag spela cricket."
+    }
+   ]
+  },
+  {
+   "id": "w0963",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tycker inte om fotboll."
+    }
+   ]
+  },
+  {
+   "id": "w0964",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi ska titta på tv tillsammans i kväll."
+    }
+   ]
+  },
+  {
+   "id": "w0965",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tycker om att läsa."
+    }
+   ]
+  },
+  {
+   "id": "w0966",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag tycker inte om fotboll."
+    }
+   ]
+  },
+  {
+   "id": "w0967",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "På söndag ska jag spela cricket."
+    }
+   ]
+  },
+  {
+   "id": "w0968",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, gärna! Tack för inbjudan!"
+    }
+   ]
+  },
+  {
+   "id": "w0969",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Vad tycker du om att göra på helgen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0970",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "i går",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0971",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "förra",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0972",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "meddelande",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0973",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "vykort",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0974",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "besöka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0975",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "resa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0976",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "strand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0977",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "skärgård",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0978",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "museum",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0979",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bröllop",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0980",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "träffa",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0981",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "båt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0982",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "härlig",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0983",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "allt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0984",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "ingenting",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0985",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "hälsning",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0986",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bli",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0987",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "bild",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0988",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "tillbaka",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "w0989",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi har varit i Vaxholm."
+    }
+   ]
+  },
+  {
+   "id": "w0990",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hon har skrivit ett vykort."
+    }
+   ]
+  },
+  {
+   "id": "w0991",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Har du ätit?"
+    }
+   ]
+  },
+  {
+   "id": "w0992",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I går var jag sjuk."
+    }
+   ]
+  },
+  {
+   "id": "w0993",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Förra helgen var det kallt."
+    }
+   ]
+  },
+  {
+   "id": "w0994",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I lördags var vi i Vaxholm."
+    }
+   ]
+  },
+  {
+   "id": "w0995",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Rania!"
+    }
+   ]
+  },
+  {
+   "id": "w0996",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hälsningar Hina"
+    }
+   ]
+  },
+  {
+   "id": "w0997",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Khalid! Vad har du gjort i helgen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w0998",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag har spelat cricket med Imran.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w0999",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad bra! Var det fint väder?",
+     "pitch": "-14Hz",
+     "rate": "-10%",
+     "say": "Vad bra – var det fint väder?"
+    }
+   ]
+  },
+  {
+   "id": "w1000",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, det var varmt. Och du, Karin?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1001",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har läst en bok och tittat på tv.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w1002",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hina och Imran har varit i Vaxholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1003",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Har de sett skärgården?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w1004",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, och de har besökt ett museum.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1005",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vad trevligt! Nu börjar vi.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w1006",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej Rania!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1007",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I lördags var Imran och jag i Vaxholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1008",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Skärgården var väldigt fin!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1009",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det var varmt, och vi var på stranden.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1010",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Det var härligt!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1011",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Nu är vi hemma i Stockholm igen.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1012",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har tagit många bilder.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1013",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hälsningar Hina",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1014",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I lördags var vi i Vaxholm.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1015",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag har spelat cricket med Imran.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1016",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi har ätit fisk och ris."
+    }
+   ]
+  },
+  {
+   "id": "w1017",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hon har skrivit ett vykort till Rania."
+    }
+   ]
+  },
+  {
+   "id": "w1018",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har spelat cricket."
+    }
+   ]
+  },
+  {
+   "id": "w1019",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Vi har varit i Vaxholm."
+    }
+   ]
+  },
+  {
+   "id": "w1020",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I går var jag hemma."
+    }
+   ]
+  },
+  {
+   "id": "w1021",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hälsningar Hina"
+    }
+   ]
+  },
+  {
+   "id": "w1022",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Vad har du gjort i helgen?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "w1106",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Hej Hina! Grattis på födelsedagen!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1107",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack, Khalid! Nu är jag tjugoåtta år.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1108",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Här är en present.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1109",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack så mycket! Vad fint! Vill du ha kaffe?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1110",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Ja, gärna. Tack!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1111",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Maten är väldigt god!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1112",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Tack! Imran och jag har lagat maten tillsammans.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1113",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Vad trevligt! Tycker du om att laga mat?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1114",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Ja, jag älskar att laga mat. Hur mår Rania och Yusuf?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1115",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Bra, tack! De kommer klockan två.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1035",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag talar urdu och engelska.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "w1036",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag är elektriker, och jag jobbar på ett företag."
+    }
+   ]
+  },
+  {
+   "id": "w1037",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "I dag regnar det, och det är kallt."
+    }
+   ]
+  },
+  {
+   "id": "w1038",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Kan jag få ett glas vatten?"
+    }
+   ]
+  },
+  {
+   "id": "w1039",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag har ont i ryggen."
+    }
+   ]
+  },
+  {
+   "id": "w1040",
+   "lines": [
+    {
+     "voice": "sv-SE-MattiasNeural",
+     "text": "Jag tycker om att spela cricket."
+    }
+   ]
+  },
+  {
+   "id": "w1041",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag heter Hina, och jag kommer från Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "w1042",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag bor i Liljeholmen i Stockholm."
+    }
+   ]
+  },
+  {
+   "id": "w1043",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Jag är tjugoåtta år, och jag är gift."
+    }
+   ]
+  },
+  {
+   "id": "w1044",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Min man heter Imran, och han är elektriker."
+    }
+   ]
+  },
+  {
+   "id": "w1045",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Lägenheten har två rum och kök."
+    }
+   ]
+  },
+  {
+   "id": "w1046",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Hej! Vad heter du, och var kommer du från?",
+     "pitch": "-14Hz",
+     "rate": "-10%",
+     "say": "Hej. Vad heter du? Och var kommer du från?"
+    }
+   ]
+  },
+  {
+   "id": "w1047",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Bussen till stationen går klockan halv nio."
+    }
+   ]
+  },
+  {
+   "id": "w1048",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "När jag bodde i Lahore, arbetade jag på en skola."
+    }
+   ]
+  },
+  {
+   "id": "w1049",
+   "lines": [
+    {
+     "voice": "sv-SE-SofieNeural",
+     "text": "Om jag hade mer tid, skulle jag lära mig svenska varje kväll."
+    }
+   ]
+  }
+ ]
+}

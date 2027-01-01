@@ -1,0 +1,95 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "w0009": {
+   "text": "I",
+   "sha": "047e1f3cec3c5dc9",
+   "heardBySoftware": "Mm.",
+   "evidence": "tried first; against Y: clip +1.5, its own recording +0.9 TOO NEAR"
+  },
+  "w0025": {
+   "text": "Y",
+   "sha": "0ef9ff99d807e883",
+   "heardBySoftware": "Mm.",
+   "evidence": "tried first; against I: clip -0.9, its own recording -1.4 TOO NEAR"
+  },
+  "w0027": {
+   "text": "Å",
+   "sha": "74e9204f4b52604f",
+   "heardBySoftware": "O.",
+   "evidence": "tried first; against O: clip +1.8, its own recording +1.9 TOO NEAR"
+  },
+  "w0085": {
+   "text": "A, Y, I, U, O, Å.",
+   "sha": "5badd866e1139b1f",
+   "heardBySoftware": "A, I, I, U, Å, Å.",
+   "evidence": ""
+  },
+  "w0097": {
+   "text": "jag",
+   "sha": "e7511aa11ec088db",
+   "heardBySoftware": "Ja.",
+   "evidence": "tried first; against Ja: clip -3.5, its own recording -3.5 TOO NEAR"
+  },
+  "w0113": {
+   "text": "och",
+   "sha": "e5949078d063645b",
+   "heardBySoftware": "Å.",
+   "evidence": "tried first; against Å: clip -2.4, its own recording -1.3 TOO NEAR"
+  },
+  "w0182": {
+   "text": "en",
+   "sha": "787acfa23ec41013",
+   "heardBySoftware": "M.",
+   "evidence": "tried first; against M: clip -0.0, its own recording -1.7 TOO NEAR"
+  },
+  "w0183": {
+   "text": "det",
+   "sha": "9eb88b55dc9af243",
+   "heardBySoftware": "10.",
+   "evidence": "tried first; against T: clip -1.0, its own recording -2.8 TOO NEAR"
+  },
+  "w0244": {
+   "text": "i",
+   "sha": "64572108c68290e6",
+   "heardBySoftware": "Mm.",
+   "evidence": "tried first; against Y: clip +0.6, its own recording -0.1 TOO NEAR"
+  },
+  "w0532": {
+   "text": "Och byter jag tåg?",
+   "sha": "916b13e141965ff4",
+   "heardBySoftware": "Och biter jag tåg.",
+   "evidence": "tried first; against Och biter jag tåg: clip +0.2, its own recording -1.0 TOO NEAR"
+  },
+  "w0553": {
+   "text": "ris",
+   "sha": "41332d70cc14546e",
+   "heardBySoftware": "Rys.",
+   "evidence": "tried first; against Rys: clip -2.6, its own recording -3.2 TOO NEAR"
+  },
+  "w0815": {
+   "text": "måste",
+   "sha": "c38728e35b1dc434",
+   "heardBySoftware": "Mosta",
+   "evidence": "tried first; against Mosta: clip +1.6, its own recording +0.1 TOO NEAR"
+  },
+  "w0973": {
+   "text": "vykort",
+   "sha": "83c6ec7084b2f128",
+   "heardBySoftware": "Vikort.",
+   "evidence": "tried first; against Vikort: clip -2.9, its own recording -2.9 TOO NEAR"
+  },
+  "w0990": {
+   "text": "Hon har skrivit ett vykort.",
+   "sha": "f278e6aca8e8776f",
+   "heardBySoftware": "Hon har skrivit ett vikort.",
+   "evidence": ""
+  },
+  "w1017": {
+   "text": "Hon har skrivit ett vykort till Rania.",
+   "sha": "18af7384cfe32a51",
+   "heardBySoftware": "Hon har skrivit ett vikort till Rania.",
+   "evidence": ""
+  }
+ }
+}
