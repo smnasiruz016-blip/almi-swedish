@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CitizenshipChecker } from "@/components/sv/CitizenshipChecker";
-import { CHECKED_ON, DECIDES, FEE, LANGUAGE_NOW, LANGUAGE_TEST, SOCIETY_PROOFS, SRC, SWEDISH_PROOFS } from "@/lib/sv/exam-facts";
+import { DECIDES, FEE, LANGUAGE_CHECKED_ON, LANGUAGE_NOW, LANGUAGE_TEST, SOCIETY_PROOFS, SRC, SWEDISH_PROOFS } from "@/lib/sv/exam-facts";
 
 export const revalidate = false;
 export const metadata: Metadata = {
@@ -36,7 +36,7 @@ export default function CheckerPage() {
         <section className="rounded-2xl border border-almi-accent/50 bg-almi-paper p-5">
           <h2 className={H2}>Language test: where it stands</h2>
           <p className="mt-2">{LANGUAGE_TEST} {LANGUAGE_NOW}</p>
-          <p className="mt-2 text-sm">Checked {CHECKED_ON}. <Src href={SRC.moved} name="Migrationsverket" /></p>
+          <p className="mt-2 text-sm">Checked {LANGUAGE_CHECKED_ON}. <Src href={SRC.uhrTest} name="UHR" /> · <Src href={SRC.moved} name="Migrationsverket" /></p>
         </section>
         <section>
           <h2 className={H2}>The fee</h2>

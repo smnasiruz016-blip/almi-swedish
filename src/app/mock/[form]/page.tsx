@@ -71,7 +71,7 @@ export default async function MockFormPage({ params }: { params: Promise<{ form:
         ) : null}
         {civics ? (
           <p className="mt-3 text-xs text-almi-text-muted">
-            This practice covers the society test. A Swedish language test may come later; its date is not settled.
+            This practice covers the society test. A Swedish-language test will be introduced at a later time; UHR gives no date.
           </p>
         ) : null}
 

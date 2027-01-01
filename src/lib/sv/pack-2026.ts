@@ -93,7 +93,7 @@ const GUIDE = { need: CIVICS.scoring.guide_pass_raw, text: `AlmiSwedish practice
 const civicsMock = (m: RawCivics["mocks"][number], n: number) => civics(m.item_ids.map((id) => byId.get(id)!), {
   slug: `samhallskunskap-2026-${n}`, title: `Society test · mock ${n}`, label: CIVICS_LABEL,
   lead: `${m.questions} questions in Swedish on all 13 chapters of UHR's study book Sverige i fokus, each with its source and page after you finish.`,
-}, "civics", "Samhällskunskap", m.time_min, [`${m.questions} questions and ${m.time_min} minutes are the format reported for the try-out on 15 August 2026. UHR has not announced the format of the next test.`], GUIDE);
+}, "civics", "Samhällskunskap", m.time_min, [`${m.questions} questions and ${m.time_min} minutes are the format reported for the try-out on 15 August 2026. UHR has not announced the format of the next civics test.`], GUIDE);
 const CHAPTERS = [...new Map(CIVICS.items.map((i) => [i.chapter, i.chapter_title]))].sort((a, b) => a[0] - b[0]);
 const chapterSet = ([n, title]: [number, string]) => {
   const items = CIVICS.items.filter((i) => i.chapter === n);

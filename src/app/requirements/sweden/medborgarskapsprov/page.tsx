@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CHECKED_ON, DECIDES, FEE, LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, OUR_MOCK_FORMAT, PASS_MARK, SOCIETY_PROOFS, SRC, SWEDEX, SWEDISH_PROOFS } from "@/lib/sv/exam-facts";
+import { CHECKED_ON, DECIDES, FEE, LANGUAGE_CHECKED_ON, LANGUAGE_NOW, LANGUAGE_TEST, NEXT_TEST, OUR_MOCK_FORMAT, PASS_MARK, SOCIETY_PROOFS, SRC, SWEDEX, SWEDISH_PROOFS } from "@/lib/sv/exam-facts";
 import { PACK_COUNTS, packGroup } from "@/lib/sv/pack-2026";
 import { PackMockList } from "@/components/sv/PackMockList";
 
@@ -17,7 +17,7 @@ const PATH = "/requirements/sweden/medborgarskapsprov";
 export const metadata: Metadata = {
   title: { absolute: "Sweden's Citizenship Test (Medborgarskapsprovet): What Is Actually Known" },
   description:
-    "Sweden's citizenship test: what happened at the first sitting in August 2026, the next test in spring 2027, the fee, and which other proofs count. Official sources, plus original practice.",
+    "Sweden's citizenship test: what happened at the first sitting in August 2026, the next civics test in spring 2027, the fee, and which other proofs count. Official sources, plus original practice.",
   alternates: { canonical: PATH },
   openGraph: {
     title: "Medborgarskapsprovet — an honest guide to Sweden's new citizenship test",
@@ -66,7 +66,7 @@ const KNOWN = [
   { k: "First sitting", v: "15 August 2026, in Stockholm: a try-out (utprövningsprov), free of charge." },
   { k: "Format", v: "On paper, in Swedish, multiple-choice questions with four options and one right answer." },
   { k: "Result of the try-out", v: PASS_MARK },
-  { k: "Next test", v: NEXT_TEST },
+  { k: "Next civics test", v: NEXT_TEST },
   { k: "Fee", v: FEE },
   { k: "Source material", v: "UHR's own study material Sverige i fokus — free as a PDF and as audio — in 13 chapters after a short introduction. Corrected edition of 10 August 2026." },
   { k: "Residence rule", v: "Eight years' habitual residence as the main rule, since 6 June 2026, with no transitional arrangements." },
@@ -75,7 +75,7 @@ const KNOWN = [
 const UNKNOWN = [
   { k: "The official pass mark", v: "UHR shows it only in each candidate's results account. The 28 of 40 figure comes from the media, so we call our own 70 % line a practice guide line." },
   { k: "The language test", v: LANGUAGE_TEST },
-  { k: "The next format", v: "UHR has not announced the number of questions or the time for the next test." },
+  { k: "The next format", v: "UHR has not announced the number of questions or the time for the next civics test." },
 ];
 
 function Fact({ k, v }: { k: string; v: string }) {
@@ -150,7 +150,7 @@ export default function Page() {
             <a href={SRC.uhrTest} target="_blank" rel="noopener noreferrer" className="underline">UHR</a> ·{" "}
             <a href={SRC.uhrFaq} target="_blank" rel="noopener noreferrer" className="underline">UHR questions and answers</a> ·{" "}
             <a href={SRC.regulation} target="_blank" rel="noopener noreferrer" className="underline">SFS 2026:451</a> · media:{" "}
-            <a href={SRC.radio} target="_blank" rel="noopener noreferrer" className="underline">Sveriges Radio</a>. Checked {CHECKED_ON}.
+            <a href={SRC.radio} target="_blank" rel="noopener noreferrer" className="underline">Sveriges Radio</a>. Checked {CHECKED_ON}; the language test {LANGUAGE_CHECKED_ON}.
           </p>
         </section>
 

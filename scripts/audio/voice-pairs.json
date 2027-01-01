@@ -1,0 +1,36 @@
+{
+ "what": "May two roles that are ONE Edge voice at two pitches speak in the same dialogue? And are Sofie and Mattias real Swedish voices, not silently a voice of a neighbour language? Asked by the pack (FINAL_CHECK, open item 1).",
+ "measuredOn": "2026-12-31",
+ "with": "The same 8 sentences in every role, compared with Resemblyzer 0.1.4 (local): how often two clips of one role are more alike than a clip of each role. 0.5 is a guess, 1.0 is always. No person has listened.",
+ "voiceList": [
+  "sv-SE-MattiasNeural",
+  "sv-SE-SofieNeural"
+ ],
+ "aliasTest": {
+  "sameFiles": "no file is equal between two roles (SHA-256), nor with Pernille, Finn, Christel or Jeppe (the service's voices of the two neighbour languages) on the same Swedish sentences",
+  "sofie_mattias_toldApart": 1.0,
+  "sofie_against_norwegian_and_danish_toldApart": 1.0,
+  "decision": "two real sv-SE voices, no substitution, no third voice"
+ },
+ "pairs": {
+  "◆A": {
+   "roles": "F1 + F2",
+   "toldApart": 0.69,
+   "decision": "REFUSED (no dialogue uses it)"
+  },
+  "◆B": {
+   "roles": "M1 + M2 (Imran, Khalid)",
+   "toldApart": 0.89,
+   "decision": "REFUSED: below 0.90, the limit of the Portuguese and the Dutch course; the pack's written fallback dialogues are used"
+  },
+  "◆C": {
+   "roles": "F2 + F3 (Hina, Karin)",
+   "toldApart": 1.0,
+   "decision": "approved by this measure"
+  }
+ },
+ "refused": [
+  "◆A",
+  "◆B"
+ ]
+}

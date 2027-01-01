@@ -1,0 +1,197 @@
+{
+ "w0020": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "D 6.4, det 5.4, P 8.1, Tia 4.1; I 7.0, Hej 9.4, i 6.4"
+ },
+ "w0078": {
+  "rate": "-10%",
+  "say": "Hej. Hina Qureshi!",
+  "evidence": "Hej! Hina Kurashi 2.4; Hej 18.5, hej 17.9, Hej då 22.1"
+ },
+ "w0105": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "heta?",
+  "evidence": "Hietta 4.0; det 6.9, Z 5.7, Hina 5.5"
+ },
+ "w0384": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Tag 4.4; D 4.1, Ja 6.0, det 4.2"
+ },
+ "w0431": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Stachon 3.3; S 8.1, I 8.8, stor 7.3"
+ },
+ "w0568": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "påse?",
+  "evidence": "Påsse 2.1; under 9.8, också 9.3, stå 7.7"
+ },
+ "w0929": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Vem 2.8; vem 2.4, V 7.8, den 7.1"
+ },
+ "w0971": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Föra 2.9; F 8.6, Ja 10.1, köra 5.6"
+ },
+ "w0749": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "hyra,",
+  "evidence": "Hira 2.1; Ja 8.3, Hej då 9.9, Hina 4.5"
+ },
+ "w0893": {
+  "rate": "-25%",
+  "evidence": "medium and large-v3: K-U-U-R-E-S-H-I (ku = the name of Q)"
+ },
+ "w0999": {
+  "rate": "-10%",
+  "say": "Vad bra – var det fint väder?",
+  "evidence": "medium and large-v3: Vad bra! Var det fint väder!"
+ },
+ "w1046": {
+  "rate": "-10%",
+  "say": "Hej. Vad heter du? Och var kommer du från?",
+  "evidence": "medium: Hej! Vad heter du? Och var kommer du från?"
+ },
+ "w0259": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Forte 6.6, I 11.3, F 12.5; i 10.6, fjorton 9.7"
+ },
+ "w0255": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Kotta 11.5, prata 9.0, Ja 12.4; G 8.6"
+ },
+ "w0177": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Mam 2.1, M 6.3, A 7.8; Ja 7.4, mamma 4.3"
+ },
+ "w0174": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Som 4.2, S 6.8, från 6.9; sol 5.1, Ja 9.8"
+ },
+ "w0010": {
+  "role": "F1",
+  "rate": "-20%",
+  "evidence": "G 3.5, Y 2.6, I 3.8, V 5.9; G 3.5"
+ },
+ "w0261": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Sex still 8.5, Lite 13.3, kilo 10.2; Ja 11.7, S 11.7"
+ },
+ "w0264": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Nyttig 7.2, I 11.2, N 11.8; i 11.2"
+ },
+ "w0366": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Omstad 8.0, I 11.9, dag 9.1; under 7.5, de 10.0"
+ },
+ "w0501": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Kör 5.8, Ja 7.9, prova 6.6; spela 7.9"
+ },
+ "w0613": {
+  "role": "F1",
+  "rate": "-20%",
+  "evidence": "Ljus 2.4, Ja 6.7, J 3.9; S 5.7"
+ },
+ "w0676": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Skog 2.7, K 7.4, god 9.5; ska 5.5, stå 7.2"
+ },
+ "w0659": {
+  "rate": "-35%",
+  "say": "Vad bra!",
+  "evidence": "Var bra 2.2, Ja 11.0, V 9.1; bra 5.7"
+ },
+ "w0738": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "M 8.2, Ja 8.1, arm 5.9, Ljung 7.4; bil 6.2"
+ },
+ "w0820": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Hus 3.3, H 7.1, Hej 9.8; hus 3.8, X 7.0"
+ },
+ "w0445": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "Hörn.",
+  "evidence": "Han 7.9, Ö 8.9, han 7.6; Ja 12.8, Hej 12.1"
+ },
+ "w0873": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "Öppna 6.3, den 7.5, Förlåt 13.4; utan 8.5, en 8.6"
+ },
+ "w0806": {
+  "role": "F1",
+  "rate": "-10%",
+  "evidence": "Rigg 2.0, Y 7.7, W 7.5; I 9.3"
+ },
+ "w0889": {
+  "rate": "-10%",
+  "say": "Hina!",
+  "evidence": "Kina 2.9, Ja 8.8, kunna 6.1; spela 6.0"
+ },
+ "w0931": {
+  "role": "F1",
+  "rate": "-35%",
+  "evidence": "Härlig 5.5, Hej 6.1, dag 4.3; härlig 5.0"
+ },
+ "w0207": {
+  "rate": "-10%",
+  "say": "Barnet heter Yusuf.",
+  "evidence": "large-v3: Barnet heter Yusuf."
+ },
+ "w1095": {
+  "rate": "-10%",
+  "say": "Bra. Kan Yusuf komma också?",
+  "evidence": "large-v3: Bra! Kan Yusuf komma också?"
+ },
+ "w0364": {
+  "rate": "-10%",
+  "evidence": "large-v3: Måndag"
+ },
+ "w0367": {
+  "role": "F1",
+  "rate": "-20%",
+  "say": "torsdag!",
+  "evidence": "margin 7.1 in the comparison"
+ },
+ "w0430": {
+  "role": "M1",
+  "rate": "-20%",
+  "say": "Torg.",
+  "evidence": "margin 4.4 in the comparison"
+ },
+ "w0611": {
+  "role": "M1",
+  "rate": "-20%",
+  "evidence": "A 6.6, Anden. Tomten 17.9; I 3.1, D 4.3, Hej 5.8"
+ },
+ "w0499": {
+  "role": "M1",
+  "rate": "-30%",
+  "say": "perrong…",
+  "evidence": "Parong 2.0; Förlåt 10.3, Tack 11.7, Ja 10.1"
+ }
+}
