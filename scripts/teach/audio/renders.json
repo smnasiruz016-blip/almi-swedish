@@ -327,6 +327,7 @@
    {
     "voice": "sv-SE-SofieNeural",
     "text": "O",
+    "say": "Ohh",
     "rate": "-20%"
    }
   ],
@@ -334,7 +335,7 @@
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 0.46,
+  "seconds": 0.44,
   "pieces": [
    ".audio-pieces/w0015/00.wav"
   ]
@@ -1260,14 +1261,14 @@
     "text": "Hej. Hina Qureshi.",
     "pitch": "+12Hz",
     "rate": "-10%",
-    "say": "Hej. Hina Qureshi!"
+    "say": "Hej. Hina Korechi!"
    }
   ],
   "file": "w0078.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 2.97,
+  "seconds": 2.9,
   "pieces": [
    ".audio-pieces/w0078/00.wav"
   ]
@@ -1452,14 +1453,16 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "A, Y, I, U, O, Å."
+    "text": "A, Y, I, U, O, Å.",
+    "say": "A! Y! I! U! Ohh! Å!",
+    "rate": "-15%"
    }
   ],
   "file": "w0085.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 3.72,
+  "seconds": 8.11,
   "pieces": [
    ".audio-pieces/w0085/00.wav"
   ]
@@ -2155,14 +2158,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Vad heter du? — Jag heter Imran Qureshi."
+    "text": "Vad heter du? — Jag heter Imran Qureshi.",
+    "say": "Vad heter du? — Jag heter Imran Korechi."
    }
   ],
   "file": "w0130.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 3.86,
+  "seconds": 3.83,
   "pieces": [
    ".audio-pieces/w0130/00.wav"
   ]
@@ -2551,7 +2555,8 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Nej, från Faisalabad. Och du?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Nej, från Fesalabad. Och du?"
    }
   ],
   "file": "w0152.mp3",
@@ -2659,7 +2664,8 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Jag heter Hina. Jag kommer från Pakistan, från Faisalabad.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Jag heter Hina. Jag kommer från Pakistan, från Fesalabad."
    }
   ],
   "file": "w0159.mp3",
@@ -3403,14 +3409,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Yusuf är fem år."
+    "text": "Yusuf är fem år.",
+    "say": "Josof är fem år."
    }
   ],
   "file": "w0201.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.58,
+  "seconds": 1.66,
   "pieces": [
    ".audio-pieces/w0201/00.wav"
   ]
@@ -3485,14 +3492,14 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Barnet heter Yusuf.",
     "rate": "-10%",
-    "say": "Barnet heter Jusuf."
+    "say": "Barnet heter Josof."
    }
   ],
   "file": "w0207.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.93,
+  "seconds": 1.89,
   "pieces": [
    ".audio-pieces/w0207/00.wav"
   ]
@@ -3517,14 +3524,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Hennes son heter Yusuf."
+    "text": "Hennes son heter Yusuf.",
+    "say": "Hennes son heter Josof."
    }
   ],
   "file": "w0211.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.87,
+  "seconds": 1.91,
   "pieces": [
    ".audio-pieces/w0211/00.wav"
   ]
@@ -3813,7 +3821,8 @@
     "voice": "sv-SE-MattiasNeural",
     "text": "Han heter Yusuf. Han är fem år. Och du? Har du barn?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Han heter Josof. Han är fem år. Och du? Har du barn?"
    }
   ],
   "file": "w0226.mp3",
@@ -3899,14 +3908,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Khalid har en fru och ett barn. Hans son heter Yusuf."
+    "text": "Khalid har en fru och ett barn. Hans son heter Yusuf.",
+    "say": "Khalid har en fru och ett barn. Hans son heter Josof."
    }
   ],
   "file": "w0233.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 4.66,
+  "seconds": 4.67,
   "pieces": [
    ".audio-pieces/w0233/00.wav"
   ]
@@ -4783,14 +4793,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Jag heter Hina Qureshi.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Jag heter Hina Korechi."
    }
   ],
   "file": "w0286.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.7,
+  "seconds": 1.64,
   "pieces": [
    ".audio-pieces/w0286/00.wav"
   ]
@@ -9608,14 +9619,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Yusuf äter mycket frukt."
+    "text": "Yusuf äter mycket frukt.",
+    "say": "Josof äter mycket frukt."
    }
   ],
   "file": "w0578.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.97,
+  "seconds": 1.99,
   "pieces": [
    ".audio-pieces/w0578/00.wav"
   ]
@@ -9926,14 +9938,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Äter Yusuf mycket frukt?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Äter Josof mycket frukt?"
    }
   ],
   "file": "w0594.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.89,
+  "seconds": 1.84,
   "pieces": [
    ".audio-pieces/w0594/00.wav"
   ]
@@ -10016,14 +10029,15 @@
     "voice": "sv-SE-MattiasNeural",
     "text": "Fisk och grönsaker. Och frukt till Yusuf.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Fisk och grönsaker. Och frukt till Josof."
    }
   ],
   "file": "w0593.mp3",
   "voices": [
    "sv-SE-MattiasNeural"
   ],
-  "seconds": 4.32,
+  "seconds": 4.17,
   "pieces": [
    ".audio-pieces/w0593/00.wav"
   ]
@@ -13907,14 +13921,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Hej, det är Hina Qureshi. Jag vill gärna boka en tid.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Hej, det är Hina Korechi. Jag vill gärna boka en tid."
    }
   ],
   "file": "w0831.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 4.38,
+  "seconds": 4.44,
   "pieces": [
    ".audio-pieces/w0831/00.wav"
   ]
@@ -14824,14 +14839,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Jag är född den fjärde februari i Faisalabad."
+    "text": "Jag är född den fjärde februari i Faisalabad.",
+    "say": "Jag är född den fjärde februari i Fesalabad."
    }
   ],
   "file": "w0879.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 2.89,
+  "seconds": 2.84,
   "pieces": [
    ".audio-pieces/w0879/00.wav"
   ]
@@ -14981,14 +14997,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Jag är född i Faisalabad, i Pakistan.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Jag är född i Fesalabad, i Pakistan."
    }
   ],
   "file": "w0895.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 2.64,
+  "seconds": 2.68,
   "pieces": [
    ".audio-pieces/w0895/00.wav"
   ]
@@ -15033,14 +15050,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Qureshi.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Korechi."
    }
   ],
   "file": "w0891.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 0.82,
+  "seconds": 0.71,
   "pieces": [
    ".audio-pieces/w0891/00.wav"
   ]
@@ -15050,6 +15068,7 @@
    {
     "voice": "sv-SE-SofieNeural",
     "text": "Ku, u, ärr, e, ess, hå, i.",
+    "say": "Q, U, R, E, S, H, I!",
     "pitch": "+12Hz",
     "rate": "-25%"
    }
@@ -15058,7 +15077,7 @@
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 6.3,
+  "seconds": 5.73,
   "pieces": [
    ".audio-pieces/w0893/00.wav"
   ]
@@ -15356,14 +15375,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Jag är född den fjärde februari i Faisalabad.",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Jag är född den fjärde februari i Fesalabad."
    }
   ],
   "file": "w0909.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 2.75,
+  "seconds": 2.69,
   "pieces": [
    ".audio-pieces/w0909/00.wav"
   ]
@@ -15576,14 +15596,15 @@
   "asked": [
    {
     "voice": "sv-SE-SofieNeural",
-    "text": "Jag är född i Faisalabad."
+    "text": "Jag är född i Faisalabad.",
+    "say": "Jag är född i Fesalabad."
    }
   ],
   "file": "w0913.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 1.81,
+  "seconds": 1.79,
   "pieces": [
    ".audio-pieces/w0913/00.wav"
   ]
@@ -16225,14 +16246,14 @@
     "text": "Bra. Kan Yusuf komma också?",
     "pitch": "+12Hz",
     "rate": "-10%",
-    "say": "Bra. Kan Jusuf komma också?"
+    "say": "Bra. Kan Josof komma också?"
    }
   ],
   "file": "w1095.mp3",
   "voices": [
    "sv-SE-MattiasNeural"
   ],
-  "seconds": 3.67,
+  "seconds": 3.7,
   "pieces": [
    ".audio-pieces/w1095/00.wav"
   ]
@@ -17481,14 +17502,15 @@
     "voice": "sv-SE-SofieNeural",
     "text": "Ja, jag älskar att laga mat. Hur mår Rania och Yusuf?",
     "pitch": "+12Hz",
-    "rate": "+6%"
+    "rate": "+6%",
+    "say": "Ja, jag älskar att laga mat. Hur mår Rania och Josof?"
    }
   ],
   "file": "w1114.mp3",
   "voices": [
    "sv-SE-SofieNeural"
   ],
-  "seconds": 4.88,
+  "seconds": 4.72,
   "pieces": [
    ".audio-pieces/w1114/00.wav"
   ]

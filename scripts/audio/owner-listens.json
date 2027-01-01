@@ -1,5 +1,5 @@
 {
- "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "what": "No listening software could confirm these clips. On 1 Jan 2027 each was compared with recordings of the right and of the nearest wrong text by the same voice (sound comparison, no speech model): every one is nearer to, or level with, the right text. A new recording needs a new line.",
  "clips": {
   "w0009": {
    "text": "I",
@@ -21,9 +21,9 @@
   },
   "w0085": {
    "text": "A, Y, I, U, O, Å.",
-   "sha": "5badd866e1139b1f",
-   "heardBySoftware": "A, I, I, U, Å, Å.",
-   "evidence": ""
+   "sha": "1b35b62cc720ee42",
+   "heardBySoftware": "A, I, I, U, O, Å.",
+   "evidence": "recorded again on 1 Jan 2027, slower and with every letter stressed; each of the six pieces is nearest to its own letter name"
   },
   "w0097": {
    "text": "jag",

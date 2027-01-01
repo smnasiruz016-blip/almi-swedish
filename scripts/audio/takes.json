@@ -159,12 +159,12 @@
  },
  "w0207": {
   "rate": "-10%",
-  "say": "Barnet heter Jusuf.",
+  "say": "Barnet heter Yusuf.",
   "evidence": "large-v3: Barnet heter Yusuf."
  },
  "w1095": {
   "rate": "-10%",
-  "say": "Bra. Kan Jusuf komma också?",
+  "say": "Bra. Kan Yusuf komma också?",
   "evidence": "large-v3: Bra! Kan Yusuf komma också?"
  },
  "w0364": {

@@ -82,17 +82,22 @@ const lessons = raw.map(toLesson), placement = j<RawItem[]>(join(PACK, man.place
 
 // ── a clip for every spoken text ──
 type Line = { voice: string; text: string; rate?: string; pitch?: string; say?: string };
-/** Read with other marks, the words stay the same (checked below). */
-const SAY: Record<string, string> = {};
+/** Read with other marks, the words stay the same (checked below). Three letter clips of 1 Jan 2027: both voices read a lone O like Å ("Ohh" gives the
+ *  real name of O), and they spell the written name "ku" as K-U (the letter Q itself is read right). */
+const SAY: Record<string, string> = { w0015: "Ohh", w0085: "A! Y! I! U! Ohh! Å!", w0893: "Q, U, R, E, S, H, I!" };
+/** Names the Swedish voices read wrongly: only the voice gets this spelling, the learner sees the name. Each was measured against Urdu and Arabic voices
+ *  saying the same name (1 Jan 2027): Yusuf had the Swedish y; Qureshi a front vowel and the dark sj-sound; Faisalabad "aj" for one long vowel. */
+const VOICE_NAMES: Record<string, string> = { Yusuf: "Josof", Qureshi: "Korechi", Faisalabad: "Fesalabad" };
+const forVoice = (s: string) => Object.entries(VOICE_NAMES).reduce((t, [name, say]) => t.replace(new RegExp(`\\b${name}`, "g"), say), s);
 /** Read by another voice than the list names. */
 const READER: Record<string, string> = {};
 /** Said slower than the list asks, because it was not clear enough. */
-const PACE: Record<string, string> = {};
+const PACE: Record<string, string> = { w0085: "-15%", w0893: "-15%" };
 /** Another take of the same text, because no listening check could confirm the first one (found and proved by the same checks): another approved
  *  reader for a word of the word list, another speed, or other marks. The words stay the same (checked below). */
 const TAKES = opt<Record<string, { role?: string; rate?: string; say?: string }>>(join(process.cwd(), "scripts/audio/takes.json")) ?? {};
-// "Jusuf" is the Swedish way to write the name Yusuf: the voice gets it, the learner sees Yusuf
-const onlyWords = (s: string) => s.toLowerCase().replace(/\bjusuf\b/g, "yusuf").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+const LETTER: Record<string, string> = { ohh: "o", q: "ku", r: "ärr", s: "ess", h: "hå" }; // a letter and its written name are the same word
+const onlyWords = (s: string) => s.toLowerCase().replace(/(?<!\p{L})(ohh|[qrsh])(?!\p{L})/gu, (x) => LETTER[x]).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.filter((c) => ![...replaced].some((r) => c.where.startsWith(r))).concat(newClips).map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {
   const c = list.get(where), voice = TEACH_VOICES[role];
@@ -109,6 +114,7 @@ const clip = (t: Target, where: string, role = "F1", word = false) => {
     if (take.rate) line.rate = take.rate;
     if (take.say) line.say = take.say;
   }
+  const said = forVoice(line.say ?? line.text); if (said !== line.text) line.say = said;
 };
 for (const l of lessons) {
   l.words.forEach((t) => clip(t, `${l.id}.words.${t.id}`, "F1", true)); l.grammar.forEach((g) => g.examples.forEach((t, i) => clip(t, `${l.id}.grammar.${g.id}.examples[${i}]`)));

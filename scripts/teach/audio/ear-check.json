@@ -207,15 +207,17 @@
   },
   "w0015": {
    "pass": true,
-   "sha": "328852157ec7628e",
-   "seconds": 0.46,
+   "sha": "b762c687479b9990",
+   "seconds": 0.44,
    "lengthOk": true,
    "lines": [
     {
      "text": "O",
-     "heard": "O.",
+     "heard": "1.",
      "pass": true,
-     "model": "large-v3"
+     "model": "large-v3",
+     "evidence": "best of 85: O -2.0, Å -2.6, Ö -4.2; against Å: clip +0.6, its own recording -1.9; against Ö: clip +2.2, its own recording -2.0; against I: clip +2.3, its own recording -4.0; against 1: clip +4.0, its own recording -4.7; 0.31 s, rendered again 0.31 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
@@ -1099,17 +1101,15 @@
   },
   "w0078": {
    "pass": true,
-   "sha": "f84c5aa12c050c1b",
-   "seconds": 2.97,
+   "sha": "661859a2242ee895",
+   "seconds": 2.9,
    "lengthOk": true,
    "lines": [
     {
      "text": "Hej. Hina Qureshi.",
-     "heard": "Hej! Hina Kureishi",
+     "heard": "Hej! Hina Koreshi",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 80: Hej! Hina Kureishi -1.7, Hej. Hina Qureshi -2.1, Hej -2.5; against Hej! Hina Kureishi: clip -0.4, its own recording -3.6; against Hej: clip +0.3, its own recording -18.1; against hej: clip +2.8, its own recording -15.1; 2.84 s, rendered again 2.84 s",
-     "by": "chosen against its rivals"
+     "model": "large-v3#"
     }
    ]
   },
@@ -1199,13 +1199,13 @@
   },
   "w0085": {
    "pass": false,
-   "sha": "5badd866e1139b1f",
-   "seconds": 3.72,
+   "sha": "1b35b62cc720ee42",
+   "seconds": 8.11,
    "lengthOk": true,
    "lines": [
     {
      "text": "A, Y, I, U, O, Å.",
-     "heard": "A, I, I, U, Å, Å.",
+     "heard": "A, I, I, U, O, Å.",
      "pass": false,
      "model": "large-v3"
     }
@@ -1835,8 +1835,8 @@
   },
   "w0130": {
    "pass": true,
-   "sha": "82f66d63b018a061",
-   "seconds": 3.86,
+   "sha": "4c7a63a7c75ed6bc",
+   "seconds": 3.83,
    "lengthOk": true,
    "lines": [
     {
@@ -2143,7 +2143,7 @@
   },
   "w0152": {
    "pass": true,
-   "sha": "7676f8303a80c315",
+   "sha": "6efa99fc6c306f5b",
    "seconds": 3.44,
    "lengthOk": true,
    "lines": [
@@ -2241,7 +2241,7 @@
   },
   "w0159": {
    "pass": true,
-   "sha": "2a5995450f899eb7",
+   "sha": "023ac72e988851ba",
    "seconds": 4.98,
    "lengthOk": true,
    "lines": [
@@ -2831,8 +2831,8 @@
   },
   "w0201": {
    "pass": true,
-   "sha": "1d18791ecf5ed351",
-   "seconds": 1.58,
+   "sha": "c46feae2c7a04d9a",
+   "seconds": 1.66,
    "lengthOk": true,
    "lines": [
     {
@@ -2915,15 +2915,17 @@
   },
   "w0207": {
    "pass": true,
-   "sha": "2aef7542a78e0c1c",
-   "seconds": 1.93,
+   "sha": "b072d09a76417751",
+   "seconds": 1.89,
    "lengthOk": true,
    "lines": [
     {
      "text": "Barnet heter Yusuf.",
-     "heard": "Barnet heter Jusuf.",
+     "heard": "Barnet heter Josef.",
      "pass": true,
-     "model": "small@6"
+     "model": "large-v3",
+     "evidence": "best of 80: Barnet heter Josef -0.9, Barnet heter Yusuf -4.2, Ja -6.5; against Barnet heter Josef: clip -3.3, its own recording -5.6; against Ja: clip +2.3, its own recording -16.3; against I: clip +3.3, its own recording -16.8; 1.73 s, rendered again 1.73 s",
+     "by": "chosen against its rivals"
     }
    ]
   },
@@ -2971,8 +2973,8 @@
   },
   "w0211": {
    "pass": true,
-   "sha": "736a0dd5cae2d997",
-   "seconds": 1.87,
+   "sha": "f7a9607bded2b9ae",
+   "seconds": 1.91,
    "lengthOk": true,
    "lines": [
     {
@@ -3181,7 +3183,7 @@
   },
   "w0226": {
    "pass": true,
-   "sha": "f8dd57a789f7c54d",
+   "sha": "ca7f0a2c1f8c2416",
    "seconds": 7.5,
    "lengthOk": true,
    "lines": [
@@ -3279,15 +3281,15 @@
   },
   "w0233": {
    "pass": true,
-   "sha": "8b97e3cb3f008c2a",
-   "seconds": 4.66,
+   "sha": "8bc1b716b8a8061b",
+   "seconds": 4.67,
    "lengthOk": true,
    "lines": [
     {
      "text": "Khalid har en fru och ett barn. Hans son heter Yusuf.",
-     "heard": "Khalid har en fru och ett barn. Hans son heter Yusuf. Khalid har en fru och ett barn. Hans son heter Yusuf.",
+     "heard": "Khalid har en fru och ett barn. Hans son heter Yusuf.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -4000,8 +4002,8 @@
   },
   "w0286": {
    "pass": true,
-   "sha": "0a7142657a5dd0db",
-   "seconds": 1.7,
+   "sha": "ec72dbe725a6b783",
+   "seconds": 1.64,
    "lengthOk": true,
    "lines": [
     {
@@ -8080,15 +8082,15 @@
   },
   "w0578": {
    "pass": true,
-   "sha": "05041445cad11088",
-   "seconds": 1.97,
+   "sha": "90759af88a3613d1",
+   "seconds": 1.99,
    "lengthOk": true,
    "lines": [
     {
      "text": "Yusuf äter mycket frukt.",
      "heard": "Yusuf äter mycket frukt.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -8290,29 +8292,29 @@
   },
   "w0593": {
    "pass": true,
-   "sha": "7ba7c1bedf4b5a70",
-   "seconds": 4.32,
+   "sha": "ebc3eb41473fba8a",
+   "seconds": 4.17,
    "lengthOk": true,
    "lines": [
     {
      "text": "Fisk och grönsaker. Och frukt till Yusuf.",
-     "heard": "Fisk och grönsaker. Och frukt till Yusuf.",
+     "heard": "Fisk och grönsaker, och frukt till Yusuf.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
   "w0594": {
    "pass": true,
-   "sha": "a0db95ebca35c545",
-   "seconds": 1.89,
+   "sha": "c687467f8c1cadca",
+   "seconds": 1.84,
    "lengthOk": true,
    "lines": [
     {
      "text": "Äter Yusuf mycket frukt?",
-     "heard": "Äter Yusuf mycket frukt.",
+     "heard": "Äter Jusuf mycket frukt.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -11633,8 +11635,8 @@
   },
   "w0831": {
    "pass": true,
-   "sha": "e83954f0fc5631fc",
-   "seconds": 4.38,
+   "sha": "386f905335dd726b",
+   "seconds": 4.44,
    "lengthOk": true,
    "lines": [
     {
@@ -12305,15 +12307,15 @@
   },
   "w0879": {
    "pass": true,
-   "sha": "62082bc5318fcbd9",
-   "seconds": 2.89,
+   "sha": "d06d0890d158e177",
+   "seconds": 2.84,
    "lengthOk": true,
    "lines": [
     {
      "text": "Jag är född den fjärde februari i Faisalabad.",
-     "heard": "Jag är född den fjärde februari i Faisalabad.",
+     "heard": "Jag är född den 4 februari i Faisalabad.",
      "pass": true,
-     "model": "small@6"
+     "model": "medium@6"
     }
    ]
   },
@@ -12475,17 +12477,15 @@
   },
   "w0891": {
    "pass": true,
-   "sha": "3f881b7bcb9a4f25",
-   "seconds": 0.82,
+   "sha": "b7a3975edabc5f8a",
+   "seconds": 0.71,
    "lengthOk": true,
    "lines": [
     {
      "text": "Qureshi.",
-     "heard": "Tyra i huvudet.",
+     "heard": "Koreshi.",
      "pass": true,
-     "model": "large-v3",
-     "evidence": "best of 81: Qureshi -2.9, Tack -3.9, Ja -4.0; against Tack: clip +1.0, its own recording -11.1; against Ja: clip +1.1, its own recording -10.9; against Hej: clip +1.5, its own recording -13.1; against Tyra i huvudet: clip +6.0, its own recording -10.3; 0.68 s, rendered again 0.68 s",
-     "by": "chosen against its rivals"
+     "model": "large-v3"
     }
    ]
   },
@@ -12505,15 +12505,15 @@
   },
   "w0893": {
    "pass": true,
-   "sha": "a677600e94cc9c06",
-   "seconds": 6.3,
+   "sha": "c3dd734236e38bde",
+   "seconds": 5.73,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ku, u, ärr, e, ess, hå, i.",
-     "heard": "K-U-U-R-E-S-H-I.",
+     "heard": "Q U R E S H I",
      "pass": true,
-     "model": "large-v3#"
+     "model": "medium"
     }
    ]
   },
@@ -12533,8 +12533,8 @@
   },
   "w0895": {
    "pass": true,
-   "sha": "b0e048772b4a0dcb",
-   "seconds": 2.64,
+   "sha": "b18f55045e729988",
+   "seconds": 2.68,
    "lengthOk": true,
    "lines": [
     {
@@ -12729,15 +12729,15 @@
   },
   "w0909": {
    "pass": true,
-   "sha": "44602b44bd8271ff",
-   "seconds": 2.75,
+   "sha": "2ca4340a4b6dd55c",
+   "seconds": 2.69,
    "lengthOk": true,
    "lines": [
     {
      "text": "Jag är född den fjärde februari i Faisalabad.",
-     "heard": "Jag är född den fjärde februari i Faisalabad.",
+     "heard": "Jag är född den 4 februari i Faisalabad.",
      "pass": true,
-     "model": "small@6"
+     "model": "medium@6"
     }
    ]
   },
@@ -12785,15 +12785,15 @@
   },
   "w0913": {
    "pass": true,
-   "sha": "84d46511c34ff993",
-   "seconds": 1.81,
+   "sha": "804e22a9a47eb057",
+   "seconds": 1.79,
    "lengthOk": true,
    "lines": [
     {
      "text": "Jag är född i Faisalabad.",
      "heard": "Jag är född i Faisalabad.",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -13307,8 +13307,8 @@
   },
   "w1095": {
    "pass": true,
-   "sha": "3a214538a7f8532d",
-   "seconds": 3.67,
+   "sha": "37acca5a2170c069",
+   "seconds": 3.7,
    "lengthOk": true,
    "lines": [
     {
@@ -14448,8 +14448,8 @@
   },
   "w1114": {
    "pass": true,
-   "sha": "8973b7cfa33ca694",
-   "seconds": 4.88,
+   "sha": "3b1e528624afb417",
+   "seconds": 4.72,
    "lengthOk": true,
    "lines": [
     {
