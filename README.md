@@ -28,8 +28,8 @@ Three rules specific to this product, because Sweden's citizenship test is brand
 
 1. **Never state a pass mark for Medborgarskapsprovet.** UHR has not published one. Anyone quoting a number is
    guessing, and we say so rather than joining them.
-2. **Never imply the citizenship language test exists.** UHR indicates autumn 2028 at the earliest and has set
-   no CEFR level. We ship no practice for it — there is nothing published to practise against.
+2. **Never imply the citizenship language test exists.** UHR says it comes at a later time, gives no date and
+   has set no CEFR level. We ship no practice for it — there is nothing published to practise against.
 3. **We are not affiliated with UHR, and we say so on the page.** UHR has stated publicly that it does not
    stand behind unofficial practice tests found online and that their quality is not checked by UHR. That
    includes ours. The site points users at UHR's free *Sverige i fokus* as the source of truth.

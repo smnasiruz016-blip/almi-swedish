@@ -40,7 +40,9 @@ function walk(dir: string, out: string[] = []): string[] {
 const BANNED: [RegExp, string][] = [
   [/≈\s?C1/, "Stockholm University states no level for Tisus"],
   [/(has )?(not published|published no) (a )?pass mark/i, "UHR shows the pass mark to each candidate"],
-  [/by law|the law:|planned by October 2027/i, "1 October 2027 is a deadline in an assignment, not a law"],
+  [/by law|the law:|planned by October 2027/i, "no law sets a date for the language test"],
+  [/(October|autumn|oktober|hösten) (2027|2028)/i, "a date for the language test: UHR gives none"],
+  [/language[- ]test[^.]{0,90}\b20(2[7-9]|3\d)\b|\b20(2[7-9]|3\d)\b[^.]{0,60}language[- ]test/i, "a year for the language test: UHR gives none"],
   [/autumn 2029/i, "a date known only from the media"],
   [/(?<!“|General )Swedish B1–B2/, "there is no exam called Swedish B1–B2"],
   [/first sitting[^.]{0,40}\bis a pilot/i, "the first sitting is over"],
@@ -172,7 +174,8 @@ function check(w: World): string[] {
   /* G10 */
   const X = w.facts;
   if (!/Sveriges Radio and The Local reported that 28 of the 40/.test(X.PASS_MARK)) bad("G10 FACTS 28 of 40 is not called a media figure");
-  if (!/not a date set in law, and it may be moved/.test(X.LANGUAGE_TEST)) bad("G10 FACTS the language-test date is not called a movable deadline");
+  if (!/at a later time and gives no date/.test(X.LANGUAGE_TEST) || /\b20(2[7-9]|3\d)\b/.test(X.LANGUAGE_TEST + X.LANGUAGE_NOW)) bad("G10 FACTS the language test gets a date that UHR does not give");
+  if (!/next civics test, which is planned for April–May 2027/.test(X.NEXT_TEST)) bad("G10 FACTS the 2027 date is not tied to the civics test");
   if (!/SEK 2,000 applies to tests held from 2027/.test(X.FEE)) bad("G10 FACTS the fee from 2027 is missing");
   if (!/from 31 December 2026/.test(X.SWEDEX)) bad("G10 FACTS the end of Swedex is missing");
   if (!/does not state a CEFR level/.test(X.TISUS_IS) || !/no official exam/.test(X.GENERAL_SWEDISH)) bad("G10 FACTS Tisus or general practice is given a status it does not have");
@@ -229,6 +232,9 @@ const FAULTS: [string, string, (w: World) => World][] = [
   ["an SFI test loses its label", "G9", client((m) => { if (m.group === "sfid") m.label = null; })],
   ["28 of 40 is stated as official", "G10", withFacts({ PASS_MARK: "You need 28 of 40 to pass." })],
   ["the language test is fixed", "G10", withFacts({ LANGUAGE_TEST: "The language test starts on 1 October 2027." })],
+  ["the language test gets a year on a page", "G9", file("src/app/mock/[form]/page.tsx", (s) => s.replace("UHR gives no date.", "the language test starts in 2028."))],
+  ["the old deadline is back on a page", "G9", file("src/app/exams/page.tsx", (s) => s.replace("{SWEDEX}", "{SWEDEX} It must be held by 1 October 2027."))],
+  ["the 2027 date is given to any test", "G10", withFacts({ NEXT_TEST: "The next test is planned for April–May 2027." })],
   ["SFI D is not an accepted proof", "G10", withFacts({ SWEDISH_PROOFS: facts.SWEDISH_PROOFS.filter((p) => !/course D/.test(p)) })],
   ["two tasks share an id", "G11", withPack({ packRows: () => [...pack.packRows(), pack.packRows()[0]] })],
 ];

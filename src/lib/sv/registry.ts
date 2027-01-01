@@ -14,8 +14,8 @@
 //     *utprövningsprov* (pilot), free of charge. Provisional format per UHR: ~60
 //     four-option MCQ, 90 minutes, Swedish, on paper, from UHR's "Sverige i fokus".
 //     RR-488: UHR shows the pass mark only in each candidate's results account; 28 of 40 is a MEDIA figure.
-//   • LANGUAGE component: the requirement applies from 6 June 2026, the TEST does not exist. 1 October 2027 is the deadline in
-//     a government assignment, NOT a date in law, and Migrationsverket says it may move. Accepted proofs today: SFI course D,
+//   • LANGUAGE component: the requirement applies from 6 June 2026, the TEST does not exist and has no date: UHR says
+//     "vid senare tillfälle" and the government decides. Accepted proofs today: SFI course D,
 //     Tisus, school and komvux grades. Every sentence the pages use is in exam-facts.ts.
 //   • Tisus: Stockholms universitet, pass/fail, three parts. SU states no CEFR level.
 //   • SFI: courses A–D over 3 study paths; national tests in B, C and D. No CEFR level is stated on the pages read.
@@ -176,7 +176,7 @@ export const TRACKS: TrackMeta[] = [
     requires: "Medborgarskapsprovet — the society component",
     examSlugs: ["medborgarskapsprov"], lead: true,
     caveat:
-      "SFI course D, Tisus and school or komvux grades are accepted proofs of Swedish; a language test may come later. Citizenship also requires eight years in Sweden (the main rule) and self-sufficiency. Confirm with Migrationsverket.",
+      "SFI course D, Tisus and school or komvux grades are accepted proofs of Swedish; a language test will be introduced at a later time. Citizenship also requires eight years in Sweden (the main rule) and self-sufficiency. Confirm with Migrationsverket.",
   },
   {
     track: "UNIVERSITY", label: "University admission", goal: "Applying to a Swedish-taught degree",

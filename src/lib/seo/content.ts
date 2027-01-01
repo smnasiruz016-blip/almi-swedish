@@ -7,7 +7,7 @@
 //   • Readiness is a per-skill band/estimate, NEVER an official UHR result.
 //   • 28 of 40 for Medborgarskapsprovet is a MEDIA figure (UHR shows it only to each candidate): say so, every time.
 //   • Never imply the citizenship LANGUAGE test exists or that we prepare for it.
-//     1 October 2027 is a deadline in a government assignment, not a date in law, and it may move (exam-facts.ts).
+//     It has no date: UHR gives none (exam-facts.ts).
 //   • Citizenship residency: the eight-year main rule is published and may be
 //     stated, but always paired with "confirm with Migrationsverket".
 //   • Facts about Swedish institutions must be TRUE and Swedish. This file's
@@ -81,7 +81,7 @@ const SE_UNIS =
 const READINESS_LINE =
   "AlmiSwedish gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official result. AlmiSwedish is not affiliated with UHR, and UHR does not endorse unofficial practice tests, including ours.";
 const CITIZENSHIP_HEDGE =
-  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — knowledge of Swedish and of Swedish society. A pass in SFI course D is an accepted proof of both; otherwise the society part is the civics test. A Swedish-language test has been assigned to UHR but may be postponed. The rules are new, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
+  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — knowledge of Swedish and of Swedish society. A pass in SFI course D is an accepted proof of both; otherwise the society part is the civics test. A Swedish-language test will be introduced at a later time; UHR gives no date. The rules are new, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
 const MISSION_LINE =
   "25% of AlmiSwedish proceeds fund the Shamool Foundation's social mission.";
 export const CTA_LINE =
@@ -314,7 +314,7 @@ export function buildLevelPage(exam: ExamMeta): SeoPage {
       : isUniversity
         ? `${exam.name}: Swedish for university admission — format & honest practice`
         : `${examLabel(exam)} — Swedish exam format & honest practice`,
-    metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isKnowledge ? "New in 2026: the next test is planned for spring 2027. Confirm current rules with UHR and Migrationsverket." : isUniversity ? "Accepted as equivalent to Svenska 3. A practice estimate, not an official result." : "A practice estimate, not an official result."}`,
+    metaDescription: `${examLabel(exam)}: what it tests, how it's structured, and honest readiness practice. ${isKnowledge ? "New in 2026: the next civics test is planned for spring 2027. Confirm current rules with UHR and Migrationsverket." : isUniversity ? "Accepted as equivalent to Svenska 3. A practice estimate, not an official result." : "A practice estimate, not an official result."}`,
     canonicalPath: path,
     indexable: true,
     intro: [

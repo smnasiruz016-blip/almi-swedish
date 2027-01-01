@@ -17,7 +17,7 @@ export type SwedishTrack =
 // real single exam, run by Stockholms universitet.
 //
 // There is deliberately NO exam here for the citizenship LANGUAGE component: UHR
-// has been asked to hold it by 1 October 2027, may postpone it, and has set no level. Adding one would mean
+// says it comes at a later time, gives no date, and has set no level. Adding one would mean
 // inventing a spec. Don't.
 export type LanguageExam =
   | "SFI_AB"

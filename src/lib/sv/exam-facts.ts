@@ -1,8 +1,10 @@
 // RR-488 · the official facts the pages state, in ONE place, each with where and when it was read. Frozen source:
 // _handoffs/factory/AlmiSwedish/SWEDISH_official_specs_2026-12.md and pack2026/SWEDISH_site_copy_fixes.md.
-// A media figure is always called a media figure. UHR's recommended new date for the language test is NOT stated: it is known
-// only from the media.
+// A media figure is always called a media figure. The language test gets NO date: UHR gives none ("vid senare tillfälle", its test page
+// and its questions page, read again on 1 January 2027) and the government has not decided. April–May 2027 is the next CIVICS test.
 export const CHECKED_ON = "18 December 2026";
+/** The language test only: the UHR and Migrationsverket pages were read again on this day. */
+export const LANGUAGE_CHECKED_ON = "1 January 2027";
 export const SRC = {
   uhrTest: "https://www.uhr.se/medborgarskapsprovet/om-medborgarskapsprovet/",
   uhrFaq: "https://www.uhr.se/medborgarskapsprovet/fragor-och-svar/",
@@ -18,12 +20,12 @@ export const SRC = {
 export const PASS_MARK =
   "At the first civics test on 15 August 2026 (a try-out), candidates answered 60 questions, and up to 40 of them counted towards the result. UHR shows each candidate's pass mark in their own results account. Sveriges Radio and The Local reported that 28 of the 40 counted questions (70 %) were needed to pass.";
 export const NEXT_TEST =
-  "UHR has not yet announced the time limit or the number of questions for the next test, which is planned for April–May 2027.";
+  "UHR has not yet announced the time limit or the number of questions for the next civics test, which is planned for April–May 2027.";
 export const OUR_MOCK_FORMAT =
   "Our mocks have 60 questions in 90 minutes: the format reported for the August 2026 try-out.";
 
 export const LANGUAGE_TEST =
-  "The government has asked UHR to hold the reading and listening part of a new Swedish-language test by 1 October 2027. This is a deadline in a government assignment, not a date set in law, and it may be moved: on 30 September 2026 Migrationsverket said the language test may be introduced later than planned, as UHR has recommended a postponement. The government has not yet decided.";
+  "UHR says the Swedish-language test will be introduced at a later time and gives no date. On 30 September 2026 Migrationsverket said the test may be introduced later than planned: UHR has recommended a postponement, and the government will decide when the test can start.";
 export const LANGUAGE_NOW =
   "The Swedish-language requirement still applies, so until the test starts you show your Swedish in one of the other accepted ways.";
 
