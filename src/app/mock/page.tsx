@@ -6,8 +6,10 @@ import { PackMockList } from "@/components/sv/PackMockList";
 import { OUR_MOCK_FORMAT } from "@/lib/sv/exam-facts";
 import { PACK_LINE, packGroup } from "@/lib/sv/pack-2026";
 import { MOCK_FORMS, mockItemsOf } from "@/lib/sv/mocks";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/mock" },
   title: "Swedish mock tests: SFI course D, the citizenship test and Tisus",
   description: `${PACK_LINE}. Recorded Swedish voices, model answers and AI feedback. Original AlmiSwedish material, not an official test.`,
 };
@@ -31,6 +33,9 @@ export default function MockListPage() {
           the transcripts and the model answers. All material is original AlmiSwedish content: practice, not an official result.
           The mocks are part of the $15/month plan.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         {GROUPS.map(([id, title, text, group]) => (
           <section key={id} id={id} className="mt-10 scroll-mt-32">
             <h2 className="text-xl font-semibold text-almi-ink">{title}</h2>

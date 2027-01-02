@@ -31,7 +31,7 @@ export default function CheckerPage() {
         </section>
         <section>
           <h2 className={H2}>Proof of Swedish society</h2>
-          <p className="mt-2">{SOCIETY_PROOFS} <Src href={SRC.rules} name="Migrationsverket" /></p>
+          <p className="mt-2">{SOCIETY_PROOFS} <Src href={SRC.adults} name="Migrationsverket" /></p>
         </section>
         <section className="rounded-2xl border border-almi-accent/50 bg-almi-paper p-5">
           <h2 className={H2}>Language test: where it stands</h2>

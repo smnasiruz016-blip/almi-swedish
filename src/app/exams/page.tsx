@@ -12,7 +12,8 @@ import {
 // Exam names come from the registry so this page can never drift from the tree.
 const EXAM_NAMES = ALL_EXAMS.map((e) => e.name).join(", ");
 
-import { FEE, GENERAL_SWEDISH, SWEDEX, TISUS_IS } from "@/lib/sv/exam-facts";
+import { FEE, GENERAL_SWEDISH, SFI_2027, SWEDEX, TISUS_IS } from "@/lib/sv/exam-facts";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: {
@@ -59,13 +60,16 @@ export default function SwedishExamsHub() {
           framställning and Muntlig framställning. Pick one for an honest readiness estimate — never a
           fabricated official result.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
 
         <section className="mt-10">
           <h2 className="text-xl font-semibold text-almi-ink">The Swedish language ladder</h2>
           <p className="mt-1 text-sm text-almi-text-muted">
             The core Swedish-language exams. SFI Courses A–B (≈A1–A2) are the first steps in Svenska
             för invandrare; SFI Courses C–D (≈A2–B1+) are the exit courses, and a pass in course D
-            counts for citizenship. The SFI levels are our estimates. {TISUS_IS} {GENERAL_SWEDISH} {SWEDEX}
+            counts for citizenship. The SFI levels are our estimates. {SFI_2027} {TISUS_IS} {GENERAL_SWEDISH} {SWEDEX}
           </p>
           <ExamList exams={LANGUAGE_EXAMS} />
         </section>

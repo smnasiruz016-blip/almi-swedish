@@ -81,7 +81,7 @@ const SE_UNIS =
 const READINESS_LINE =
   "AlmiSwedish gives you an honest readiness estimate — a per-skill band (Clear or Borderline) against each exam's real criteria — never an invented official result. AlmiSwedish is not affiliated with UHR, and UHR does not endorse unofficial practice tests, including ours.";
 const CITIZENSHIP_HEDGE =
-  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — knowledge of Swedish and of Swedish society. A pass in SFI course D is an accepted proof of both; otherwise the society part is the civics test. A Swedish-language test will be introduced at a later time; UHR gives no date. The rules are new, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
+  "Since 6 June 2026, Swedish citizenship has required eight years' habitual residence as the main rule, self-sufficiency, and — for applicants aged 16–66 — knowledge of Swedish and of Swedish society. A pass in SFI course D is an accepted proof of Swedish; the society part is shown by school or komvux grades, or the civics test. A Swedish-language test will be introduced at a later time; UHR gives no date. The rules are new, and there are no transitional arrangements — confirm the current requirements with Migrationsverket and UHR before you plan. We help you prepare fairly; we never claim to help anyone shortcut or beat the process.";
 const MISSION_LINE =
   "25% of AlmiSwedish proceeds fund the Shamool Foundation's social mission.";
 export const CTA_LINE =
