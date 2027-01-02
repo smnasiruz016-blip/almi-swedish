@@ -41,8 +41,9 @@ export interface ExamMeta {
   // absence is a finding rather than unfinished work.
   //
   // The siblings each band readiness against a verified pass mark: danish B2, dutch
-  // A2, icelandic A2, norwegian B1 in the oral part alone. Sweden has none. No binding
-  // language pass mark is in force (see LANGUAGE_TEST_HEDGE), and the `cefr` strings
+  // A2, icelandic A2, norwegian B1 in the oral part alone. Sweden now states a level for the
+  // citizenship rule (B1 reading and listening, A2 speaking and writing; Migrationsverket), but no
+  // language test measures it yet (see LANGUAGE_TEST_HEDGE), and the `cefr` strings
   // below are approximations of where a course or test SITS ("≈A2–B1+"), not a
   // standard anyone is measured against. Collapsing one into a goal would manufacture
   // the very requirement this product refuses to invent.
@@ -82,7 +83,7 @@ export const AUTHORITY = {
 
 // Citizenship framing — hedged on purpose, because the test is genuinely new and
 // still moving. Everything asserted below is published by UHR or Migrationsverket.
-export const CITIZENSHIP_HEDGE = `Under rules in force since 6 June 2026, Swedish citizenship requires eight years in Sweden (the main rule), self-sufficiency, and, for applicants aged 16–66, knowledge of Swedish and of Swedish society. A pass in SFI course D is accepted for both; otherwise the society part is the civics test (Medborgarskapsprovet). Confirm the current requirements with Migrationsverket before you plan.`;
+export const CITIZENSHIP_HEDGE = `Under rules in force since 6 June 2026, Swedish citizenship requires eight years in Sweden (the main rule), self-sufficiency, and, for applicants aged 16–66, knowledge of Swedish and of Swedish society. A pass in SFI course D is accepted for the Swedish part; the society part is shown by school or komvux grades, or the civics test (Medborgarskapsprovet). Confirm the current requirements with Migrationsverket before you plan.`;
 
 // The single sentence that governs every claim about the society test's shape.
 export const SOCIETY_FORMAT_HEDGE = `It is a paper test in Swedish with four options per question, drawn from UHR's own study book Sverige i fokus. ${PASS_MARK} ${NEXT_TEST}`;
@@ -119,7 +120,7 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
   },
   {
     exam: "SFI_CD", track: "PROFICIENCY", slug: "sfi-cd", name: "SFI Courses C–D", cefr: "≈A2–B1+",
-    blurb: "The SFI exit courses. A pass in course D, the highest one, is an accepted proof of Swedish and of Swedish society for citizenship.",
+    blurb: "The SFI exit courses. A pass in course D, the highest one, is an accepted proof of Swedish for citizenship.",
     resultBasis:
       "Your teacher sets the course grade from the national test and your other course work. The level shown here is our estimate: SFI does not use the CEFR scale.",
     skills: ["READING", "LISTENING", "WRITING", "SPEAKING"], mockMinutes: 180,
@@ -149,7 +150,7 @@ export const LANGUAGE_EXAMS: ExamMeta[] = [
 export const KNOWLEDGE_EXAMS: ExamMeta[] = [
   {
     exam: "MEDBORGARSKAPSPROV", track: "CITIZENSHIP", slug: "medborgarskapsprov", name: "Medborgarskapsprovet", cefr: "Knowledge test",
-    blurb: "Sweden's new citizenship test — knowledge of Swedish society, in multiple-choice form, developed and marked by UHR. Applicants aged 16–66 take it if they have no other accepted proof, such as a pass in SFI course D. The first sitting, on 15 August 2026, was a try-out.",
+    blurb: "Sweden's new citizenship test — knowledge of Swedish society, in multiple-choice form, developed and marked by UHR. Applicants aged 16–66 take it if they have no other accepted proof, such as a pass in social studies from school or komvux. The first sitting, on 15 August 2026, was a try-out.",
     resultBasis:
       "UHR shows the pass mark only in each candidate's own results account. Media reported 28 of 40 counted questions (70 %) for the August 2026 try-out; our practice guide line of 70 % is not an official pass mark.",
     skills: ["KNOWLEDGE"], knowledge: true, lead: true, isNew: true, mockMinutes: 90,

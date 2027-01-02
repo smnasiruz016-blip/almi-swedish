@@ -11,7 +11,9 @@ export const SRC = {
   rules: "https://www.migrationsverket.se/en/news/2026-05-06-new-rules-for-swedish-citizenship-from-6-june-2026.html",
   moved: "https://www.migrationsverket.se/nyheter/2026-09-30-medborgarskapsprovet-i-svenska-kan-flyttas-fram.html",
   regulation: "https://data.riksdagen.se/dokument/sfs-2026-451.html",
-  swedex: "https://www.folkuniversitetet.se/in-english/swedex-swedish-examinations/about-swedex/",
+  swedex: "https://www.folkuniversitetet.se/in-english/swedex-swedish-examinations/important-information/",
+  /** Migrationsverket's page for adults, read on 2 January 2027: two separate lists, one for Swedish and one for society */
+  adults: "https://www.migrationsverket.se/du-vill-ansoka/svenskt-medborgarskap/medborgarskap-for-vuxna/medborgarskap-for-vuxna.html",
   tisus: "https://www.su.se/english/divisions/tisus---test-in-swedish-for-university-studies/about-tisus",
   sfi: "https://www.su.se/enheter/nationella-prov-i-sfi/om-sfi-proven",
   radio: "https://www.sverigesradio.se/artikel/eight-in-ten-pass-swedens-first-citizenship-civics-knowledge-test",
@@ -27,10 +29,10 @@ export const OUR_MOCK_FORMAT =
 export const LANGUAGE_TEST =
   "UHR says the Swedish-language test will be introduced at a later time and gives no date. On 30 September 2026 Migrationsverket said the test may be introduced later than planned: UHR has recommended a postponement, and the government will decide when the test can start.";
 export const LANGUAGE_NOW =
-  "The Swedish-language requirement still applies, so until the test starts you show your Swedish in one of the other accepted ways.";
+  "The Swedish-language requirement still applies, so until the test starts you show your Swedish in one of the other accepted ways. Migrationsverket gives the level as B1 for reading and listening and A2 for speaking and writing.";
 
 export const SOCIETY_PROOFS =
-  "Knowledge of Swedish society can be shown, for example, by grades from Swedish compulsory or upper-secondary school, studies at municipal adult education (komvux) or a folk high school, or a pass in SFI course D. Otherwise you take the civics test.";
+  "Knowledge of Swedish society can be shown by a pass in social studies (samhällskunskap) or in basic civics subjects from year 9 of compulsory school, upper-secondary school, municipal adult education (komvux) or a folk high school at upper-secondary level. Migrationsverket's list for this part does not name SFI, so a pass in SFI course D shows your Swedish only. Otherwise you take the civics test.";
 export const SWEDISH_PROOFS = [
   "Swedish or Swedish as a second language from year 9 of compulsory school, from upper-secondary school, or from municipal adult education (komvux)",
   "The highest SFI course (course D)",
@@ -43,7 +45,10 @@ export const DECIDES = "Migrationsverket decides each case. Check its pages befo
 export const FEE =
   "The civics test was free at the August 2026 try-out. Under the regulation on citizenship tests, a fee of SEK 2,000 applies to tests held from 2027 (some stateless refugees are exempt). UHR says it will publish details about the registration fee later.";
 export const SWEDEX =
-  "Swedex (Folkuniversitetet) is closing: from 31 December 2026 it will no longer be possible to take the Swedex examination, and retakes must also be done by then. For citizenship, use one of the accepted proofs.";
+  "Swedex (Folkuniversitetet) has closed: from 31 December 2026 the examination can no longer be taken, retakes included. A certificate you already have stays valid. For citizenship, use one of the accepted proofs.";
+/** su.se (NC) and Skolverket, read on 2 January 2027 */
+export const SFI_2027 =
+  "New SFI syllabuses and new national tests apply to courses that start from 1 January 2027; if your course began before that, the earlier tests still apply. Our course D tests follow the earlier national test, so ask your school which one you will take.";
 export const TISUS_IS =
   "Tisus is Stockholm University's test of the Swedish needed for university studies. Stockholm University does not state a CEFR level.";
 export const GENERAL_SWEDISH =

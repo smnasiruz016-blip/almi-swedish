@@ -24,7 +24,7 @@ export function CitizenshipChecker() {
   const missing = ready && rule ? [
     short > 0 ? <>Time in Sweden: your group needs <b className="text-almi-ink">{rule.years} years</b>; you have {lived}.</> : null,
     tested && swedish === "none" ? <>A proof of your <b className="text-almi-ink">Swedish</b>: for example SFI course D or Tisus. {LANGUAGE_NOW} <Link href="/mock#sfi-d" className={LINK}>Practise SFI course D</Link></> : null,
-    tested && society === "none" && !sfiD ? <>A proof of what you know about <b className="text-almi-ink">Swedish society</b>: grades, a pass in SFI course D, or the civics test. <Link href="/mock#society" className={LINK}>Practise the society test</Link></> : null,
+    tested && society === "none" ? <>A proof of what you know about <b className="text-almi-ink">Swedish society</b>: a pass in social studies from school or komvux, or the civics test. <Link href="/mock#society" className={LINK}>Practise the society test</Link></> : null,
     income === "no" ? <><b className="text-almi-ink">Your own income</b>. {INCOME_RULE}</> : null,
   ].filter(Boolean) : [];
   const pick = (v: string, set: (s: string) => void, options: readonly (readonly [string, string])[]) => (
@@ -50,7 +50,7 @@ export function CitizenshipChecker() {
           <div className="mt-5 space-y-3 rounded-xl bg-almi-bg p-4 text-base text-almi-text">
             <p className="text-xl font-semibold text-almi-ink">{missing.length ? "You still need:" : "You seem to meet the points asked here."}</p>
             {missing.length ? <ul className="list-disc space-y-2 pl-5">{missing.map((x, i) => <li key={i}>{x}</li>)}</ul> : null}
-            {tested && sfiD ? <p>A pass in SFI course D counts for both Swedish and Swedish society.</p> : null}
+            {tested && sfiD ? <p>A pass in SFI course D counts for Swedish. It is not on Migrationsverket&apos;s list for Swedish society.</p> : null}
             {tested ? null : <p>The rule on knowledge of Swedish and Swedish society is for people aged 16 to 66.</p>}
             {income === "unsure" ? <p>You were not sure about the support rule, so check it first.</p> : null}
             <p className="text-sm">There are more conditions, such as how you have lived. {DECIDES} This is information, not legal advice. Source: <a href={SRC.rules} target="_blank" rel="noopener noreferrer" className={LINK}>Migrationsverket</a>, checked {CHECKED_ON}.</p>

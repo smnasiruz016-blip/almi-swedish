@@ -8,11 +8,13 @@ import { HeroAccountLink } from "@/components/sv/HeroAccountLink";
 import { BySignIn } from "@/components/BySignIn";
 import { PackMockList } from "@/components/sv/PackMockList";
 import { TestimonialsSection } from "@/components/reviews/TestimonialsSection";
+import { CourseLink } from "@/components/CourseLink";
 
 // Re-render daily so newly approved testimonials appear without a redeploy (COST FIX 2026-10-26: was hourly).
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
     absolute: "AlmiSwedish | Practise Swedish Exams with Honest Readiness",
   },
@@ -159,6 +161,9 @@ export default function Home() {
     <div className="flex flex-1 flex-col bg-almi-bg text-almi-text">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-almi-bg via-almi-bg to-almi-bg-peach px-6 pt-16 pb-20 sm:pt-20">
         <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 z-0 h-96 w-96 rounded-full bg-almi-accent/20 blur-3xl" />
@@ -242,7 +247,7 @@ export default function Home() {
             Sweden&apos;s citizenship rules changed on <strong>6 June 2026</strong>{" "}— eight years&apos; habitual
             residence as the main rule, a self-sufficiency requirement, and, for applicants aged{" "}
             <strong>16–66</strong>, knowledge of Swedish and of Swedish society. A pass in{" "}
-            <strong>SFI course D</strong> is accepted for both. Otherwise you take the civics test.
+            <strong>SFI course D</strong> is accepted for Swedish. For Swedish society you need school or komvux grades, or the civics test.
           </p>
           <p className="mt-4 text-base text-almi-text">{LANGUAGE_TEST} {LANGUAGE_NOW}</p>
           <p className="mt-4 text-base text-almi-text">{PASS_MARK} {NEXT_TEST}</p>
